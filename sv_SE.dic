@@ -1,4 +1,4 @@
-280373
+280393
 ,/1
 ---
 -/!b
@@ -8804,6 +8804,7 @@ O'Connor/A
 O'Leary/A
 O'Neill/A
 OCR/r
+nedåtknapp
 odia
 OECD-/JX
 OEF/r
@@ -10112,6 +10113,7 @@ SEO/r
 SF-/JX
 SFS
 SGI/r
+returluftstemperatur
 shaanxi
 SHL-/JX
 SI
@@ -13106,6 +13108,7 @@ WBPA/r
 WHO-/JX
 WT/r
 WTO-/JX
+uppåtknapp
 wu
 WWF-/JX
 Wachtmeister/A
@@ -280372,3 +280375,20 @@ HEPA
 HEPA-filter/ACFXY
 HEPA-filtret
 HEPA-filtrets
+DHCP-server
+MQTT-klientcertifikatfil
+MQTT-klientcertifikatfilen
+PEM-format
+PEM-formatet
+PEM-kodad
+PEM-kodade
+PEM-kodat
+Schlage-konto
+Schlage-kontot
+certifikatfilerna
+klientcertifikatfil
+klientcertifikatfilen
+klientcertifikatfiler
+klientcertifikatfilerna
+åtkomstkod
+Åtkomstkod

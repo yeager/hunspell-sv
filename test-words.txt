@@ -1318,3 +1318,27 @@ HEPA-filtrets
 
 Apné-hypopné-index
 apné-hypopné-index
+
+nedåtknapp
+Nedåtknapp
+returluftstemperatur
+Returluftstemperatur
+uppåtknapp
+Uppåtknapp
+DHCP-server
+MQTT-klientcertifikatfil
+MQTT-klientcertifikatfilen
+PEM-format
+PEM-formatet
+PEM-kodad
+PEM-kodade
+PEM-kodat
+Schlage-konto
+Schlage-kontot
+certifikatfilerna
+klientcertifikatfil
+klientcertifikatfilen
+klientcertifikatfiler
+klientcertifikatfilerna
+åtkomstkod
+Åtkomstkod

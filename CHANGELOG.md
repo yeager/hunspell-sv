@@ -1,6 +1,10 @@
+- Add reviewed Home Assistant terms and compounds `byggplatta`, `DHCP-server`, `klientcertifikatfil`, `PEM-format`, `PEM-kodad` and `Schlage-konto`, with inflections and Hunspell regression coverage. These were checked in live HA MQTT, Bambu Lab, AdGuard and Schlage strings; no package release created.
+
 ## 2026.11.28
 
 ## Unreleased
+
+- Add the reviewed Home Assistant compounds `nedåtknapp` and `uppåtknapp`, plus `returluftstemperatur`, to both dictionaries and spelling regressions. The Intesis temperature term follows the HMS Networks manual: https://www.hms-networks.com/docs/default-source/products/intesis/manuals-and-guides---manuals/user-manual-inmbsfgl001i000.pdf. No package release created.
 
 - Add the Swedish medical term `apné-hypopné-index` to both dictionaries and spelling regressions after Home Assistant Withings review. The spelling follows 1177 Vårdguiden: https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/obstruktiv-somnapne/. No package release created.
 
