@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add the established Swedish term `jonisator` and its regular inflections to both dictionaries and spelling regression data after Home Assistant NeoPool review exposed a false Hunspell flag. SOU 1989:62 uses the term for an ion-generating device: https://lagen.se/forarbeten/sou/1989-62. No package release created.
+
 - Add `HEPA`, `HEPA-filter`, `HEPA-filtret` and `HEPA-filtrets` to both dictionaries and regression coverage after HA Core review exposed a valid Swedish compound false positive. No package release created.
 
 - Add Swedish increment terms `Halvgradssteg` and `Helgradssteg`, the established technical term `returkod`, the valid compound `certifikatutfärdarfilen`, and reviewed Home Assistant product names to both Hunspell dictionaries. Add regressions for the checked spellings and inflections.

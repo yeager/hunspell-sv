@@ -90,7 +90,9 @@ class BuildTests(unittest.TestCase):
                      'springa', 'springer', 'sprang', 'sprungit', 'fallucka',
                      'kvävemonoxidnivå', 'kvävemonoxidnivån', 'kvävemonoxidnivåer',
                      'kvävemonoxidnivåns', 'kvävemonoxidnivåerna', 'kvävemonoxidnivåernas',
-                     'TVOC-sensor', 'TVOC-sensorn', 'dimning', 'dimningen', 'Chess960'})
+                     'TVOC-sensor', 'TVOC-sensorn', 'dimning', 'dimningen', 'Chess960',
+                     'jonisator', 'jonisatorn', 'jonisators', 'jonisatorns',
+                     'jonisatorer', 'jonisatorerna', 'jonisatorernas'})
         bad = {'bilbil', 'datordator', 'falllucka', 'smörgåss', 'säkerhett', 'översätning', 'bossh', 'slädbjällrorr', 'sussljud', 'sci-fi-stot', 'hissklockkka', 'sonarsignall', 'fläktlägeskommandonn', 'svänglägeskommandonn', 'emojiiier'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

@@ -1315,3 +1315,10 @@ HEPA
 HEPA-filter
 HEPA-filtret
 HEPA-filtrets
+jonisator
+jonisatorn
+jonisators
+jonisatorns
+jonisatorer
+jonisatorerna
+jonisatorernas
