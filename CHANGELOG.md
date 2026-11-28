@@ -1,6 +1,12 @@
+## 2026.11.29
+
+- Add `AUX-relä` to both Hunspell-SV dictionaries and regression coverage after Home Assistant MyPV review found a valid Swedish technical compound incorrectly flagged. Verified in both dictionaries and the 19-test suite.
+
 ## 2026.11.28
 
 ## Unreleased
+
+- Add the valid Swedish technical compound `AUX-relä` to both dictionaries and spelling regression data after Home Assistant MyPV review identified a Hunspell false positive. The Swedish compound uses a hyphen after the uppercase abbreviation. No package release created.
 
 - Add the established Swedish term `jonisator` and its regular inflections to both dictionaries and spelling regression data after Home Assistant NeoPool review exposed a false Hunspell flag. SOU 1989:62 uses the term for an ion-generating device: https://lagen.se/forarbeten/sou/1989-62. No package release created.
 
