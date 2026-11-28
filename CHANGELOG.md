@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add the Swedish medical term `apné-hypopné-index` to both dictionaries and spelling regressions after Home Assistant Withings review. The spelling follows 1177 Vårdguiden: https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/obstruktiv-somnapne/. No package release created.
+
 - Add `HEPA`, `HEPA-filter`, `HEPA-filtret` and `HEPA-filtrets` to both dictionaries and regression coverage after HA Core review exposed a valid Swedish compound false positive. No package release created.
 
 - Add Swedish increment terms `Halvgradssteg` and `Helgradssteg`, the established technical term `returkod`, the valid compound `certifikatutfärdarfilen`, and reviewed Home Assistant product names to both Hunspell dictionaries. Add regressions for the checked spellings and inflections.

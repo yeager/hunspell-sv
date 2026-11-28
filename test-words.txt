@@ -1315,3 +1315,6 @@ HEPA
 HEPA-filter
 HEPA-filtret
 HEPA-filtrets
+
+Apné-hypopné-index
+apné-hypopné-index
