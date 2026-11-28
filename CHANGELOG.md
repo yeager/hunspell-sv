@@ -1,3 +1,5 @@
+- Add the proper names `Asr`, `Dhuhr`, `Fajr`, `Isha`, `Maghrib` and `Hue`, plus the Home Assistant forms `Hue-bryggan` and `midnattsläge`, to both dictionaries and spelling regressions after Core review. No package release created.
+
 - Add reviewed Home Assistant terms and compounds `byggplatta`, `DHCP-server`, `klientcertifikatfil`, `PEM-format`, `PEM-kodad` and `Schlage-konto`, with inflections and Hunspell regression coverage. These were checked in live HA MQTT, Bambu Lab, AdGuard and Schlage strings; no package release created.
 
 ## 2026.11.28

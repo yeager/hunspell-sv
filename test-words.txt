@@ -1342,3 +1342,12 @@ klientcertifikatfiler
 klientcertifikatfilerna
 åtkomstkod
 Åtkomstkod
+Asr
+Dhuhr
+Fajr
+Hue
+Hue-bryggan
+Isha
+Maghrib
+midnattsläge
+midnattsläget
