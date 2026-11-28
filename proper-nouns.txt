@@ -558,3 +558,12 @@ Fajr
 Hue
 Isha
 Maghrib
+
+# Home Assistant Core: product and service names
+Backup Gateway
+Devialet
+Music Assistant
+Persang
+Victron Remote Monitoring
+OpenData
+Victron

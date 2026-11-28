@@ -1,3 +1,7 @@
+- Add the Home Assistant integration name `OpenData` and the Victron product name to both Hunspell dictionaries and spelling regressions.
+
+- Add reviewed Home Assistant terms `köobjekt` and `reglagelås`, plus product names Devialet, Music Assistant, Persang, Backup Gateway and Victron Remote Monitoring, to spelling regressions and dictionaries where needed. No package release created.
+
 - Add the proper names `Asr`, `Dhuhr`, `Fajr`, `Isha`, `Maghrib` and `Hue`, plus the Home Assistant forms `Hue-bryggan` and `midnattsläge`, to both dictionaries and spelling regressions after Core review. No package release created.
 
 - Add reviewed Home Assistant terms and compounds `byggplatta`, `DHCP-server`, `klientcertifikatfil`, `PEM-format`, `PEM-kodad` and `Schlage-konto`, with inflections and Hunspell regression coverage. These were checked in live HA MQTT, Bambu Lab, AdGuard and Schlage strings; no package release created.
