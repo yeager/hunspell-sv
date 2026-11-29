@@ -48,6 +48,8 @@ Apotheek
 Ashkenaz
 Assamesiska
 Assistant
+Audyssey
+Audyssey-inställningarna
 Auto
 Azure
 Azure-portalen
@@ -944,6 +946,8 @@ enspannens
 enspannet
 enspannets
 enspanns
+equalizer
+equalizern
 etikettera
 etikettering
 extruder

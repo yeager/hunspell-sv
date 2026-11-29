@@ -359,3 +359,6 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add Swedish Home Assistant and CSS color compounds verified against the Swedish FOSS terminology corpus and the reviewed Inkscape palette: Blomvit, Dimrosa, Djuprosa, Gainsboro-grå, Mellanlila, Papayavisp, Rosenbrun and Gullrisgul (including lowercase forms). No package release created.
 
 - Add the established Home Assistant compound `kontrollpanelsvy` to both dictionaries and spelling regression coverage after a reviewed dashboard service label exposed the missing term. No package release created.
+
+- Add the Swedish audio term `equalizer` and its definite form to both dictionaries and spelling regressions after Home Assistant Core review exposed a false positive. Spotify uses the Swedish form `equalizern`: https://support.spotify.com/se/article/equalizer/. No package release created.
+- Add the Audyssey product name to the curated proper-noun list, both dictionaries and the spelling regressions after current Denon Core strings exposed a false positive. No package release created.
