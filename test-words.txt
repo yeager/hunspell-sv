@@ -1518,3 +1518,8 @@ aviseringstaggarna
 PM5
 Transmogrifier
 Transmogrifier-komponenten
+AirQ
+Climate
+Pure
+TVOC
+Pure-känslighet

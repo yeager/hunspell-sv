@@ -84,7 +84,8 @@ class BuildTests(unittest.TestCase):
                      'läckagepuls', 'läckagepulsen', 'läckagepulser',
                      'läckagepulserna', 'aviseringstagg', 'aviseringstaggen',
                      'aviseringstaggar', 'aviseringstaggarna', 'PM5',
-                     'Transmogrifier', 'Transmogrifier-komponenten'})
+                     'Transmogrifier', 'Transmogrifier-komponenten',
+                     'AirQ', 'Climate', 'Pure', 'TVOC', 'Pure-känslighet'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

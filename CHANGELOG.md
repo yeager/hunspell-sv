@@ -1,3 +1,5 @@
+- Add Sensibo names `AirQ`, `Climate`, `Pure`, `TVOC`, and `Pure-känslighet` to the Swedish dictionary regression set after the Core review; no package release created.
+
 - Add reviewed Home Assistant terms `aviseringstagg`, `PM5`, and the Kitchen Sink component name `Transmogrifier` with compound coverage after Core review; add regressions. No package release created.
 
 - Add Swedish RainMachine compound `läckagepuls` and its inflections after Core review identified the flow sensor count as pulses rather than clicks; add regression coverage. No package release created.
