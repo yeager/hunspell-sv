@@ -1453,3 +1453,14 @@ humidex
 AQHI
 T1
 T2
+elbudget
+elbudgeten
+kattströnivå
+kattströnivån
+kattströnivåer
+kattströnivåerna
+klorstatus
+klorstatusen
+redox
+IC-typ
+Flick

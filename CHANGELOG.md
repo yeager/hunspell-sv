@@ -329,3 +329,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add BAF's Swedish term `dimring`, the Home Assistant technical forms TLD and SSID, and the product feature name Whoosh to the dictionaries and regression vocabulary after reviewed localization flagged them. No package release created.
 
 - Add reviewed Home Assistant terms for 3D printing, Environment Canada and EDL21: filament, ikonkod, utskriftsfas, väderråd, klimatisering, Humidex, AQHI and tariff labels T1/T2. Include inflections and regression vocabulary. No package release created.
+
+- Add reviewed Efergy, Litter-Robot, Flux LED and legacy Flipr vocabulary (`elbudget`, `kattströnivå`, `klorstatus`, `redox`, `IC-typ`) and the Flick Electric product name to the dictionaries and regression corpus. No package release created.
