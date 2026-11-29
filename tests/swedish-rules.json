@@ -3032,6 +3032,61 @@
       "sources": [
         "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
       ]
+    },
+    {
+      "id": "T273",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskod",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T274",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoden",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T275",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoder",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T276",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskoderna",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T277",
+      "rule": "R37",
+      "scope": "word",
+      "text": "parkopplingskodens",
+      "expected_accept": true,
+      "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
+      "sources": [
+        "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
     }
   ]
 }
