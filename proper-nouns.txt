@@ -620,3 +620,8 @@ SNOOZ
 SNOOZ-apparna
 STUN
 STUN-serveradress
+Sheets
+Sheets-integrationen
+ConBee
+RaspBee
+apcupsd
