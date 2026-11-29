@@ -335,3 +335,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the reviewed Home Assistant compounds `kiosklås` and `brytarlås`, and recognize DSMR, QNAP and LOQED as technical/proper names used in Swedish compound forms. Add regression words; no package release created.
 
 - Add the Growatt photovoltaic input identifier PV1 and its reviewed power, current, voltage and charging-voltage compounds to the dictionary regression corpus. No package release created.
+
+- Add reviewed Kaleidescape screen-mask, P1 Monitor tariff, video-sampling and Home Assistant identifier vocabulary (`Cinemascape`, `dukmask`, `färgundersampling`, `eltariffperiod`, EOTF, RSSI, IEEE and OTBR) with regression forms. No package release created.

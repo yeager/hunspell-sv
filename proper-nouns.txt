@@ -637,3 +637,8 @@ QNAP
 LOQED
 Smartlock
 PV1
+Cinemascape
+EOTF
+RSSI
+IEEE
+OTBR
