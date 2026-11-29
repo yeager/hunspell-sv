@@ -116,6 +116,14 @@ class BuildTests(unittest.TestCase):
                 build.check_hunspell({'ord'}, Path(folder) / 'missing')
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_home_assistant_product_compounds(self):
+        good = {'Plex', 'Plex-server', 'Plex-servern', 'SolarEdge',
+                'SolarEdge-anläggnings-ID'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(good, ROOT / name), set())
+
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_swedish_consonant_deletion(self):
         # Isof: https://frageladan.isof.se/faqs/31080
         # Hyphenated spellings are accepted here; line-breaking is a separate task.

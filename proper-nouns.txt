@@ -570,3 +570,7 @@ Magic
 SoH
 Twinkly
 HEPA
+
+# Home Assistant product and integration brands
+Plex
+SolarEdge
