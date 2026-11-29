@@ -612,3 +612,11 @@ Tracker
 Lidarrs
 BRAVIA
 BRAVIA-TV
+Bayesian
+Bayesian-integrationen
+MicroBot
+MicroBot-enhet
+SNOOZ
+SNOOZ-apparna
+STUN
+STUN-serveradress
