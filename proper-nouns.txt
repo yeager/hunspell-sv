@@ -682,3 +682,19 @@ ScreenLogic-gatewayen
 Sensibo
 Sensibo-enhetens
 Sensibo-enheten
+
+# Home Assistant Core audio integrations and network/vehicle terminology (reviewed 2026-11-30)
+JSON-RPC
+OBD
+OBD-information
+Squeezebox
+Squeezebox-entiteten
+StarLine
+StarLine-servern
+Streamlabs
+Water
+mediaspelarenhet
+Mediaspelarenheten
+mediaspelarentitet
+Mediaspelarentiteten
+Mediaspelarentiteterna

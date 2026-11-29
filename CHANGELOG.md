@@ -389,3 +389,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added Home Assistant HVAC terminology and established integration/product names
   (HVAC, RFLink, ScreenLogic, Sensibo, Remember The Milk), including verified
   Swedish compounds used in reviewed UI strings.
+- Added verified Home Assistant audio integration names, the JSON-RPC/OBD
+  identifiers, and established mediaspelarentitet compounds.

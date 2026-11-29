@@ -1672,3 +1672,17 @@ ScreenLogic-gatewayen
 Sensibo
 Sensibo-enhetens
 Sensibo-enheten
+JSON-RPC
+OBD
+OBD-information
+Squeezebox
+Squeezebox-entiteten
+StarLine
+StarLine-servern
+Streamlabs
+Water
+mediaspelarenhet
+Mediaspelarenheten
+mediaspelarentitet
+Mediaspelarentiteten
+Mediaspelarentiteterna
