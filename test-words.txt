@@ -1407,3 +1407,11 @@ väderkod
 väderkoden
 väderkoder
 väderkoderna
+fosfin
+fosfinen
+fosfiner
+fosfinerna
+silan
+silanen
+silaner
+silanerna

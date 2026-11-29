@@ -321,3 +321,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add reviewed Home Assistant compounds `Riemannsumma`, `Riemannintegralsensor`, `derivatasensor`, and `Binärsensorgrupp` to both dictionaries and regression vocabulary. No package release created.
 
 - Add the Fibaro brand compounds, the established Home Assistant `select-entitet` form, and `RTSP-transportprotokoll` to the Swedish vocabulary and regression list. No package release created.
+
+- Add established Swedish chemical names `fosfin` (PH₃) and `silan` (SiH₄), including inflections, to both dictionaries and regression vocabulary after Home Assistant Core review. No package release created.
