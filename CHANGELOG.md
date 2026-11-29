@@ -323,3 +323,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the Fibaro brand compounds, the established Home Assistant `select-entitet` form, and `RTSP-transportprotokoll` to the Swedish vocabulary and regression list. No package release created.
 
 - Add established Swedish chemical names `fosfin` (PH₃) and `silan` (SiH₄), including inflections, to both dictionaries and regression vocabulary after Home Assistant Core review. No package release created.
+
+- Add the Swedish chemical name `metantiol`, the reviewed meteorological compound `molntäckning`, and the Home Assistant BAF product term `autokomfort` (plus inflections) to both dictionaries and regression vocabulary. Sources: Tullverket chemical nomenclature, SMHI meteorological usage, and the reviewed Home Assistant source. No package release created.
+
+- Add BAF's Swedish term `dimring`, the Home Assistant technical forms TLD and SSID, and the product feature name Whoosh to the dictionaries and regression vocabulary after reviewed localization flagged them. No package release created.

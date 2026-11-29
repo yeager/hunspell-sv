@@ -625,3 +625,5 @@ Sheets-integrationen
 ConBee
 RaspBee
 apcupsd
+
+Whoosh
