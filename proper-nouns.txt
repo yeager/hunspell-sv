@@ -585,3 +585,16 @@ Fibaro
 Bose
 Laundrify
 SoundTouch
+Verisure
+Withings
+SimpliSafe
+BLE
+Citizenship
+Local
+MFA
+Mi
+Mijia
+OpenALPR
+U.S.
+Rhasspy
+USCIS

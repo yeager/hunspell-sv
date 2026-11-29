@@ -1,5 +1,7 @@
 ## 2026.11.29
 
+- Add verified Home Assistant terms `barnnod`, `Verisure`, `Withings`, `BLE-sensor`, `tvåstegsverifiering`, `auktoriseringskod`, and `okonfigurerad` forms, plus the Rhasspy and USCIS names. No new package release created.
+
 - Add the established Home Assistant term `autentiseringskod` to both dictionaries after Swedish review identified a valid compound missing from Hunspell. No new package release created.
 
 - Accept `GIOŚ-server` and its definite form after a correct Home Assistant system-status compound was flagged in context; add both as proper-name regressions. No additional package release created today.
