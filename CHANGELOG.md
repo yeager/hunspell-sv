@@ -391,3 +391,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
   Swedish compounds used in reviewed UI strings.
 - Added verified Home Assistant audio integration names, the JSON-RPC/OBD
   identifiers, and established mediaspelarentitet compounds.
+
+- Add the source-verified Home Assistant protocol name `Wake-on-LAN` and LG platform name `webOS` to both dictionaries and spelling regression data after Core review found them missing. Sources: [Home Assistant Wake on LAN integration](https://www.home-assistant.io/integrations/wake_on_lan) and [LG webOS](https://www.lg.com/us/webos). No package release created.

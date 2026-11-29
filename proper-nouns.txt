@@ -698,3 +698,7 @@ Mediaspelarenheten
 mediaspelarentitet
 Mediaspelarentiteten
 Mediaspelarentiteterna
+
+# Home Assistant Core Wake-on-LAN integration and LG webOS platform
+Wake-on-LAN
+webOS

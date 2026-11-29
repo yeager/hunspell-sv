@@ -1686,3 +1686,5 @@ Mediaspelarenheten
 mediaspelarentitet
 Mediaspelarentiteten
 Mediaspelarentiteterna
+Wake-on-LAN
+webOS
