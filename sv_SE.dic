@@ -1,4 +1,4 @@
-280544
+280551
 ,/1
 ---
 -/!b
@@ -280543,3 +280543,10 @@ LOQED
 Molnanslutning
 QNAP-NAS
 Smartlock
+PV1
+PV1-spänning
+PV1-effekt
+PV1-ström
+PV1-laddningsspänning
+PV2-spänning
+PV2-effekt

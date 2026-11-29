@@ -636,3 +636,4 @@ DSMR
 QNAP
 LOQED
 Smartlock
+PV1
