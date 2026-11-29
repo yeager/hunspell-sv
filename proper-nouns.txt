@@ -147,7 +147,10 @@ EnergyFlip
 Entra
 Eskilstuna
 Ethernet
+Evohome
 Explorer
+FFmpeg
+Facebox
 Farmad
 Fibaro
 Finder

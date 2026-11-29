@@ -166,8 +166,14 @@ EnergyFlip-konto
 EnergyID
 Entra
 Ethernet
+Evohome
+Evohome-zonen
 Explorer
 Extrudertemperatur
+FFmpeg
+FFmpeg-baserad
+Facebox
+Facebox-entitet
 Farmad
 Fasstyrning
 Fibaro
@@ -994,6 +1000,7 @@ fosfiner
 fosfinerna
 fotbollsförbund
 framförallt
+frasnummer
 funktionalitet
 fällningssensor
 fällningssensorer
@@ -1001,6 +1008,7 @@ fällningssensorerna
 fällningssensorn
 färgundersampling
 färgundersamplingen
+förbikopplar
 förbikoppling
 förbikopplingen
 förbryggning
@@ -1129,6 +1137,7 @@ klordoseringen
 klordoseringens
 klorstatus
 klorstatusen
+knappsekvens
 kodformat
 kodplats
 kodplatser
@@ -1159,6 +1168,7 @@ laddeffekterna
 ladugård
 ladusvala
 lamm
+larmknappsekvens
 larmwebhook
 lastbilsstöld
 leprechaun
