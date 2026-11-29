@@ -2999,6 +2999,39 @@
       "sources": [
         "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
       ]
+    },
+    {
+      "id": "T270",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserad",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
+    },
+    {
+      "id": "T271",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserat",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
+    },
+    {
+      "id": "T272",
+      "rule": "R37",
+      "scope": "word",
+      "text": "okompenserade",
+      "expected_accept": true,
+      "basis": "Svensk adjektivform; SCB använder okompenserad i Kommun-Bas 2026. Böjda genus- och pluralformer behövs för uncompensated values.",
+      "sources": [
+        "https://www.scb.se/contentassets/f2341f0e1dd94da7b5997666ea67ab40/kommunbas-2026.pdf"
+      ]
     }
   ]
 }
