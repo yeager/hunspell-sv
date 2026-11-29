@@ -1523,3 +1523,7 @@ Climate
 Pure
 TVOC
 Pure-känslighet
+LiDAR
+LiDAR-sensor
+LiDAR-sensorn
+VibraRise

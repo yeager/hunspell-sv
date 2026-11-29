@@ -642,3 +642,5 @@ EOTF
 RSSI
 IEEE
 OTBR
+LiDAR
+VibraRise
