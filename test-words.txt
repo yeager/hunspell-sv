@@ -1688,3 +1688,8 @@ Mediaspelarentiteten
 Mediaspelarentiteterna
 Wake-on-LAN
 webOS
+WeMo
+WeMo-luftfuktare
+WeMo-luftfuktarens
+Utlösarindex
+Utlösarregler

@@ -702,3 +702,8 @@ Mediaspelarentiteterna
 # Home Assistant Core Wake-on-LAN integration and LG webOS platform
 Wake-on-LAN
 webOS
+
+# Home Assistant Core Belkin WeMo humidifier integration
+WeMo
+WeMo-luftfuktare
+WeMo-luftfuktarens
