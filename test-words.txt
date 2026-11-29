@@ -153,6 +153,8 @@ Ecoforest-enhet
 Ecoforest-enheten
 Ecohub
 Electric
+Elgato
+Elgato-lampa
 Elk-M1
 Elk-M1-användaren
 Elvia
@@ -930,6 +932,8 @@ e2-slutpunkt
 e2-slutpunkten
 e2:s
 eco-läge
+ecobee
+ecobee-termostat
 ecosmart
 ecosmart-appen
 ecosmart-konto
@@ -998,6 +1002,7 @@ fällningssensorn
 färgundersampling
 färgundersamplingen
 förbikoppling
+förbikopplingen
 förbryggning
 förbryggningen
 förbryggnings

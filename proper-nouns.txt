@@ -136,6 +136,7 @@ ETS
 Ecoforest
 Ecohub
 Electric
+Elgato
 Elk-M1
 Elvia
 Ember
@@ -589,6 +590,7 @@ certifikatfilernas
 certifikatfilers
 dnsmasq
 eARC
+ecobee
 ecosmart
 gRPC
 iBeacon

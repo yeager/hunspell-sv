@@ -362,3 +362,4 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 - Add the Swedish audio term `equalizer` and its definite form to both dictionaries and spelling regressions after Home Assistant Core review exposed a false positive. Spotify uses the Swedish form `equalizern`: https://support.spotify.com/se/article/equalizer/. No package release created.
 - Add the Audyssey product name to the curated proper-noun list, both dictionaries and the spelling regressions after current Denon Core strings exposed a false positive. No package release created.
+- Add the valid definite form `förbikopplingen` and the Elgato/ecobee brand names with Swedish integration compounds to both dictionaries and spelling regressions after HA Core review exposed missing vocabulary. No package release created.
