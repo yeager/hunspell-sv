@@ -1,3 +1,5 @@
+- Add Swedish GitHub terminology `pull-begäran` and `pull-begäranden` after Core review found valid compounds missing from Hunspell; add spelling regressions. No package release created.
+
 - Add the established chemical name `arsin` and its Swedish inflections after a Home Assistant review surfaced a Hunspell false positive. NE and the ILO chemical safety card attest the term. Add regression coverage; no package release created.
 
 ## 2026.11.29
