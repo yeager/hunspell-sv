@@ -1527,3 +1527,6 @@ LiDAR
 LiDAR-sensor
 LiDAR-sensorn
 VibraRise
+NAT-loopback
+Alice
+Alice-blå

@@ -349,3 +349,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add reviewed Kaleidescape screen-mask, P1 Monitor tariff, video-sampling and Home Assistant identifier vocabulary (`Cinemascape`, `dukmask`, `färgundersampling`, `eltariffperiod`, EOTF, RSSI, IEEE and OTBR) with regression forms. No package release created.
 
 - Add the Home Assistant proper noun `VibraRise` and the reviewed `LiDAR` sensor spellings to both dictionaries and regression vocabulary. No package release created.
+
+- Add the established networking compound `NAT-loopback` after the reviewed Tailscale API label required the Swedish form. No package release created.
+
+- Add the Swedish proper-name compound `Alice-blå` and networking term `NAT-loopback` to both dictionaries and regression vocabulary. No package release created.

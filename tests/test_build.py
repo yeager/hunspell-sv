@@ -86,7 +86,8 @@ class BuildTests(unittest.TestCase):
                      'aviseringstaggar', 'aviseringstaggarna', 'PM5',
                      'Transmogrifier', 'Transmogrifier-komponenten',
                      'AirQ', 'Climate', 'Pure', 'TVOC', 'Pure-känslighet',
-                     'LiDAR', 'LiDAR-sensor', 'LiDAR-sensorn', 'VibraRise'})
+                     'LiDAR', 'LiDAR-sensor', 'LiDAR-sensorn', 'VibraRise',
+                     'NAT-loopback', 'Alice-blå'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):
