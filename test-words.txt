@@ -1371,3 +1371,7 @@ reläservrarnas
 GIOŚ-server
 
 GIOŚ-servern
+Riemannsumma
+Riemannintegralsensor
+derivatasensor
+Binärsensorgrupp
