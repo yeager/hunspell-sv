@@ -134,6 +134,26 @@ Türkiye
 Wu
 Zhongyuan
 
+# Home Assistant network and certificate terms verified during Core review
+DHCP
+DHCP-server
+LAN
+LAN-åtkomstkod
+LAN-åtkomstkoden
+LAN-åtkomstkoder
+LAN-åtkomstkoderna
+MQTT-brokerns
+PEM
+PEM-kodad
+PEM-kodade
+PEM-kodat
+certifikatfil
+certifikatfilen
+certifikatfiler
+certifikatfilerna
+certifikatfilers
+certifikatfilernas
+
 # Names encountered in current Home Assistant Core review
 Tibber
 OpenAI
