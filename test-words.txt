@@ -1507,3 +1507,7 @@ pull-begäran
 pull-begäranden
 Pull-begäran
 Pull-begäranden
+läckagepuls
+läckagepulsen
+läckagepulser
+läckagepulserna

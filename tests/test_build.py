@@ -80,7 +80,9 @@ class BuildTests(unittest.TestCase):
         good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid',
                      'arsin', 'arsinen', 'arsiner', 'arsinerna',
                      'pull-begäran', 'pull-begäranden',
-                     'Pull-begäran', 'Pull-begäranden'})
+                     'Pull-begäran', 'Pull-begäranden',
+                     'läckagepuls', 'läckagepulsen', 'läckagepulser',
+                     'läckagepulserna'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):
