@@ -327,3 +327,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the Swedish chemical name `metantiol`, the reviewed meteorological compound `molntäckning`, and the Home Assistant BAF product term `autokomfort` (plus inflections) to both dictionaries and regression vocabulary. Sources: Tullverket chemical nomenclature, SMHI meteorological usage, and the reviewed Home Assistant source. No package release created.
 
 - Add BAF's Swedish term `dimring`, the Home Assistant technical forms TLD and SSID, and the product feature name Whoosh to the dictionaries and regression vocabulary after reviewed localization flagged them. No package release created.
+
+- Add reviewed Home Assistant terms for 3D printing, Environment Canada and EDL21: filament, ikonkod, utskriftsfas, väderråd, klimatisering, Humidex, AQHI and tariff labels T1/T2. Include inflections and regression vocabulary. No package release created.

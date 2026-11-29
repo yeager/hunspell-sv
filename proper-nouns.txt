@@ -627,3 +627,6 @@ RaspBee
 apcupsd
 
 Whoosh
+
+AQHI
+Humidex
