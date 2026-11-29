@@ -88,7 +88,11 @@ class BuildTests(unittest.TestCase):
                      'AirQ', 'Climate', 'Pure', 'TVOC', 'Pure-känslighet',
                      'LiDAR', 'LiDAR-sensor', 'LiDAR-sensorn', 'VibraRise',
                      'NAT-loopback', 'Alice-blå', 'Ping', 'ping',
-                     'pingpaket', 'pingpaketen', 'PCP', 'NAT-PMP', 'UPnP', 'Zodiac'})
+                     'pingpaket', 'pingpaketen', 'PCP', 'NAT-PMP', 'UPnP', 'Zodiac',
+                     'Blomvit', 'blomvit', 'Dimrosa', 'dimrosa', 'Djuprosa', 'djuprosa',
+                     'Gainsboro-grå', 'gainsboro-grå', 'Mellanlila', 'mellanlila',
+                     'Papayavisp', 'papayavisp', 'Rosenbrun', 'rosenbrun',
+                     'Gullrisgul', 'gullrisgul'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

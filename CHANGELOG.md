@@ -355,3 +355,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the Swedish proper-name compound `Alice-blå` and networking term `NAT-loopback` to both dictionaries and regression vocabulary. No package release created.
 
 - Add the reviewed networking terms `Ping`, `pingpaket` and `pingpaketen`, Tailscale protocol labels PCP/NAT-PMP/UPnP, and the Home Assistant integration name Zodiac to dictionaries and regression vocabulary. No package release created.
+
+- Add Swedish Home Assistant and CSS color compounds verified against the Swedish FOSS terminology corpus and the reviewed Inkscape palette: Blomvit, Dimrosa, Djuprosa, Gainsboro-grå, Mellanlila, Papayavisp, Rosenbrun and Gullrisgul (including lowercase forms). No package release created.
