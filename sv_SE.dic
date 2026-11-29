@@ -1,4 +1,4 @@
-280423
+280425
 ,/1
 ---
 -/!b
@@ -137590,6 +137590,7 @@ ljusstråles
 ljusstump/ADGvY
 ljusstyrd/OY
 ljusstyrka/AEGY
+ljusstyrkeläge/XY
 ljusstyrkenivå/XY
 ljusstyrkenivån
 ljusstyrkeomfång/XY
@@ -280422,3 +280423,4 @@ select-entiteten
 select-entiteter
 RTSP-transportprotokoll
 RTSP-transportprotokollet
+ikontema/XY

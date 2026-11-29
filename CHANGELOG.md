@@ -1,5 +1,9 @@
 ## 2026.11.29
 
+- Add the valid Swedish compound `ikontema` to both dictionaries and spelling regressions after GIMP Help review found it missing. No package release created.
+
+- Add the established Swedish compound `ljusstyrkeläge` to both dictionaries after Home Assistant Core review found it missing. The spelling appears in Swedish manuals from [Samsung](https://static.elongroup.se/Document/Article/132113/manual-diskmaskiner-samsung-dw60j9970bbet.pdf), [Honda](https://d3rur0l55cri1p.cloudfront.net/uploads/sites/23/2024/04/CB650RA_CBR650RA_2024_instruktionsbok_SWE.pdf) and [Elgato](https://help.elgato.com/hc/sv/articles/25913101326989-Key-Light-Neo-snabbstartsguide). No package release created.
+
 - Accept `GIOŚ-server` and its definite form after a correct Home Assistant system-status compound was flagged in context; add both as proper-name regressions. No additional package release created today.
 
 - Add the established inflections of `reläserver` to both dictionaries and spelling regression data after Swedish Home Assistant Cloud text exposed that the existing `reläserver` entry did not generate the definite form. No additional package release created today.
