@@ -307,3 +307,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the reviewed Swedish compound `mikronätsdrift` to both dictionaries and regression vocabulary after Home Assistant Core review identified the valid term. No package release created.
 
 - Add reviewed Home Assistant compounds `Riemannsumma`, `Riemannintegralsensor`, `derivatasensor`, and `Binärsensorgrupp` to both dictionaries and regression vocabulary. No package release created.
+
+- Add the Fibaro brand compounds, the established Home Assistant `select-entitet` form, and `RTSP-transportprotokoll` to the Swedish vocabulary and regression list. No package release created.

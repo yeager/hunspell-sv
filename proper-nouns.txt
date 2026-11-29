@@ -581,3 +581,4 @@ Soma
 GIOŚ-server
 
 GIOŚ-servern
+Fibaro
