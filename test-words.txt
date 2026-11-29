@@ -1331,3 +1331,8 @@ värmekretspumpen
 värmekretspumpar
 värmekretspumparna
 värmekretspumpens
+laddbox
+laddboxen
+laddboxar
+laddboxarna
+laddboxens

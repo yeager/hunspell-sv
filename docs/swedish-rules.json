@@ -457,7 +457,8 @@
       "caution": "Bedöm etablerade skrivsätt, betydelse och läsbarhet för den enskilda sammansättningen.",
       "action": "Godta granskade svenska sammansättningar som följer huvudregeln.",
       "sources": [
-        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
+        "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf",
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
       ],
       "dictionary_scope": "word"
     }

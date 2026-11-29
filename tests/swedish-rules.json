@@ -2889,6 +2889,61 @@
       "sources": [
         "https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf"
       ]
+    },
+    {
+      "id": "T260",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddbox",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T261",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxen",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T262",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxar",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T263",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxarna",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
+    },
+    {
+      "id": "T264",
+      "rule": "R37",
+      "scope": "word",
+      "text": "laddboxens",
+      "expected_accept": true,
+      "basis": "Etablerad svensk term för anslutningspunkt till laddningsbara bilar; ordformerna följer vanligt substantivböjningsmönster.",
+      "sources": [
+        "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
+      ]
     }
   ]
 }
