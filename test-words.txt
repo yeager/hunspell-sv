@@ -1358,3 +1358,12 @@ SolarEdge-anläggnings-ID
 
 Soma
 Soma-integrationen
+
+reläserver
+reläservern
+reläservers
+reläserverns
+reläservrar
+reläservrarna
+reläservrars
+reläservrarnas
