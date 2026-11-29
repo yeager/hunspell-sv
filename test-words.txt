@@ -990,7 +990,8 @@ Portainer
 SQLite
 Electric
 Kiwi
-ENGIE Belgium
+ENGIE
+Belgium
 ENGIE-användarhantering
 ENGIE-konto
 Portainers
@@ -1237,12 +1238,14 @@ NAS:ens
 Ready
 Routeplanner
 SG
-SG Ready
+SG
+Ready
 SofarCloud
 SofarCloud-appen
 Station
 Surveillance
-Surveillance Station
+Surveillance
+Station
 VLP
 VLP-filen
 Växelriktarläge
@@ -1323,3 +1326,8 @@ jonisatorer
 jonisatorerna
 jonisatorernas
 AUX-relä
+värmekretspump
+värmekretspumpen
+värmekretspumpar
+värmekretspumparna
+värmekretspumpens

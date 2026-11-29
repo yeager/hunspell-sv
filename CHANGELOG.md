@@ -6,6 +6,8 @@
 
 ## Unreleased
 
+- Add the established Swedish heating term `värmekretspump` and its standard inflections to both dictionaries and spelling regressions after HA Core review exposed a false positive. Swedish manufacturer manuals use `värmekretspump` and `värmekretspumpen`, including [Bosch Home Comfort documentation](https://www.bosch-homecomfort.se/globalassets/content-images/dokumentbibliotek/handbocker/luftvatten/anvandarhandledning_ehp_aw.pdf). No additional package release created today.
+
 - Add the valid Swedish technical compound `AUX-relä` to both dictionaries and spelling regression data after Home Assistant MyPV review identified a Hunspell false positive. The Swedish compound uses a hyphen after the uppercase abbreviation. No package release created.
 
 - Add the established Swedish term `jonisator` and its regular inflections to both dictionaries and spelling regression data after Home Assistant NeoPool review exposed a false Hunspell flag. SOU 1989:62 uses the term for an ion-generating device: https://lagen.se/forarbeten/sou/1989-62. No package release created.
