@@ -379,3 +379,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add Swedish GPIO pin, room-unit, away-mode and outside-temperature-correction vocabulary exposed by the Home Assistant Core review, with regression coverage. No package release created.
 
 - Add source-verified 24-hour, LRU-cache, Pi-hole, Pilight and Prosegur terms and compounds from Home Assistant Core review, with spelling regressions. No package release created.
+
+- Add source-verified RainMachine and QPF/RAIN weather-data terms and the kPa unit from Home Assistant Core review, with spelling regressions. No package release created.
+
+- Add verified Rain Bird and QVR product names, GUID and weather-data codes, SI unit MJ, relative-humidity abbreviation RH, and the Swedish hydrology term evapotranspiration with regression coverage. No package release created.

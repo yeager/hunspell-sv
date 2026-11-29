@@ -654,3 +654,17 @@ LRU
 Pi-hole
 Pilight
 Prosegur
+
+# Home Assistant Core RainMachine brand and weather data identifiers
+QPF
+RAIN
+RainMachine
+
+# Home Assistant Core QVR, GUID, Rain Bird, RainMachine weather and hydrology terms
+Bird
+GUID
+QVR
+Rain
+Rain Bird
+RainMachine
+WNUM
