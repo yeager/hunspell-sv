@@ -6,6 +6,9 @@
 
 ## Unreleased
 
+- Add valid Home Assistant compounds `reglagelås` and `köobjekt` with inflections to both Swedish dictionaries after Core review surfaced false Hunspell flags. No package release created.
+
+
 - Add validated Home Assistant MQTT, DHCP and PEM compounds and inflections (`MQTT-brokerns`, `DHCP-server`, `PEM-kodad` and certificate-file forms) after Core review exposed false spelling flags. No package release created.
 
 
