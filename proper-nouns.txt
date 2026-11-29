@@ -638,3 +638,7 @@ motionEye
 Netatmo
 TDBU
 Welcome
+
+# Home Assistant Core Nuki Opener product name, reviewed 2026-11-29
+Nuki
+Opener

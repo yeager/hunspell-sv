@@ -371,3 +371,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the MinIO bucket term and Swedish inflections, plus source-verified MinIO, Mill and Litter-Robot names with regression coverage after Home Assistant Core review. No package release created.
 
 - Add Swedish Modbus holding-register and MotionEye overlay terms plus source-verified MotionEye, Neato, Netatmo, TDBU and Welcome names with spelling regressions after Home Assistant Core review. No package release created.
+
+- Add the Swedish imperative and passive `förbikoppla` forms plus the source-verified Nuki Opener product name and compounds to both dictionaries with regression coverage. No package release created.

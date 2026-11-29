@@ -1608,3 +1608,10 @@ textöverlägget
 textöverläggs
 motionEye-åtgärd
 Netatmos
+
+förbikoppla
+förbikopplas
+Nuki
+Opener
+Nuki-öppnare
+Nuki-öppnaren
