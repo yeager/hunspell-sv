@@ -1615,3 +1615,6 @@ Nuki
 Opener
 Nuki-öppnare
 Nuki-öppnaren
+
+OpenTherm
+OpenTherm-gatewayen
