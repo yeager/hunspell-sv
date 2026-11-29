@@ -383,3 +383,9 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add source-verified RainMachine and QPF/RAIN weather-data terms and the kPa unit from Home Assistant Core review, with spelling regressions. No package release created.
 
 - Add verified Rain Bird and QVR product names, GUID and weather-data codes, SI unit MJ, relative-humidity abbreviation RH, and the Swedish hydrology term evapotranspiration with regression coverage. No package release created.
+
+## 2026-11-30
+
+- Added Home Assistant HVAC terminology and established integration/product names
+  (HVAC, RFLink, ScreenLogic, Sensibo, Remember The Milk), including verified
+  Swedish compounds used in reviewed UI strings.

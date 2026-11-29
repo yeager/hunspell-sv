@@ -1,4 +1,4 @@
-168443
+168455
 -/-06XY
 -/!b
 ---
@@ -168442,3 +168442,15 @@ evapotranspiration
 MJ
 RH
 WNUM
+HVAC
+HVAC-läge
+Milk
+Remember
+RFLink
+RFLink-enhets-ID
+ScreenLogic
+ScreenLogic-färgläget
+ScreenLogic-gatewayen
+Sensibo
+Sensibo-enhetens
+Sensibo-enheten

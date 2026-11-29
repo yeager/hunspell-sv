@@ -1660,3 +1660,15 @@ evapotranspiration
 MJ
 RH
 WNUM
+HVAC
+HVAC-läge
+Milk
+Remember
+RFLink
+RFLink-enhets-ID
+ScreenLogic
+ScreenLogic-färgläget
+ScreenLogic-gatewayen
+Sensibo
+Sensibo-enhetens
+Sensibo-enheten

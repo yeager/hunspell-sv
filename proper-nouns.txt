@@ -668,3 +668,17 @@ Rain
 Rain Bird
 RainMachine
 WNUM
+
+# Home Assistant Core HVAC and integration product names (reviewed 2026-11-30)
+HVAC
+HVAC-läge
+Milk
+Remember
+RFLink
+RFLink-enhets-ID
+ScreenLogic
+ScreenLogic-färgläget
+ScreenLogic-gatewayen
+Sensibo
+Sensibo-enhetens
+Sensibo-enheten
