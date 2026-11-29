@@ -481,6 +481,8 @@ OpenWrt
 Opower
 Opower-integrationen
 PAC
+PCK
+PCK-kommando
 PCP
 PM0
 PM1
@@ -1190,6 +1192,8 @@ läsbegäran
 läsljud
 lågpassfiltrering
 lågpassutsmetning
+låstid
+låstiden
 lödspets
 lödspetsar
 lödspetsarna

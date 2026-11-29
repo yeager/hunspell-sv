@@ -364,3 +364,4 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the Audyssey product name to the curated proper-noun list, both dictionaries and the spelling regressions after current Denon Core strings exposed a false positive. No package release created.
 - Add the valid definite form `förbikopplingen` and the Elgato/ecobee brand names with Swedish integration compounds to both dictionaries and spelling regressions after HA Core review exposed missing vocabulary. No package release created.
 - Add Swedish alarm/key-sequence terms, `frasnummer` and `förbikopplar`, and HA integration/software names Facebox, Evohome and FFmpeg with regression coverage after Core review exposed missing vocabulary. No package release created.
+- Add the Swedish compound `låstid` and the LCN protocol acronym PCK to both dictionaries and spelling regressions after HA Core review exposed false positives. No package release created.

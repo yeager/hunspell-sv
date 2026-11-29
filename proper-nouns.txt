@@ -365,6 +365,7 @@ OpenThread
 OpenWrt
 Opower
 Oracle
+PCK
 PCP
 PEM
 PEM-kodad
