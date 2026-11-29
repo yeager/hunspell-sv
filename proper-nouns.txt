@@ -598,3 +598,5 @@ OpenALPR
 U.S.
 Rhasspy
 USCIS
+ZHA
+Zigbee2MQTT

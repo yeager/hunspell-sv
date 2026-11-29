@@ -1383,3 +1383,5 @@ select-entiteten
 select-entiteter
 RTSP-transportprotokoll
 RTSP-transportprotokollet
+ZHA
+Zigbee2MQTT

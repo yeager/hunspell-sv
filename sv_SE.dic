@@ -1,4 +1,4 @@
-280449
+280451
 ,/1
 ---
 -/!b
@@ -280448,3 +280448,5 @@ okonfigurerade
 tvåstegsverifiering
 Rhasspy
 USCIS
+ZHA
+Zigbee2MQTT
