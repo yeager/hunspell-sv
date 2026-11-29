@@ -1,5 +1,7 @@
 ## 2026.11.29
 
+- Add the valid Home Assistant names `Ecohub`, `FullTopic`, `Lidarr`, `Melnor`, `Nobø`, `Tasmota`, `iBeacon`, `iCloud`, and `Tracker` to dictionary and spelling regression data. No package release created.
+
 - Add the Home Assistant product names `ZHA` and `Zigbee2MQTT` to both dictionaries and spelling regression coverage after valid integration strings flagged them. No package release created.
 
 - Add verified Home Assistant terms `barnnod`, `Verisure`, `Withings`, `BLE-sensor`, `tvåstegsverifiering`, `auktoriseringskod`, and `okonfigurerad` forms, plus the Rhasspy and USCIS names. No new package release created.
