@@ -1511,3 +1511,10 @@ läckagepuls
 läckagepulsen
 läckagepulser
 läckagepulserna
+aviseringstagg
+aviseringstaggen
+aviseringstaggar
+aviseringstaggarna
+PM5
+Transmogrifier
+Transmogrifier-komponenten

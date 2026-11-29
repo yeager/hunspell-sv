@@ -1,3 +1,5 @@
+- Add reviewed Home Assistant terms `aviseringstagg`, `PM5`, and the Kitchen Sink component name `Transmogrifier` with compound coverage after Core review; add regressions. No package release created.
+
 - Add Swedish RainMachine compound `läckagepuls` and its inflections after Core review identified the flow sensor count as pulses rather than clicks; add regression coverage. No package release created.
 
 - Add Swedish GitHub terminology `pull-begäran` and `pull-begäranden` after Core review found valid compounds missing from Hunspell; add spelling regressions. No package release created.
