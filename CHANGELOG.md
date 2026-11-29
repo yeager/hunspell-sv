@@ -369,3 +369,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add Swedish LCN relay-state and LIFX effect terminology plus source-confirmed LIFX device/effect names to both dictionaries and spelling regressions after current Home Assistant Core review exposed missing vocabulary. No package release created.
 
 - Add the MinIO bucket term and Swedish inflections, plus source-verified MinIO, Mill and Litter-Robot names with regression coverage after Home Assistant Core review. No package release created.
+
+- Add Swedish Modbus holding-register and MotionEye overlay terms plus source-verified MotionEye, Neato, Netatmo, TDBU and Welcome names with spelling regressions after Home Assistant Core review. No package release created.

@@ -629,3 +629,12 @@ Clean
 Litter-Robot
 Mill
 MinIO
+
+# Home Assistant Core Modbus, MotionEye, Neato and Netatmo names, reviewed 2026-11-29
+Botvac
+D7
+Modbus
+motionEye
+Netatmo
+TDBU
+Welcome
