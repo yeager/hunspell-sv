@@ -1584,3 +1584,12 @@ relästatus
 relästatusen
 Clean-lampa
 Clean-lampan
+Litter-Robot
+Mill
+MinIO
+bucket
+bucketen
+bucketar
+bucketarna
+Mill-enheter
+Mill-enheterna

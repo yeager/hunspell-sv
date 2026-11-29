@@ -624,3 +624,8 @@ Morph
 Move
 Tiles
 Clean
+
+# Home Assistant Core MinIO, Mill and Litter-Robot terms, reviewed 2026-11-29
+Litter-Robot
+Mill
+MinIO
