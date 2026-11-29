@@ -2944,6 +2944,61 @@
       "sources": [
         "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-elbilsladdare/"
       ]
+    },
+    {
+      "id": "T265",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordosering",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T266",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringen",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T267",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringar",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T268",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringarna",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
+    },
+    {
+      "id": "T269",
+      "rule": "R37",
+      "scope": "word",
+      "text": "klordoseringens",
+      "expected_accept": true,
+      "basis": "Svensk vatten- och dricksvattenfackterm; Livsmedelsverket använder ordet klordosering. Böjningarna följer samma substantivmönster.",
+      "sources": [
+        "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/rapporter/2018/2018-handbok-dricksvattenrisker-cyanotoxiner-i-dricksvatten.pdf"
+      ]
     }
   ]
 }
