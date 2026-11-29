@@ -1,5 +1,7 @@
 ## 2026.11.29
 
+- Add `väderkod` and its inflections to both dictionaries and spelling regression data; this valid Swedish compound was flagged during Home Assistant Core terminology review. No additional package release created today.
+
 - Add the established electricity-quality compound `spänningsdipp` with inflections and the general compound `rumsstorlek` to both dictionaries and spelling regression data. `spänningsdipp` is used by Svenska kraftnät for short voltage dips ([technical guideline](https://www.svk.se/siteassets/aktorsportalen/entreprenorer-i-elnatet/tekniska-riktlinjer/tr06/teknisk-riktlinje-elkvalitet-tr06-utgava-1.0.pdf)); no additional package release created today.
 
 - Add the valid Home Assistant names `Ecohub`, `FullTopic`, `Lidarr`, `Melnor`, `Nobø`, `Tasmota`, `iBeacon`, `iCloud`, and `Tracker` to dictionary and spelling regression data. No package release created.

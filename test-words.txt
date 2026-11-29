@@ -1403,3 +1403,7 @@ rumsstorlek
 rumsstorleken
 rumsstorlekar
 rumsstorlekarna
+väderkod
+väderkoden
+väderkoder
+väderkoderna
