@@ -1,5 +1,7 @@
 ## 2026.11.29
 
+- Add the established Home Assistant term `autentiseringskod` to both dictionaries after Swedish review identified a valid compound missing from Hunspell. No new package release created.
+
 - Accept `GIOŚ-server` and its definite form after a correct Home Assistant system-status compound was flagged in context; add both as proper-name regressions. No additional package release created today.
 
 - Add the established inflections of `reläserver` to both dictionaries and spelling regression data after Swedish Home Assistant Cloud text exposed that the existing `reläserver` entry did not generate the definite form. No additional package release created today.

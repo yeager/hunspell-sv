@@ -582,3 +582,6 @@ GIOŚ-server
 
 GIOŚ-servern
 Fibaro
+Bose
+Laundrify
+SoundTouch
