@@ -331,3 +331,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add reviewed Home Assistant terms for 3D printing, Environment Canada and EDL21: filament, ikonkod, utskriftsfas, väderråd, klimatisering, Humidex, AQHI and tariff labels T1/T2. Include inflections and regression vocabulary. No package release created.
 
 - Add reviewed Efergy, Litter-Robot, Flux LED and legacy Flipr vocabulary (`elbudget`, `kattströnivå`, `klorstatus`, `redox`, `IC-typ`) and the Flick Electric product name to the dictionaries and regression corpus. No package release created.
+
+- Add the reviewed Home Assistant compounds `kiosklås` and `brytarlås`, and recognize DSMR, QNAP and LOQED as technical/proper names used in Swedish compound forms. Add regression words; no package release created.

@@ -632,3 +632,7 @@ AQHI
 Humidex
 
 Flick
+DSMR
+QNAP
+LOQED
+Smartlock

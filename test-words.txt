@@ -1464,3 +1464,11 @@ klorstatusen
 redox
 IC-typ
 Flick
+kiosklås
+brytarlås
+DSMR
+QNAP
+LOQED
+Molnanslutning
+QNAP-NAS
+Smartlock
