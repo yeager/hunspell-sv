@@ -365,3 +365,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the valid definite form `förbikopplingen` and the Elgato/ecobee brand names with Swedish integration compounds to both dictionaries and spelling regressions after HA Core review exposed missing vocabulary. No package release created.
 - Add Swedish alarm/key-sequence terms, `frasnummer` and `förbikopplar`, and HA integration/software names Facebox, Evohome and FFmpeg with regression coverage after Core review exposed missing vocabulary. No package release created.
 - Add the Swedish compound `låstid` and the LCN protocol acronym PCK to both dictionaries and spelling regressions after HA Core review exposed false positives. No package release created.
+
+- Add Swedish LCN relay-state and LIFX effect terminology plus source-confirmed LIFX device/effect names to both dictionaries and spelling regressions after current Home Assistant Core review exposed missing vocabulary. No package release created.

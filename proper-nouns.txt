@@ -613,3 +613,14 @@ wBox
 Älvsborg
 Örebro
 Östergötland
+# Home Assistant Core LIFX device and effect names, reviewed 2026-11-29
+Beam
+Candle
+Flame
+HEV
+Lightstrip
+LIFX
+Morph
+Move
+Tiles
+Clean
