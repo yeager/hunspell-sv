@@ -77,7 +77,8 @@ class BuildTests(unittest.TestCase):
                      'SmartyPlants', 'SmartyPlants-appen', 'WiZ', 'WiZ-enheten',
                      'Acmeda', 'Acmeda-hubben', 'Rejseplanen.dk', 'pollning',
                      'pollningen', 'pollningar', 'pollningarna', 'pollningsintervall'})
-        good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid'})
+        good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid',
+                     'arsin', 'arsinen', 'arsiner', 'arsinerna'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

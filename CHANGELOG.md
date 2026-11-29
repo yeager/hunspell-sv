@@ -1,3 +1,5 @@
+- Add the established chemical name `arsin` and its Swedish inflections after a Home Assistant review surfaced a Hunspell false positive. NE and the ILO chemical safety card attest the term. Add regression coverage; no package release created.
+
 ## 2026.11.29
 
 - Add `väderkod` and its inflections to both dictionaries and spelling regression data; this valid Swedish compound was flagged during Home Assistant Core terminology review. No additional package release created today.
