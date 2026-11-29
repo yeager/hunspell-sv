@@ -1530,3 +1530,11 @@ VibraRise
 NAT-loopback
 Alice
 Alice-blå
+Ping
+ping
+pingpaket
+pingpaketen
+PCP
+NAT-PMP
+UPnP
+Zodiac

@@ -87,7 +87,8 @@ class BuildTests(unittest.TestCase):
                      'Transmogrifier', 'Transmogrifier-komponenten',
                      'AirQ', 'Climate', 'Pure', 'TVOC', 'Pure-känslighet',
                      'LiDAR', 'LiDAR-sensor', 'LiDAR-sensorn', 'VibraRise',
-                     'NAT-loopback', 'Alice-blå'})
+                     'NAT-loopback', 'Alice-blå', 'Ping', 'ping',
+                     'pingpaket', 'pingpaketen', 'PCP', 'NAT-PMP', 'UPnP', 'Zodiac'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

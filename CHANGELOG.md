@@ -353,3 +353,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the established networking compound `NAT-loopback` after the reviewed Tailscale API label required the Swedish form. No package release created.
 
 - Add the Swedish proper-name compound `Alice-blå` and networking term `NAT-loopback` to both dictionaries and regression vocabulary. No package release created.
+
+- Add the reviewed networking terms `Ping`, `pingpaket` and `pingpaketen`, Tailscale protocol labels PCP/NAT-PMP/UPnP, and the Home Assistant integration name Zodiac to dictionaries and regression vocabulary. No package release created.

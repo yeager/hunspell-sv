@@ -645,3 +645,7 @@ OTBR
 LiDAR
 VibraRise
 Alice
+PCP
+NAT-PMP
+UPnP
+Zodiac
