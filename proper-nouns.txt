@@ -645,3 +645,12 @@ Opener
 
 # Home Assistant Core OpenTherm Gateway product name, reviewed 2026-11-29
 OpenTherm
+
+# Home Assistant Core OpenTherm GPIO, room unit and outdoor temperature terms
+GPIO
+
+# Home Assistant Core Pi-hole, Pilight, Prosegur and LRU vocabulary
+LRU
+Pi-hole
+Pilight
+Prosegur

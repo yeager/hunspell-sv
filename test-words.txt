@@ -1618,3 +1618,25 @@ Nuki-öppnaren
 
 OpenTherm
 OpenTherm-gatewayen
+
+GPIO-pinne
+GPIO-pinnen
+GPIO-pinnar
+GPIO-pinnarna
+bortaläge
+rumsenhet
+rumsenheten
+rumsenheter
+rumsenheterna
+utetemperaturkorrigering
+
+LRU
+LRU-cache
+LRU-cacher
+LRU-statistik
+Pi-hole
+Pi-hole-instanser
+Pilight
+Pilight-enheten
+Prosegur
+Prosegur-kamera

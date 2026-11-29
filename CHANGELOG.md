@@ -375,3 +375,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the Swedish imperative and passive `förbikoppla` forms plus the source-verified Nuki Opener product name and compounds to both dictionaries with regression coverage. No package release created.
 
 - Add the source-verified OpenTherm product name and its Swedish gateway compound to both dictionaries with regression coverage. No package release created.
+
+- Add Swedish GPIO pin, room-unit, away-mode and outside-temperature-correction vocabulary exposed by the Home Assistant Core review, with regression coverage. No package release created.
+
+- Add source-verified 24-hour, LRU-cache, Pi-hole, Pilight and Prosegur terms and compounds from Home Assistant Core review, with spelling regressions. No package release created.
