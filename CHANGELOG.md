@@ -1,5 +1,7 @@
 ## 2026.11.29
 
+- Add the Home Assistant integration name `Soma` to both dictionaries and product-name regression coverage after localized `Soma-integrationen` was flagged. No new package release created.
+
 - Add `Plex` and `SolarEdge` to the curated product-name inventory and both dictionaries. Regression coverage accepts `Plex-servern` and `SolarEdge-anläggnings-ID`, two valid forms flagged during Home Assistant Core review. No new package release created.
 
 - Add `AUX-relä` to both Hunspell-SV dictionaries and regression coverage after Home Assistant MyPV review found a valid Swedish technical compound incorrectly flagged. Verified in both dictionaries and the 19-test suite.

@@ -1355,3 +1355,6 @@ Plex-server
 Plex-servern
 SolarEdge
 SolarEdge-anläggnings-ID
+
+Soma
+Soma-integrationen

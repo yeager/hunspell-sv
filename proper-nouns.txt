@@ -574,3 +574,6 @@ HEPA
 # Home Assistant product and integration brands
 Plex
 SolarEdge
+
+# Home Assistant integration name
+Soma
