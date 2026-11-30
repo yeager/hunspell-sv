@@ -182,6 +182,16 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(build.check_hunspell(good, ROOT / name), set())
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_swedish_request_queue_compound(self):
+        # Established Swedish technical usage: Adobe Workfront and Microsoft ASP.NET docs.
+        good = {'begärandekö', 'begärandekön', 'begärandeköer',
+                'begärandeköerna', 'begärandekös', 'begärandeköns',
+                'begärandeköers', 'begärandeköernas'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(good, ROOT / name), set())
+
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_icon_theme_compound(self):
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

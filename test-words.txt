@@ -2157,3 +2157,11 @@ blockfelsfrekvenser
 blockfelsfrekvenserna
 blockfelsfrekvensernas
 blockfelsfrekvensers
+begärandekö
+begärandekön
+begärandeköer
+begärandeköerna
+begärandekös
+begärandeköns
+begärandeköers
+begärandeköernas
