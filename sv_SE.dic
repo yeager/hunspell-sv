@@ -1,4 +1,4 @@
-281132
+281138
 ,/1
 ---
 -/!b
@@ -281131,3 +281131,9 @@ MotionMount
 MotionMount-integrationen
 python-opendata-transport
 API-token
+Frunk
+frunk
+smartladdning
+smartladdningen
+EVSE
+Laddpunktstimer

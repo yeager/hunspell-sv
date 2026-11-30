@@ -2057,3 +2057,9 @@ Homelink
 MotionMount
 MotionMount-integrationen
 python-opendata-transport
+Frunk
+frunk
+smartladdning
+smartladdningen
+EVSE
+Laddpunktstimer

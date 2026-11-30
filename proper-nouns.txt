@@ -784,3 +784,7 @@ MotionMount
 python-opendata-transport
 API-token
 API-tokenen
+
+# Tesla Frunk UI term and Swedish smart-charging compounds verified in Home Assistant Core, 2026-11-30
+Frunk
+frunk
