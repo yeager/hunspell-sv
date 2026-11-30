@@ -2166,3 +2166,10 @@ begärandeköns
 begärandeköers
 begärandeköernas
 VOC-halt
+Chime
+Chime-enhet
+Chime-enheten
+Lektrico
+Lektrico-laddare
+Lektrico-laddaren
+WeatherFlow
