@@ -812,3 +812,9 @@ container
 containrar
 huvudrepeater
 huvudrepeatern
+
+# La Marzocco and TechnoVE product terms checked in Home Assistant Core, 2026-11-30
+TechnoVE
+TechnoVE-station
+Marzocco
+Marzocco-appen

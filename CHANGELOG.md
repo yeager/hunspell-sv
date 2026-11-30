@@ -1,5 +1,7 @@
 ## 2026-11-30
 
+- Add La Marzocco and TechnoVE product-name forms to both dictionaries and regression coverage. No package release created today.
+
 - Add reviewed HA terms for Lutron, YoLink, Life360, SpeakerHub, Docker containers, Roborock Cupid mode and Lutron repeaters to the dictionaries and regression coverage. No package release created today.
 
 - Add the reviewed Withings terms `Elektrodermal` and `visceralt`, and the Tedee product name and compounds, to both dictionaries and regression coverage. No package release created today.
