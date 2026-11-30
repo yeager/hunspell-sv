@@ -728,3 +728,6 @@ VelbusLink
 ViCare
 Viessmann
 Vizio
+
+# Google Mail service name encountered in Home Assistant Core review
+Mail

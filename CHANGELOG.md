@@ -1,3 +1,5 @@
+- Add the Google Mail service name `Mail` after Home Assistant Core review found it missing from Hunspell; add dictionary regression coverage. Source: Home Assistant Core Google Mail integration. No package release created today.
+
 - Add Sensibo names `AirQ`, `Climate`, `Pure`, `TVOC`, and `Pure-känslighet` to the Swedish dictionary regression set after the Core review; no package release created.
 
 - Add reviewed Home Assistant terms `aviseringstagg`, `PM5`, and the Kitchen Sink component name `Transmogrifier` with compound coverage after Core review; add regressions. No package release created.
