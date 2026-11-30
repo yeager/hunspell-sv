@@ -2046,3 +2046,14 @@ Tailwinds
 Tailwind-garageportsöppnare
 Tailwind-enhetens
 easyEnergy
+Laddgräns
+DROP
+Blue
+Current
+Connect
+Connect-appen
+EnergyZero
+Homelink
+MotionMount
+MotionMount-integrationen
+python-opendata-transport

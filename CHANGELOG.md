@@ -1,5 +1,13 @@
 ## 2026-11-30
 
+- Add the `python-opendata-transport` package name and Swedish API-token compounds to both dictionaries and spelling regression coverage. No package release created today.
+
+## 2026-11-30
+
+- Add the Swedish sensor term `Laddgräns` and verified Home Assistant proper names/compounds for DROP, Blue Current, EnergyZero, MotionMount and HomeLink to both dictionaries and spelling regression coverage. Source revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`. No package release created today.
+
+## 2026-11-30
+
 - Add Swedish energy-price and network compounds (`inmatningspris`, `API-slutpunkt`, `nedlänk`, `upplänk`), 3D-printing term `Hotend`, and verified PrusaLink/Tailwind/easyEnergy names and compounds to both dictionaries and spelling regressions. Evidence: HA Core source revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`. No package release created today.
 
 ## 2026-11-30

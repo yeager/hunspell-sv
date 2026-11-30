@@ -769,3 +769,18 @@ Prusa
 PrusaLink
 Tailwind
 easyEnergy
+
+# Home Assistant Core Swiss transport, DROP, Blue Current, EnergyZero, MotionMount and Tesla HomeLink labels, 2026-11-30
+DROP
+Blue
+Current
+Connect
+EnergyZero
+Homelink
+HomeLink
+MotionMount
+
+# python-opendata-transport package name and API token compound verified in HA Core, 2026-11-30
+python-opendata-transport
+API-token
+API-tokenen
