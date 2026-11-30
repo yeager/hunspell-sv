@@ -480,3 +480,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add `spärrlistad` and its reviewed inflections after Home Assistant Core terms required the Swedish adjective. Usage checked against [Folkets lexikon](https://folkets-lexikon.csc.kth.se/Lotsson/ord/frilista.html). No package release created.
 
 - Add `brisdrift` and its definite form to both dictionaries and spelling regression data after reviewing Renson ventilation terminology in Home Assistant Core. No package release created.
+
+- Add the valid definite form `radion` to both dictionaries and spelling regression data after a Home Assistant Core label flagged it as missing. No package release created.
