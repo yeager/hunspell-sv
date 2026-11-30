@@ -1979,3 +1979,7 @@ UID
 Smartfläktläge
 smartfläkten
 Vridassistans
+Somfy
+TaHoma
+TaHoma-box
+TaHoma-boxen
