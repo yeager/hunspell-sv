@@ -1,4 +1,4 @@
-168680
+168683
 -/-06XY
 -/!b
 ---
@@ -39,6 +39,8 @@
 a/r
 Airobot
 Assistant
+avluft
+avluften
 bitmask
 bitmasken
 bitmasker
@@ -65,6 +67,7 @@ kodplatsen
 Loudness-korrigering
 malayalam
 marathi
+Memcache
 mired
 modbus
 multicast

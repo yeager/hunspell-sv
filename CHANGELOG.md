@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `avluft` and its definite form plus the `Memcache` technology name to both dictionaries and spelling regression coverage after the reviewed Home Assistant Vallox and Nextcloud strings flagged them. The technical label `PM0.1` remains an identifier, not a dictionary word. No package release created today.
+
+## 2026-11-30
+
 - Add `Loudness-korrigering` and `Pekkontroller` with regression coverage after reviewing Sonos Core entity labels. The Swedish compounds resolve missing Hunspell flags in reviewed translations. No package release created today.
 
 ## 2026-11-30

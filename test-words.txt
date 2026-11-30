@@ -51,6 +51,8 @@ Assistant
 Audyssey
 Audyssey-inställningarna
 Auto
+avluft
+avluften
 Azure
 Azure-portalen
 BH1750
@@ -384,6 +386,7 @@ LoRaWAN-anslutningar
 LoRaWAN-servern
 Loudness-korrigering
 MELCloud
+Memcache
 MID-tillstånd
 MIDI-drivrutin
 MIME
