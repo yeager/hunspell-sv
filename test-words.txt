@@ -2063,3 +2063,8 @@ smartladdning
 smartladdningen
 EVSE
 Laddpunktstimer
+Elektrodermal
+visceralt
+Tedee
+Tedee-appen
+Tedee-lås

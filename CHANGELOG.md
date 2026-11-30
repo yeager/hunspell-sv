@@ -1,5 +1,7 @@
 ## 2026-11-30
 
+- Add the reviewed Withings terms `Elektrodermal` and `visceralt`, and the Tedee product name and compounds, to both dictionaries and regression coverage. No package release created today.
+
 - Add the HA V2C abbreviation `EVSE` and Swedish compound `laddpunktstimer` to the dictionaries and spelling regression coverage. No package release created today.
 
 - Add the Tesla UI term `Frunk` and Swedish compounds `smartladdning`/`smartladdningen` to both dictionaries and spelling regression coverage. No package release created today.

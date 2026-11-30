@@ -788,3 +788,10 @@ API-tokenen
 # Tesla Frunk UI term and Swedish smart-charging compounds verified in Home Assistant Core, 2026-11-30
 Frunk
 frunk
+
+# Withings clinical term and Tedee product names confirmed in Home Assistant Core, 2026-11-30
+Elektrodermal
+visceralt
+Tedee
+Tedee-appen
+Tedee-lås
