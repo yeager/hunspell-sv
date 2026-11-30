@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `nederläge` and `nederläget` to both dictionaries and regression coverage after reviewing Sensibo louver positions. No package release created today.
+
+## 2026-11-30
+
 - Add Swedish terms for Renson bypass levels, Tado geofencing, and ventilation breeze mode to both dictionaries and regression coverage after HA Core context review. No package release created today.
 
 ## 2026-11-30
