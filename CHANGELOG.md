@@ -1,5 +1,7 @@
 ## 2026-11-30
 
+- Add the established alarm term `avlarmning` to both dictionaries and spelling regressions after Hunspell flagged it in reviewed Home Assistant text. Swedish Alarm's terminology uses `avlarmning` and `på-/avlarmning` (https://support.svenskaalarm.se/sv/articles/2908747-ordlista). No package release created today.
+
 - Add the reviewed Swedish Home Assistant sensor term `VOC-halt` to both dictionaries and spelling regressions. No package release created today.
 
 - Add the verified telecommunications term `blockfelsfrekvens` and its inflections to both Hunspell dictionaries and spelling regressions. Evidence: https://www.elinor.se/samexistensmatningar-borgar-for-god-mottagning-i-bilen.html. No package release created today.
