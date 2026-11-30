@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add reviewed Home Assistant technical terms for X10, ISY/NodeServer, KEF frequency and phase settings, iperf3 and DIP-switch compounds, including their Swedish inflections. Regression coverage uses current Core source strings.
+
+## 2026-11-30
+
 - Add IFTTT and IHC compounds and the Insteon modem abbreviation `IM` with inflection coverage, following reviewed Home Assistant Core strings.
 
 ## 2026-11-30

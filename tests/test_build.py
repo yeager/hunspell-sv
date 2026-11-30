@@ -85,7 +85,18 @@ class BuildTests(unittest.TestCase):
                      'IFTTT-webhook', 'IFTTT-webhooken', 'IFTTT-webhooks',
                      'IFTTT-webhookarna', 'IHC-resurs', 'IHC-resursen',
                      'IHC-resursens', 'IHC-styrenhet', 'IHC-styrenheten',
-                     'IHC-styrenheter', 'IHC-styrenheterna', 'IM', 'IM:s'})
+                     'IHC-styrenheter', 'IHC-styrenheterna', 'IM', 'IM:s',
+                     'DIP-switch', 'DIP-switchen', 'DIP-switchens',
+                     'Faskorrigering', 'Faskorrigeringen', 'högpassfrekvens',
+                     'högpassfrekvensen', 'Högpassläge', 'iperf3',
+                     'iperf3-server', 'iperf3-servern', 'ISY', 'ISY-enhet',
+                     'ISY-enheten', 'ISY-enheter', 'ISY-mapp', 'ISY-mappen',
+                     'ISY-måttenhet', 'ISY-måttenheten', 'ISY-nod', 'ISY-noden',
+                     'ISY-program', 'ISY-programmet', 'ISY-programkommando',
+                     'ISY-programkommandot', 'lågpassfrekvens', 'lågpassfrekvensen',
+                     'NodeServer', 'NodeServer-nod', 'NodeServer-noder',
+                     'nodkommando', 'nodkommandot', 'UOM', 'X10', 'X10-huskod',
+                     'X10-huskoden'})
         good.update({'Aqara', 'Croma', 'Developer', 'Finder', 'Glances', 'Magic', 'SoH', 'Twinkly', 'Aqara-integrationen', 'Croma-TV', 'IR-TV', 'Twinkly-enhet', 'ersättningsapp'})
         good.update({'Imou', 'Imous', 'apphemlighet', 'apphemligheten',
                      'apphemligheter', 'apphemligheterna', 'datapunkttyp',
