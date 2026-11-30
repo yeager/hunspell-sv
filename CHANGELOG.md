@@ -554,3 +554,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added reviewed Swedish Home Assistant compounds for oscillation controls and a 30-minute timer label from batch 171. No package release created.
 
 - Added the Swedish Hubbgeneration compound, multifaktorautentisering, and Ubiquiti proper name found during Home Assistant Core batch 172. No package release created.
+
+- Added the missing `Ambi`, `Ambiclimate`, `Ambi Labs`, `Logi Circle`, and `Logitech` names and reviewed Swedish compounds from Home Assistant's legacy integration messages. Names verified against [Home Assistant Ambiclimate issue](https://github.com/home-assistant/core/issues/77095), [Logi Circle issue](https://github.com/home-assistant/core/issues/71945), and the current [WeatherFlow integration documentation](https://www.home-assistant.io/integrations/weatherflow). No package release created.

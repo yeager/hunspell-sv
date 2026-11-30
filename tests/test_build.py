@@ -108,6 +108,10 @@ class BuildTests(unittest.TestCase):
                      'SmartyPlants', 'SmartyPlants-appen', 'WiZ', 'WiZ-enheten',
                      'Acmeda', 'Acmeda-hubben', 'Rejseplanen.dk', 'pollning',
                      'pollningen', 'pollningar', 'pollningarna', 'pollningsintervall'})
+        good.update({'Ambi', 'Ambiclimate', 'Ambiclimate-integrationen',
+                     'Ambiclimate-tjänster', 'Circle', 'Circle-integrationen',
+                     'Circle-integrationer', 'Circle-integrationsposter',
+                     'Labs', 'Logi', 'Logitech'})
         good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid',
                      'arsin', 'arsinen', 'arsiner', 'arsinerna',
                      'pull-begäran', 'pull-begäranden',

@@ -841,3 +841,14 @@ Ecovacs
 OctoPrint
 TrueDetect
 Ubiquiti
+Ambi
+Ambiclimate
+Ambiclimate-integrationen
+Ambiclimate-tjänster
+Circle
+Circle-integrationen
+Circle-integrationer
+Circle-integrationsposter
+Labs
+Logi
+Logitech
