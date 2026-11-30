@@ -735,3 +735,11 @@ Mail
 # Logitech Harmony Hub product name reviewed in Home Assistant Core
 Harmony
 HEOS
+
+# Home Assistant HomeMatic and Homematic IP Core terminology reviewed 2026-11-30
+HAP
+SGTIN
+BidCoS-RF
+CCU
+Homegear
+XML-RPC

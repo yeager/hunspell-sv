@@ -1,3 +1,5 @@
+- Add the source terms `HAP`, `HAP:s`, `SGTIN`, `HAP-konfiguration`, `BidCoS-RF`, `CCU`, `Homegear`, `XML-RPC`, and the compound `klimatprofilsindex` to both dictionaries and spelling regressions after Home Assistant Core review. The product, protocol, and field terms are present in the reviewed `homematic`, `homematicip_cloud`, and `homekit` source strings.
+
 - Add the HEOS product name to both dictionaries and spelling regression coverage after it appeared in reviewed Home Assistant account strings.
 
 - Add `boostfunktion` and its Swedish inflections to both dictionaries and spelling regressions; this valid Hive service compound appeared repeatedly in the reviewed Home Assistant Core strings.

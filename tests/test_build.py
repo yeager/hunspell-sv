@@ -69,7 +69,10 @@ class BuildTests(unittest.TestCase):
                      'HEOS-konton', 'HEOS-kontona', 'råkommando', 'råkommandot',
                      'råkommandon', 'råkommandona', 'Råkommando', 'boostperiod',
                      'boostperioden', 'boostperioder', 'boostperioderna', 'Boostperiod',
-                     'boostfunktion', 'boostfunktionen', 'boostfunktioner', 'boostfunktionerna'})
+                     'boostfunktion', 'boostfunktionen', 'boostfunktioner', 'boostfunktionerna',
+                     'HAP', 'HAP:s', 'SGTIN', 'HAP-konfiguration', 'BidCoS-RF',
+                     'CCU', 'Homegear', 'XML-RPC', 'Klimatprofilsindex',
+                     'klimatprofilsindex', 'klimatprofilsindexet'})
         good.update({'Aqara', 'Croma', 'Developer', 'Finder', 'Glances', 'Magic', 'SoH', 'Twinkly', 'Aqara-integrationen', 'Croma-TV', 'IR-TV', 'Twinkly-enhet', 'ersättningsapp'})
         good.update({'Imou', 'Imous', 'apphemlighet', 'apphemligheten',
                      'apphemligheter', 'apphemligheterna', 'datapunkttyp',
