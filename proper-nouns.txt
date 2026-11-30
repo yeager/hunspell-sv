@@ -731,3 +731,7 @@ Vizio
 
 # Google Mail service name encountered in Home Assistant Core review
 Mail
+
+# Logitech Harmony Hub product name reviewed in Home Assistant Core
+Harmony
+HEOS

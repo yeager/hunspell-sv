@@ -1,3 +1,9 @@
+- Add the HEOS product name to both dictionaries and spelling regression coverage after it appeared in reviewed Home Assistant account strings.
+
+- Add `boostfunktion` and its Swedish inflections to both dictionaries and spelling regressions; this valid Hive service compound appeared repeatedly in the reviewed Home Assistant Core strings.
+
+- Add the Logitech product name `Harmony`, Home Assistant HEOS account compounds, and the Swedish compounds `råkommando` and `boostperiod` with inflections after Core review; add regression coverage to both dictionaries. Evidence: `homeassistant/components/harmony/strings.json`, `hdmi_cec/strings.json`, and `hive/strings.json` at the reviewed Core revision.
+
 - Add the Google Mail service name `Mail` after Home Assistant Core review found it missing from Hunspell; add dictionary regression coverage. Source: Home Assistant Core Google Mail integration. No package release created today.
 
 - Add Sensibo names `AirQ`, `Climate`, `Pure`, `TVOC`, and `Pure-känslighet` to the Swedish dictionary regression set after the Core review; no package release created.
