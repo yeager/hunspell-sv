@@ -12,6 +12,8 @@
 
 - Add the Home Assistant brand `Toon`, its Swedish compound `Toon-display` and inflection, plus `ljusstyrkeintervall` after the next Core strings exposed dictionary gaps. Add regression coverage; the official [Toon integration page](https://www.home-assistant.io/integrations/toon) confirms the brand spelling. No additional package release created today.
 
+- Add `autolåsning` and verified Home Assistant product/protocol names and compounds (`NVR`, `Lockguard`, `Protect-instans`, `SmartCam`, `UPB-scen`, `VelbusLink`, `ViCare-läge`, `Viessmann`, and `Vizio`) after Core review surfaced them. Add regression coverage. Sources: the official [UniFi Protect](https://www.home-assistant.io/integrations/unifiprotect), [Verisure](https://www.home-assistant.io/integrations/verisure), [UPB](https://www.home-assistant.io/integrations/upb), [Velbus](https://www.home-assistant.io/integrations/velbus), [ViCare](https://www.home-assistant.io/integrations/vicare), and [Vizio](https://www.home-assistant.io/integrations/vizio) integration documentation. No additional package release created today.
+
 ## 2026.11.29
 
 - Add `väderkod` and its inflections to both dictionaries and spelling regression data; this valid Swedish compound was flagged during Home Assistant Core terminology review. No additional package release created today.

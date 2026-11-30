@@ -109,6 +109,10 @@ class BuildTests(unittest.TestCase):
                      'Base64', 'Base64-kodad', 'Base64-kodade',
                      'Toon', 'Toon-display', 'Toon-displayen',
                      'ljusstyrkeintervall', 'Ljusstyrkeintervall', 'ljusstyrkeintervallet',
+                     'autolåsning', 'autolåsningen', 'NVR', 'Lockguard', 'Protect',
+                     'Protect-instans', 'Protect-instanser', 'Protect-instanserna',
+                     'SmartCam', 'UPB', 'UPB-scen', 'VelbusLink', 'ViCare',
+                     'ViCare-läge', 'ViCare-läget', 'Viessmann', 'Vizio',
                      'jonisator', 'jonisatorn', 'jonisators', 'jonisatorns',
                      'jonisatorer', 'jonisatorerna', 'jonisatorernas'})
         bad = {'bilbil', 'datordator', 'falllucka', 'smörgåss', 'säkerhett', 'översätning', 'bossh', 'slädbjällrorr', 'sussljud', 'sci-fi-stot', 'hissklockkka', 'sonarsignall', 'fläktlägeskommandonn', 'svänglägeskommandonn', 'emojiiier'}

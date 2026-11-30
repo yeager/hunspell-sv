@@ -717,3 +717,14 @@ Base64
 
 # Home Assistant Toon integration name
 Toon
+
+# Home Assistant product, vendor and protocol terms from current Core review
+NVR
+Lockguard
+Protect
+SmartCam
+UPB
+VelbusLink
+ViCare
+Viessmann
+Vizio
