@@ -111,7 +111,7 @@ class BuildTests(unittest.TestCase):
         good.update({'Ambi', 'Ambiclimate', 'Ambiclimate-integrationen',
                      'Ambiclimate-tjänster', 'Circle', 'Circle-integrationen',
                      'Circle-integrationer', 'Circle-integrationsposter',
-                     'Labs', 'Logi', 'Logitech'})
+                     'Labs', 'Logi', 'Logitech', 'Safe'})
         good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid',
                      'arsin', 'arsinen', 'arsiner', 'arsinerna',
                      'pull-begäran', 'pull-begäranden',

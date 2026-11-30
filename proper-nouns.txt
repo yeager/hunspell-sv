@@ -852,3 +852,4 @@ Circle-integrationsposter
 Labs
 Logi
 Logitech
+Safe
