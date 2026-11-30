@@ -795,3 +795,20 @@ visceralt
 Tedee
 Tedee-appen
 Tedee-lås
+
+# HA Glances, Lutron, YoLink, Life360 and Roborock terms verified in Core review, 2026-11-30
+Cupid
+Cupid-läge
+Life360
+Life360-integrationen
+Life360-integrationsposter
+Life360-integrationsposterna
+SpeakerHub
+SpeakerHub-enhet
+YoLink
+Lutron
+Lutrons
+container
+containrar
+huvudrepeater
+huvudrepeatern
