@@ -1866,3 +1866,13 @@ tryckarm
 tryckarmen
 tryckarmar
 tryckarmarna
+händelsedataobjekt
+händelsedataobjektet
+händelsedataobjektets
+händelsedataobjekten
+bytelängd
+bytelängden
+bytelängder
+bytelängderna
+Kodi
+Kodis

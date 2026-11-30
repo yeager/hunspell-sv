@@ -746,3 +746,5 @@ XML-RPC
 
 # Philips Hue product name encountered in Home Assistant Core strings
 Hue
+Kodi
+Kodis

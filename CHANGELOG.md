@@ -436,3 +436,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add `Meddelandetagg` and its definite and lowercase forms to both dictionaries and spelling regression data after the Telegram bot Core review flagged the valid Swedish compound. Source: [Home Assistant Telegram bot integration](https://www.home-assistant.io/integrations/telegram_bot/). No package release created.
 
 - Add reviewed Home Assistant compounds for event-data genitive, brightness attributes, media names/types and push arms to both dictionaries and regression tests. No package release created.
+
+- Add reviewed Kodi genitive, event-data-object forms and byte-length inflections to both dictionaries and regression vocabulary. No package release created.
