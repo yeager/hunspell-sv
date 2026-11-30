@@ -106,6 +106,7 @@ class BuildTests(unittest.TestCase):
                      'kvävemonoxidnivå', 'kvävemonoxidnivån', 'kvävemonoxidnivåer',
                      'kvävemonoxidnivåns', 'kvävemonoxidnivåerna', 'kvävemonoxidnivåernas',
                      'TVOC-sensor', 'TVOC-sensorn', 'dimning', 'dimningen', 'Chess960',
+                     'Base64', 'Base64-kodad', 'Base64-kodade',
                      'jonisator', 'jonisatorn', 'jonisators', 'jonisatorns',
                      'jonisatorer', 'jonisatorerna', 'jonisatorernas'})
         bad = {'bilbil', 'datordator', 'falllucka', 'smörgåss', 'säkerhett', 'översätning', 'bossh', 'slädbjällrorr', 'sussljud', 'sci-fi-stot', 'hissklockkka', 'sonarsignall', 'fläktlägeskommandonn', 'svänglägeskommandonn', 'emojiiier'}
