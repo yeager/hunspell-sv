@@ -494,3 +494,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add `brisdrift` and its definite form to both dictionaries and spelling regression data after reviewing Renson ventilation terminology in Home Assistant Core. No package release created.
 
 - Add the valid definite form `radion` to both dictionaries and spelling regression data after a Home Assistant Core label flagged it as missing. No package release created.
+
+- Added the established abbreviation `UID` to the Swedish dictionaries after Hunspell flagged it in reviewed Home Assistant copy.
