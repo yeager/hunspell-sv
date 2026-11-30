@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `anjon`/`anjoner` and `batterilås`/`batterilåset` to both dictionaries and regression coverage after the reviewed Tuya Core switch strings were flagged. No package release created today.
+
+## 2026-11-30
+
 - Add `Domäninnehavare`, `Domänombud`, `Molnrecept`, and `Närdetektering`, with the reviewed definite forms of the domain terms, to both dictionaries and spelling regression coverage. Checked against Home Assistant WHOIS labels and the Tuya distance device class. No package release created today.
 
 ## 2026-11-30

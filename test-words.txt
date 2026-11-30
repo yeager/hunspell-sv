@@ -1909,3 +1909,9 @@ Domänombud
 Domänombudet
 Molnrecept
 Närdetektering
+
+# Termer från HA Core Tuya-batch 131
+anjon
+anjoner
+batterilås
+batterilåset
