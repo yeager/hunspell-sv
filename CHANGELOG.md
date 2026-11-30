@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add the verified telecommunications term `blockfelsfrekvens` and its inflections to both Hunspell dictionaries and spelling regressions. Evidence: https://www.elinor.se/samexistensmatningar-borgar-for-god-mottagning-i-bilen.html. No package release created today.
+
+## 2026-11-30
+
 - Add `inod` and its Swedish inflections after IT terminology review; include spelling regressions in both dictionaries. No package release created today.
 
 ## 2026-11-30
