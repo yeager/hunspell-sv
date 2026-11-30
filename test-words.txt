@@ -2087,3 +2087,7 @@ TechnoVE
 TechnoVE-station
 Marzocco
 Marzocco-appen
+Avluftstemperatur
+TP-Link
+TP-Link-uppgifter
+UTC

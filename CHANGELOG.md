@@ -1,5 +1,7 @@
 ## 2026-11-30
 
+- Add the Flexit ventilation term `Avluftstemperatur`, `TP-Link-uppgifter` and `UTC` to both dictionaries and regression coverage. No package release created today.
+
 - Add La Marzocco and TechnoVE product-name forms to both dictionaries and regression coverage. No package release created today.
 
 - Add reviewed HA terms for Lutron, YoLink, Life360, SpeakerHub, Docker containers, Roborock Cupid mode and Lutron repeaters to the dictionaries and regression coverage. No package release created today.

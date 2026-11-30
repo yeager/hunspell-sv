@@ -818,3 +818,9 @@ TechnoVE
 TechnoVE-station
 Marzocco
 Marzocco-appen
+
+# Ventilation term, TP-Link compound and UTC verified in Home Assistant Core, 2026-11-30
+Avluftstemperatur
+TP-Link
+TP-Link-uppgifter
+UTC
