@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `inod` and its Swedish inflections after IT terminology review; include spelling regressions in both dictionaries. No package release created today.
+
+## 2026-11-30
+
 - Add the `Elmax` integration and `KD101` detector names to both dictionaries and regression coverage after Home Assistant Core review. No package release created today.
 
 - Add LeaOne, HUUM, LUPUSEC, Lupus Electronics and Bang & Olufsen product-name forms to both dictionaries and regression coverage. No package release created today.
