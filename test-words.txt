@@ -35,6 +35,8 @@ Airthings-konto
 Alice
 Alice-blå
 Allsky
+Analogingång
+Analogingångar
 Annas
 Anova
 Anova-konto
@@ -224,6 +226,8 @@ Flipr
 Flipr-integrationen
 Flipr-integrationsposter
 Fläktfördröjningsfel
+Formaldehydkoncentration
+Formaldehydkoncentrationen
 Foscam
 Foscam-kamera
 Foscam-kameran
@@ -449,6 +453,7 @@ L3-ström
 LANnouncer
 LANnouncer-appen
 LANnouncer-integrationen
+LED-triggerindikator
 LIFX
 LIFX-enheten
 LIFX-enhetens
@@ -461,6 +466,7 @@ LMS
 LMS-server
 LMS-servrar
 LOQED
+LQI
 LRU
 LRU-cache
 LRU-cacher
@@ -550,6 +556,8 @@ Modbus-hållregister
 Modbus-hållregistret
 Molnanslutning
 Molnrecept
+Momentaneffekt
+Momentaneffekten
 Mondrian
 Morph
 Move
@@ -568,6 +576,7 @@ NRGkick-appen
 NRGkick-enhet
 NRGkick-enheten
 NVR
+Nefelometri
 NeoPool-enhet
 NeoPool-enheten
 NeoPool-enheter
@@ -852,6 +861,8 @@ Splunk-token
 Splunk-tokenen
 Squeezebox
 Squeezebox-entiteten
+Standardton
+Standardtonen
 StarLine
 StarLine-servern
 Starlink
@@ -1694,6 +1705,8 @@ redox
 redoxpotential
 reklamation
 reklamera
+reläklick
+reläklicket
 reläserver
 reläservern
 reläserverns
@@ -1808,6 +1821,8 @@ stegstorlek
 streck
 stryktorrt
 sträck
+summerlarm
+summerlarmet
 sundanesiska
 surroundkanal
 surroundkanaler

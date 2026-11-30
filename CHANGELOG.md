@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add reviewed ZHA/DSMR compounds and identifiers (`Analogingång`, `Formaldehydkoncentration`, `LED-triggerindikator`, `LQI`, `Momentaneffekt`, `Nefelometri`, `Standardton`, `reläklick`, and `summerlarm`) to both dictionaries and regression coverage. No package release created today.
+
+## 2026-11-30
+
 - Add the reviewed Home Assistant terms `dimringshastighet`, `frostlås`, `IAS-zon`, `Keen-ventil`, Starship event/launch compounds, `Tami4-appen`, `lastnivåindikator`, `zonkod` and `VO2`, with spell regression coverage in both dictionaries. No package release created today.
 
 ## 2026-11-30
