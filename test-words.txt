@@ -2108,3 +2108,5 @@ ROMY
 Ecovacs
 OctoPrint
 TrueDetect
+Oscilleringsknapp
+30-minuterstimer
