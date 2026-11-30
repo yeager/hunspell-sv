@@ -1878,3 +1878,8 @@ Kodi
 Kodis
 DSP-inställningar
 DSP
+mediaspelarentiteten
+talgenerering
+talgenereringen
+släppsignal
+släppsignalen
