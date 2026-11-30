@@ -1,3 +1,5 @@
+- Add `slug` and its Swedish inflections to both dictionaries and spelling regression tests. Home Assistant Core uses the term for backup and add-on identifiers in the reviewed `hassio` service strings.
+
 - Add Philips Hue service compounds, V2 bridge forms, and Jinja2 template compounds to both dictionaries and spelling regression coverage after Home Assistant Core review. Source keys use the product name and terms `Hue-scen`, `Hue-brygga`, `V2-bryggor`, and `Jinja2-mallar`.
 
 - Add the source terms `HAP`, `HAP:s`, `SGTIN`, `HAP-konfiguration`, `BidCoS-RF`, `CCU`, `Homegear`, `XML-RPC`, and the compound `klimatprofilsindex` to both dictionaries and spelling regressions after Home Assistant Core review. The product, protocol, and field terms are present in the reviewed `homematic`, `homematicip_cloud`, and `homekit` source strings.

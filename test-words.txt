@@ -1789,3 +1789,7 @@ Jinja2-mall
 Jinja2-mallen
 Jinja2-mallar
 Jinja2-mallarna
+slug
+sluggen
+sluggar
+sluggarna
