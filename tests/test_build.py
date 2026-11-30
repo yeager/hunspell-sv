@@ -140,6 +140,8 @@ class BuildTests(unittest.TestCase):
                      'springa', 'springer', 'sprang', 'sprungit', 'fallucka',
                      'kvävemonoxidnivå', 'kvävemonoxidnivån', 'kvävemonoxidnivåer',
                      'kvävemonoxidnivåns', 'kvävemonoxidnivåerna', 'kvävemonoxidnivåernas',
+                     'rumsbörvärde', 'rumsbörvärdet', 'rumsbörvärden', 'rumsbörvärdena',
+                     'röstkön', 'röstkönet', 'röstkönets',
                      'TVOC-sensor', 'TVOC-sensorn', 'dimning', 'dimningen', 'Chess960',
                      'Base64', 'Base64-kodad', 'Base64-kodade',
                      'Toon', 'Toon-display', 'Toon-displayen',

@@ -572,3 +572,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the valid Swedish compound `ikontema` to both dictionaries and spelling regressions after GIMP Help review found it missing. No package release created.
 - Add the established Swedish compound `ljusstyrkeläge` to both dictionaries after Home Assistant Core review found it missing. The spelling appears in Swedish manuals from [Samsung](https://static.elongroup.se/Document/Article/132113/manual-diskmaskiner-samsung-dw60j9970bbet.pdf), [Honda](https://d3rur0l55cri1p.cloudfront.net/uploads/sites/23/2024/04/CB650RA_CBR650RA_2024_instruktionsbok_SWE.pdf) and [Elgato](https://help.elgato.com/hc/sv/articles/25913101326989-Key-Light-Neo-snabbstartsguide). No package release created.
 - Add the Home Assistant brand names Lektrico and WeatherFlow, plus the Reolink Chime product name and compounds, to both Hunspell dictionaries and spelling regressions after Core review exposed false positives. No package release created.
+
+## 2026-11-30
+
+- Add the reviewed Home Assistant compounds `rumsbörvärde` and `röstkön` to both Swedish dictionaries with spelling regression coverage. `rumsbörvärde` uses the established `börvärde` inflections; `röstkön` covers the definite form. These valid compounds appeared in reviewed Google Cloud TTS and OpenTherm labels. No package release created today.

@@ -2173,3 +2173,10 @@ Lektrico
 Lektrico-laddare
 Lektrico-laddaren
 WeatherFlow
+rumsbörvärde
+röstkön
+rumsbörvärdet
+rumsbörvärden
+rumsbörvärdena
+röstkönet
+röstkönets
