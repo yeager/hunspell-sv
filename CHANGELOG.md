@@ -1,5 +1,13 @@
 ## 2026-11-30
 
+- Add Home Assistant MQTT terms `uppstartsmeddelande` and `frånkopplingsmeddelande` with inflections, plus `bilkamera`, to both dictionaries and spelling regression coverage. Prior TM values and current strings were compared; no package release created today.
+
+## 2026-11-30
+
+- Add verified MQTT broker terms, `laddlucka`, `sätesklimatisering`, Tailwind product forms, and inflections of `testamentesmeddelande` to both dictionaries and spelling regression coverage based on Home Assistant Core source revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`. No package release created today.
+
+## 2026-11-30
+
 - Add `Mätar-ID`, `Reolink-molnkontot`, and the Gree `Xtra-fläkt` label to both dictionaries and spelling regression coverage after reviewing Home Assistant Core strings at source revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`. No package release created today.
 
 ## 2026-11-30
