@@ -548,3 +548,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added Electronics, HUUM, LUPUSEC, LeaOne and Olufsen terminology and reviewed Swedish compounds for Home Assistant Core batch 168. No package release created.
 
 - Added reviewed Home Assistant Core compounds for device metadata and setpoint changes, the mop attachment term, and Life/ROMY proper names from batch 169. No package release created.
+
+- Added Ecovacs, OctoPrint, and TrueDetect proper names found during Home Assistant Core batch 170 review. No package release created.

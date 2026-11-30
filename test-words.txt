@@ -2105,3 +2105,6 @@ Mopptillsats
 börvärdesändring
 Life
 ROMY
+Ecovacs
+OctoPrint
+TrueDetect

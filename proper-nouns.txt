@@ -837,3 +837,6 @@ Olufsen-enhet
 Olufsen-enheten
 Life
 ROMY
+Ecovacs
+OctoPrint
+TrueDetect
