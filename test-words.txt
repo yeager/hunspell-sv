@@ -1901,3 +1901,11 @@ talgenerering
 talgenereringen
 släppsignal
 släppsignalen
+
+# Verifierade Home Assistant-termer: WHOIS och Tuya Core
+Domäninnehavare
+Domäninnehavaren
+Domänombud
+Domänombudet
+Molnrecept
+Närdetektering

@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `Domäninnehavare`, `Domänombud`, `Molnrecept`, and `Närdetektering`, with the reviewed definite forms of the domain terms, to both dictionaries and spelling regression coverage. Checked against Home Assistant WHOIS labels and the Tuya distance device class. No package release created today.
+
+## 2026-11-30
+
 - Add `avluft` and its definite form plus the `Memcache` technology name to both dictionaries and spelling regression coverage after the reviewed Home Assistant Vallox and Nextcloud strings flagged them. The technical label `PM0.1` remains an identifier, not a dictionary word. No package release created today.
 
 ## 2026-11-30
