@@ -714,3 +714,6 @@ ZoneMinder-körläget
 
 # Base64 data encoding name (RFC 4648), encountered in Home Assistant Core
 Base64
+
+# Home Assistant Toon integration name
+Toon

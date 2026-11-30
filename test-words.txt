@@ -1716,3 +1716,9 @@ meddelandetaggen
 Base64
 Base64-kodad
 Base64-kodade
+Toon
+Toon-display
+Toon-displayen
+ljusstyrkeintervall
+Ljusstyrkeintervall
+ljusstyrkeintervallet
