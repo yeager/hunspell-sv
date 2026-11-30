@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add reviewed Tomorrow.io and Flume terms (`Fosbergs`, `MEP`, `Tasks`, `Ogräspollenindex`, `Trädpollenindex`, `Flume-konfigurationspost`) to both dictionaries and regression coverage. `Google Tasks` is a product name. No package release created today.
+
+## 2026-11-30
+
 - Add reviewed ZHA/DSMR compounds and identifiers (`Analogingång`, `Formaldehydkoncentration`, `LED-triggerindikator`, `LQI`, `Momentaneffekt`, `Nefelometri`, `Standardton`, `reläklick`, and `summerlarm`) to both dictionaries and regression coverage. No package release created today.
 
 ## 2026-11-30
