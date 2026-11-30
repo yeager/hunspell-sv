@@ -835,3 +835,5 @@ LeaOne-enheter
 LeaOne-enhetens
 Olufsen-enhet
 Olufsen-enheten
+Life
+ROMY

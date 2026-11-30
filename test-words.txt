@@ -2100,3 +2100,8 @@ LeaOne-enheter
 LeaOne-enhetens
 Olufsen-enhet
 Olufsen-enheten
+enhetsmetadata
+Mopptillsats
+börvärdesändring
+Life
+ROMY
