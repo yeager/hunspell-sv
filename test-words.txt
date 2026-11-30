@@ -1945,3 +1945,6 @@ nederläget
 JIT
 OPcache
 TTL
+spärrlistad
+spärrlistade
+spärrlistat
