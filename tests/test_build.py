@@ -181,6 +181,12 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(build.check_hunspell(good, ROOT / name), set())
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_icon_theme_compound(self):
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell({'ikontema'}, ROOT / name), set())
+
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_swedish_consonant_deletion(self):
         # Isof: https://frageladan.isof.se/faqs/31080
         # Hyphenated spellings are accepted here; line-breaking is a separate task.

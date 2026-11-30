@@ -2125,3 +2125,5 @@ Labs
 Logi
 Logitech
 Safe
+
+ikontema
