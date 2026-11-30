@@ -382,6 +382,7 @@ Lo-fi
 LoRaWAN
 LoRaWAN-anslutningar
 LoRaWAN-servern
+Loudness-korrigering
 MELCloud
 MID-tillstånd
 MIDI-drivrutin
@@ -494,6 +495,7 @@ PAC
 PCK
 PCK-kommando
 PCP
+Pekkontroller
 PM0
 PM1
 PM10

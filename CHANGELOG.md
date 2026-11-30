@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `Loudness-korrigering` and `Pekkontroller` with regression coverage after reviewing Sonos Core entity labels. The Swedish compounds resolve missing Hunspell flags in reviewed translations. No package release created today.
+
+## 2026-11-30
+
 - Add `bitmask` inflections, `blinkfrekvens` forms, `blixtljusfältet`, `blixtljusbit`, `rundsändning`, `ZCL-specifikationen`, and `multicast` to both dictionaries and the regression word list. These terms were checked against reviewed Home Assistant Core ZHA warning-device and Z-Wave service strings at revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`; `bitmask` and multicast usage were also checked in the terminology database. No package release created today.
 
 ## 2026-11-30
