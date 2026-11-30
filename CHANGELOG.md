@@ -500,3 +500,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added reviewed ZHA smart-fan and lock-assistance terminology found during Home Assistant Core batch 154.
 
 - Added Somfy and TaHoma proper names and the Swedish TaHoma-box compound found during review.
+
+- Added PECO and Swedish PECO account compounds found during Home Assistant review.
