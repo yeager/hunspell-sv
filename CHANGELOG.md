@@ -502,3 +502,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added Somfy and TaHoma proper names and the Swedish TaHoma-box compound found during review.
 
 - Added PECO and Swedish PECO account compounds found during Home Assistant review.
+
+- Added SFR brand spelling and Swedish SFR device compounds identified in Home Assistant review.
