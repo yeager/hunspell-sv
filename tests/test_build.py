@@ -77,7 +77,8 @@ class BuildTests(unittest.TestCase):
                      'Hue-brygga', 'Hue-bryggan', 'Hue-bryggor', 'Hue-bryggorna',
                      'Hue-appen', 'Hue-gruppen', 'Hue-rummet', 'V2', 'V2-brygga',
                      'V2-bryggor', 'Jinja2-mall', 'Jinja2-mallen', 'Jinja2-mallar',
-                     'Jinja2-mallarna', 'slug', 'sluggen', 'sluggar', 'sluggarna'})
+                     'Jinja2-mallarna', 'slug', 'sluggen', 'sluggar', 'sluggarna', 'intent-skript',
+                     'intent-skriptet', 'intent-skriptets'})
         good.update({'Aqara', 'Croma', 'Developer', 'Finder', 'Glances', 'Magic', 'SoH', 'Twinkly', 'Aqara-integrationen', 'Croma-TV', 'IR-TV', 'Twinkly-enhet', 'ersättningsapp'})
         good.update({'Imou', 'Imous', 'apphemlighet', 'apphemligheten',
                      'apphemligheter', 'apphemligheterna', 'datapunkttyp',

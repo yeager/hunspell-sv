@@ -1,3 +1,7 @@
+## 2026-11-30
+
+- Add `intent-skript` and its common Swedish inflections after Home Assistant Core review found the established compound missing from Hunspell. Source: `homeassistant/components/intent_script/strings.json` at Core revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`.
+
 - Add `slug` and its Swedish inflections to both dictionaries and spelling regression tests. Home Assistant Core uses the term for backup and add-on identifiers in the reviewed `hassio` service strings.
 
 - Add Philips Hue service compounds, V2 bridge forms, and Jinja2 template compounds to both dictionaries and spelling regression coverage after Home Assistant Core review. Source keys use the product name and terms `Hue-scen`, `Hue-brygga`, `V2-bryggor`, and `Jinja2-mallar`.

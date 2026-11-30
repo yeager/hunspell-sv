@@ -1793,3 +1793,6 @@ slug
 sluggen
 sluggar
 sluggarna
+intent-skript
+intent-skriptet
+intent-skriptets
