@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add `Mätar-ID`, `Reolink-molnkontot`, and the Gree `Xtra-fläkt` label to both dictionaries and spelling regression coverage after reviewing Home Assistant Core strings at source revision `7c74666feee00510df9b690fd6bcbdc5cc40e700`. No package release created today.
+
+## 2026-11-30
+
 - Add reviewed Tomorrow.io and Flume terms (`Fosbergs`, `MEP`, `Tasks`, `Ogräspollenindex`, `Trädpollenindex`, `Flume-konfigurationspost`) to both dictionaries and regression coverage. `Google Tasks` is a product name. No package release created today.
 
 ## 2026-11-30

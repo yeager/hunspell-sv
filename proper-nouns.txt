@@ -754,3 +754,7 @@ DSP
 JIT
 OPcache
 TTL
+
+# Gree Xtra fan label and Home Assistant Core spelling review, 2026-11-30
+Xtra
+Xtra-fläkt
