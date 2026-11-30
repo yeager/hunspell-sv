@@ -1693,3 +1693,5 @@ WeMo-luftfuktare
 WeMo-luftfuktarens
 Utlösarindex
 Utlösarregler
+ZoneMinder-körläge
+ZoneMinder-körläget

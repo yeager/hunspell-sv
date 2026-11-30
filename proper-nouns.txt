@@ -707,3 +707,7 @@ webOS
 WeMo
 WeMo-luftfuktare
 WeMo-luftfuktarens
+
+# Home Assistant Core ZoneMinder integration compound
+ZoneMinder-körläge
+ZoneMinder-körläget
