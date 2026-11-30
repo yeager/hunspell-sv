@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add reviewed Swedish compounds and acronyms for HA Core Shelly, IntelliFire, Subaru and Tolo strings to both dictionaries and spelling regression coverage. No package release created today.
+
+## 2026-11-30
+
 - Add `anjon`/`anjoner` and `batterilås`/`batterilåset` to both dictionaries and regression coverage after the reviewed Tuya Core switch strings were flagged. No package release created today.
 
 ## 2026-11-30

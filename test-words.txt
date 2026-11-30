@@ -1902,7 +1902,6 @@ talgenereringen
 släppsignal
 släppsignalen
 
-# Verifierade Home Assistant-termer: WHOIS och Tuya Core
 Domäninnehavare
 Domäninnehavaren
 Domänombud
@@ -1910,8 +1909,23 @@ Domänombudet
 Molnrecept
 Närdetektering
 
-# Termer från HA Core Tuya-batch 131
 anjon
 anjoner
 batterilås
 batterilåset
+
+CoIoT
+ECM
+ECM-latens
+EV-batteri
+EV-batteriet
+Flamlarm
+Flamstyrning
+Fläktfördröjningsfel
+Inaktiveringsfel
+Pilotlåga
+Pilotlågfel
+Shelly
+Shelly-enheten
+Vatteninloppsventil
+Vattenutloppsventil
