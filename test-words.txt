@@ -1705,3 +1705,7 @@ callback-data
 Inline-tangentbord
 inline-tangentbord
 inline-tangentbordet
+förgodkänd
+förgodkänt
+förgodkända
+Bearer-token
