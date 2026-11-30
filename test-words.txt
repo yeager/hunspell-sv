@@ -2110,3 +2110,6 @@ OctoPrint
 TrueDetect
 Oscilleringsknapp
 30-minuterstimer
+Hubbgeneration
+multifaktorautentisering
+Ubiquiti
