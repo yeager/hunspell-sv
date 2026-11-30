@@ -312,6 +312,7 @@ Kattjam
 Kiwi
 Klimt
 Klådfrekvens
+kodplatsen
 Kodplatsen
 Kompressibilitet
 Kubernetes
@@ -777,6 +778,7 @@ Z-Wave-integrationen
 Z-Wave-server
 Z-Wave-servern
 Z-Wave-serverns
+ZCL-klustret
 ZHA
 Zapp
 Zengge
