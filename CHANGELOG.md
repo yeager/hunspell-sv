@@ -438,3 +438,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add reviewed Home Assistant compounds for event-data genitive, brightness attributes, media names/types and push arms to both dictionaries and regression tests. No package release created.
 
 - Add reviewed Kodi genitive, event-data-object forms and byte-length inflections to both dictionaries and regression vocabulary. No package release created.
+
+- Add the reviewed `DSP-inställningar` compound to both dictionaries and regression vocabulary. No package release created.
