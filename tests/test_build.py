@@ -80,7 +80,12 @@ class BuildTests(unittest.TestCase):
                      'Jinja2-mallarna', 'slug', 'sluggen', 'sluggar', 'sluggarna', 'intent-skript',
                      'intent-skriptet', 'intent-skriptets', 'multiroom',
                      'multiroom-ljudsystem', 'multiroom-ljudsystemet',
-                     'multiroom-ljudsystemen'})
+                     'multiroom-ljudsystemen', 'IFTTT-händelse',
+                     'IFTTT-händelsen', 'IFTTT-händelser', 'IFTTT-händelserna',
+                     'IFTTT-webhook', 'IFTTT-webhooken', 'IFTTT-webhooks',
+                     'IFTTT-webhookarna', 'IHC-resurs', 'IHC-resursen',
+                     'IHC-resursens', 'IHC-styrenhet', 'IHC-styrenheten',
+                     'IHC-styrenheter', 'IHC-styrenheterna', 'IM', 'IM:s'})
         good.update({'Aqara', 'Croma', 'Developer', 'Finder', 'Glances', 'Magic', 'SoH', 'Twinkly', 'Aqara-integrationen', 'Croma-TV', 'IR-TV', 'Twinkly-enhet', 'ersättningsapp'})
         good.update({'Imou', 'Imous', 'apphemlighet', 'apphemligheten',
                      'apphemligheter', 'apphemligheterna', 'datapunkttyp',

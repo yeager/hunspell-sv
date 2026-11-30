@@ -1,5 +1,9 @@
 ## 2026-11-30
 
+- Add IFTTT and IHC compounds and the Insteon modem abbreviation `IM` with inflection coverage, following reviewed Home Assistant Core strings.
+
+## 2026-11-30
+
 - Add `multiroom-ljudsystem` and inflections found in reviewed Home Assistant media-player text, with regression coverage.
 
 ## 2026-11-30
