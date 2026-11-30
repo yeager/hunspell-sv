@@ -111,7 +111,7 @@ class BuildTests(unittest.TestCase):
         good.update({'Ambi', 'Ambiclimate', 'Ambiclimate-integrationen',
                      'Ambiclimate-tjänster', 'Circle', 'Circle-integrationen',
                      'Circle-integrationer', 'Circle-integrationsposter',
-                     'Labs', 'Logi', 'Logitech', 'Safe'})
+                     'Labs', 'Logi', 'Logitech', 'Safe', 'Elmax', 'KD101'})
         good.update({'förinfusion', 'förinfusionen', 'förinfusioner', 'förinfusionstid',
                      'arsin', 'arsinen', 'arsiner', 'arsinerna',
                      'pull-begäran', 'pull-begäranden',
@@ -149,7 +149,8 @@ class BuildTests(unittest.TestCase):
                      'SmartCam', 'UPB', 'UPB-scen', 'VelbusLink', 'ViCare',
                      'ViCare-läge', 'ViCare-läget', 'Viessmann', 'Vizio',
                      'jonisator', 'jonisatorn', 'jonisators', 'jonisatorns',
-                     'jonisatorer', 'jonisatorerna', 'jonisatorernas'})
+                     'jonisatorer', 'jonisatorerna', 'jonisatorernas',
+                     'Elmax-panel', 'Elmax-panelen', 'Elmax-paneler', 'Elmax-panelerna'})
         bad = {'bilbil', 'datordator', 'falllucka', 'smörgåss', 'säkerhett', 'översätning', 'bossh', 'slädbjällrorr', 'sussljud', 'sci-fi-stot', 'hissklockkka', 'sonarsignall', 'fläktlägeskommandonn', 'svänglägeskommandonn', 'emojiiier'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):

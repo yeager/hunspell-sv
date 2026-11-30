@@ -853,3 +853,7 @@ Labs
 Logi
 Logitech
 Safe
+
+# Product model and integration name checked against pyRFXtrx and Home Assistant Core, 2026-11-30
+Elmax
+KD101
