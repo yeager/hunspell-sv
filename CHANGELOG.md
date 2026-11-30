@@ -478,3 +478,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the reviewed Home Assistant terms `talgenerering`, `släppsignal` and the definite form `mediaspelarentiteten` to both dictionaries and regression vocabulary. No package release created.
 - Add the PHP runtime terms `JIT`, `OPcache` and `TTL` to the curated vocabulary and spelling regression data after Home Assistant Core review exposed missing entries. Names checked against the [PHP OPcache manual](https://www.php.net/manual/en/book.opcache.php) and [runtime configuration](https://www.php.net/manual/en/opcache.configuration.php). No package release created.
 - Add `spärrlistad` and its reviewed inflections after Home Assistant Core terms required the Swedish adjective. Usage checked against [Folkets lexikon](https://folkets-lexikon.csc.kth.se/Lotsson/ord/frilista.html). No package release created.
+
+- Add `brisdrift` and its definite form to both dictionaries and spelling regression data after reviewing Renson ventilation terminology in Home Assistant Core. No package release created.
