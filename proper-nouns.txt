@@ -749,3 +749,8 @@ Hue
 Kodi
 Kodis
 DSP
+
+# PHP runtime terminology verified against the PHP manual (2026-11-30)
+JIT
+OPcache
+TTL

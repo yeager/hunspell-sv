@@ -1941,3 +1941,7 @@ geostaketläget
 
 nederläge
 nederläget
+
+JIT
+OPcache
+TTL

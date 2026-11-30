@@ -476,3 +476,4 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the reviewed DSP acronym to both dictionaries and regression vocabulary. No package release created.
 
 - Add the reviewed Home Assistant terms `talgenerering`, `släppsignal` and the definite form `mediaspelarentiteten` to both dictionaries and regression vocabulary. No package release created.
+- Add the PHP runtime terms `JIT`, `OPcache` and `TTL` to the curated vocabulary and spelling regression data after Home Assistant Core review exposed missing entries. Names checked against the [PHP OPcache manual](https://www.php.net/manual/en/book.opcache.php) and [runtime configuration](https://www.php.net/manual/en/opcache.configuration.php). No package release created.
