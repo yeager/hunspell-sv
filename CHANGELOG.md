@@ -440,3 +440,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add reviewed Kodi genitive, event-data-object forms and byte-length inflections to both dictionaries and regression vocabulary. No package release created.
 
 - Add the reviewed `DSP-inställningar` compound to both dictionaries and regression vocabulary. No package release created.
+
+- Add the reviewed DSP acronym to both dictionaries and regression vocabulary. No package release created.
