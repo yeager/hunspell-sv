@@ -496,3 +496,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the valid definite form `radion` to both dictionaries and spelling regression data after a Home Assistant Core label flagged it as missing. No package release created.
 
 - Added the established abbreviation `UID` to the Swedish dictionaries after Hunspell flagged it in reviewed Home Assistant copy.
+
+- Added reviewed ZHA smart-fan and lock-assistance terminology found during Home Assistant Core batch 154.

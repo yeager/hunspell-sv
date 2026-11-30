@@ -1976,3 +1976,6 @@ zonkoden
 ödrift
 ödriftsfel
 UID
+Smartfläktläge
+smartfläkten
+Vridassistans
