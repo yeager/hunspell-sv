@@ -1,4 +1,4 @@
-281241
+281242
 ,/1
 ---
 -/!b
@@ -279428,6 +279428,7 @@ PM2
 PM4
 PM10
 VOC
+VOC-halt
 ASCII
 Deltatid
 Kompressibilitet
