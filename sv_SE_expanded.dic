@@ -1,4 +1,4 @@
-168667
+168678
 -/-06XY
 -/!b
 ---
@@ -39,6 +39,14 @@
 a/r
 Airobot
 Assistant
+bitmask
+bitmasken
+bitmasker
+bitmaskerna
+blinkfrekvens
+blinkfrekvensen
+blixtljusbit
+blixtljusfältet
 blueprint
 blueprinten
 Chess960
@@ -58,12 +66,14 @@ malayalam
 marathi
 mired
 modbus
+multicast
 myUplink
 odia
 OmniLogic
 OpenDisplay
 PoolSense
 Powerwall
+rundsändning
 shaanxi
 Sonos
 sundanesiska
@@ -76,6 +86,7 @@ TVOC-sensorn
 türkiye
 wu
 ZCL-klustret
+ZCL-specifikationen
 zhongyuan
 à
 A1

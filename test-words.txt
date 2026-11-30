@@ -54,8 +54,16 @@ Auto
 Azure
 Azure-portalen
 BH1750
+bitmask
+bitmasken
+bitmasker
+bitmaskerna
 BLE-integrationen
 BLE-posten
+blinkfrekvens
+blinkfrekvensen
+blixtljusbit
+blixtljusfältet
 BMS
 BSB-LAN
 BSB-LAN-enhet
@@ -411,6 +419,7 @@ Modbus
 Modbus-hubben
 Molnanslutning
 Mondrian
+multicast
 MySQL
 Météo-France
 NAD
@@ -589,6 +598,7 @@ Roborock-appen
 Rosenbrun
 Roth
 Routeplanner
+rundsändning
 Russound
 Russound-styrenheten
 S3-kompatibel
@@ -779,6 +789,7 @@ Z-Wave-server
 Z-Wave-servern
 Z-Wave-serverns
 ZCL-klustret
+ZCL-specifikationen
 ZHA
 Zapp
 Zengge

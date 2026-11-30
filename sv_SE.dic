@@ -1,4 +1,4 @@
-280956
+280967
 ,/1
 ---
 -/!b
@@ -882,7 +882,15 @@ BBC4/r
 BDSM/r
 BH:/AEG
 BIR-valp/ADG
+bitmask
+bitmasken
+bitmasker
+bitmaskerna
 BK-/JX
+blinkfrekvens
+blinkfrekvensen
+blixtljusbit
+blixtljusfältet
 blueprint
 blueprinten
 BMI-/JX
@@ -7460,6 +7468,7 @@ MTR/r
 MTV-/JX
 MTV3/r
 MUF-/JX
+multicast
 MVC/r
 MVG/r
 MWh
@@ -9926,6 +9935,7 @@ Rundgren/A
 Rundkvist/A
 Rundqvist/A
 Rundström/A
+rundsändning
 Rundvik/Adv
 Rune/A
 Runeberg/Av
@@ -13472,6 +13482,7 @@ Yves
 Yvonne/A
 Yxlan/!A
 ZCL-klustret
+ZCL-specifikationen
 zhongyuan
 ZTE-/!JX
 ZTV-/JX
