@@ -1,5 +1,7 @@
 ## 2026-11-30
 
+- Add LeaOne, HUUM, LUPUSEC, Lupus Electronics and Bang & Olufsen product-name forms to both dictionaries and regression coverage. No package release created today.
+
 - Add the Flexit ventilation term `Avluftstemperatur`, `TP-Link-uppgifter` and `UTC` to both dictionaries and regression coverage. No package release created today.
 
 - Add La Marzocco and TechnoVE product-name forms to both dictionaries and regression coverage. No package release created today.
@@ -542,3 +544,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Added PECO and Swedish PECO account compounds found during Home Assistant review.
 
 - Added SFR brand spelling and Swedish SFR device compounds identified in Home Assistant review.
+
+- Added Electronics, HUUM, LUPUSEC, LeaOne and Olufsen terminology and reviewed Swedish compounds for Home Assistant Core batch 168. No package release created.

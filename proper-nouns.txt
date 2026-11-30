@@ -824,3 +824,14 @@ Avluftstemperatur
 TP-Link
 TP-Link-uppgifter
 UTC
+
+# LeaOne, HUUM, Lupus Electronics and Bang & Olufsen product forms reviewed in HA Core, 2026-11-30
+Electronics
+HUUM
+Huums
+LUPUSEC
+LeaOne
+LeaOne-enheter
+LeaOne-enhetens
+Olufsen-enhet
+Olufsen-enheten
