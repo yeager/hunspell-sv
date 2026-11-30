@@ -1929,3 +1929,12 @@ Shelly
 Shelly-enheten
 Vatteninloppsventil
 Vattenutloppsventil
+
+brisläge
+brisläget
+förbikopplingsnivå
+förbikopplingsnivån
+geostaket
+geostaketet
+geostaketläge
+geostaketläget
