@@ -576,3 +576,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-11-30
 
 - Add the reviewed Home Assistant compounds `rumsbörvärde` and `röstkön` to both Swedish dictionaries with spelling regression coverage. `rumsbörvärde` uses the established `börvärde` inflections; `röstkön` covers the definite form. These valid compounds appeared in reviewed Google Cloud TTS and OpenTherm labels. No package release created today.
+## 2026-11-30
+
+- Add Home Assistant terminology flagged during Core review: `Varmvattenhysteres` and its inflections, `frånslag`, `Zigbee-flashläge`, and the `17TRACK` product name/`17TRACK-API:t` compound. Add spelling regression coverage. No package release created today.
+

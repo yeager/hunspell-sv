@@ -2180,3 +2180,13 @@ rumsbörvärden
 rumsbörvärdena
 röstkönet
 röstkönets
+Varmvattenhysteres
+Varmvattenhysteresen
+Varmvattenhystereser
+Varmvattenhystereserna
+frånslag
+frånslaget
+frånslagen
+Zigbee-flashläge
+17TRACK
+17TRACK-API:t
