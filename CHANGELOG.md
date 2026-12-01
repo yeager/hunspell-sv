@@ -1,6 +1,6 @@
 ## 2026-12-01
 
-- Add `kylflänstemperatur` to both dictionaries and the spelling regression corpus after it was flagged in reviewed Home Assistant telemetry. The compound is supported by Swedish technical usage for inverter heat-sink temperature. Update checked-in dictionary counts. No package release created today.
+- Add `kylflänstemperatur`, `modultemperatur`, `flakskydd` and Tesla product name `Powershare` to both dictionaries and the spelling regression corpus after they were flagged during Home Assistant review. Sources: [Wilo Swedish manual](https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11), [Almeco Swedish pickup brochure](https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4) and [Tesla Powershare](https://www.tesla.com/support/powershare). Update checked-in dictionary counts. No package release created today.
 
 - Add reviewed Home Assistant proper names and technical compounds `Calendar`, `Console`, `Highlight-häll` and `UptimeRobot-konto` after checking their use in context; include them in both dictionaries, curated proper nouns and spelling regression words. Do not create another package release today.
 

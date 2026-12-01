@@ -3098,6 +3098,39 @@
       "sources": [
         "https://assets.danfoss.com/documents/273304/BC361182955783sv-000301.pdf#page=67"
       ]
+    },
+    {
+      "id": "T279",
+      "rule": "R01",
+      "scope": "word",
+      "text": "modultemperatur",
+      "expected_accept": true,
+      "basis": "Svensk teknisk manual använder termen modultemperatur för en temperaturmätning.",
+      "sources": [
+        "https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11"
+      ]
+    },
+    {
+      "id": "T280",
+      "rule": "R01",
+      "scope": "word",
+      "text": "flakskydd",
+      "expected_accept": true,
+      "basis": "Etablerad svensk benämning på skydd för pickupflak.",
+      "sources": [
+        "https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4"
+      ]
+    },
+    {
+      "id": "T281",
+      "rule": "R01",
+      "scope": "word",
+      "text": "Powershare",
+      "expected_accept": true,
+      "basis": "Teslas officiella produktstavning.",
+      "sources": [
+        "https://www.tesla.com/support/powershare"
+      ]
     }
   ]
 }
