@@ -1,5 +1,7 @@
 ## 2026-12-01
 
+- Add `kylflänstemperatur` to both dictionaries and the spelling regression corpus after it was flagged in reviewed Home Assistant telemetry. The compound is supported by Swedish technical usage for inverter heat-sink temperature. Update checked-in dictionary counts. No package release created today.
+
 - Add reviewed Home Assistant proper names and technical compounds `Calendar`, `Console`, `Highlight-häll` and `UptimeRobot-konto` after checking their use in context; include them in both dictionaries, curated proper nouns and spelling regression words. Do not create another package release today.
 
 - Add reviewed Home Assistant Core terms flagged by the latest localization pass: `Imeon`, its Swedish compound, `Maytag-appen`, `One-konto`, `Powerline-enheter`, `SMLIGHT-enheten`, `elflödet` and `utlösartyp`. Add them to both dictionaries and regression words. Give `kodförråd` its missing inflections (`kodförrådet`, `kodförråden`, `kodförrådets`); refresh every README dictionary count. No further package release created today.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-11-27",
+  "date": "2026-12-01",
   "scope": "Modern svensk standardskrift, med uttryckligt angivna varianter och stilskillnader.",
   "warning": "Urval för feldiagnostik; inte heltäckande grammatik eller representativt kvalitetsmått.",
   "cases": [
@@ -3086,6 +3086,17 @@
       "basis": "Apple Support använder termen parkopplingskod i svenska instruktioner för parkoppling av tillbehör.",
       "sources": [
         "https://support.apple.com/sv-se/guide/iphone/iph125110541/ios"
+      ]
+    },
+    {
+      "id": "T278",
+      "rule": "R01",
+      "scope": "word",
+      "text": "kylflänstemperatur",
+      "expected_accept": true,
+      "basis": "Sammansättning av kylfläns och temperatur; svensk teknisk manual för växelriktare beskriver kylflänsens temperatur.",
+      "sources": [
+        "https://assets.danfoss.com/documents/273304/BC361182955783sv-000301.pdf#page=67"
       ]
     }
   ]
