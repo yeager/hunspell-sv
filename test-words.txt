@@ -2263,3 +2263,5 @@ telefonpip
 driftlägeskommando
 Skill-ljudfil
 HS-färg
+Nearcast
+stegstorleken

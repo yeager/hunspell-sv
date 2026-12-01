@@ -910,3 +910,6 @@ airOS-enhet
 airOS-enheten
 UISP
 UISP-appen
+
+# WeatherFlow forecast product name reviewed in Home Assistant Core, 2026-12-01
+Nearcast
