@@ -172,9 +172,9 @@ frequency alone is not evidence that a spelling is correct. New entries receive
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281,294 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281,318 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,010 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,034 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow

@@ -2224,3 +2224,8 @@ Calendar
 Console
 Highlight-häll
 UptimeRobot-konto
+halakisk
+halakiska
+halakiskt
+domänregistrar
+domänregistraren

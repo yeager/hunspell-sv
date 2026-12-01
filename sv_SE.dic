@@ -1,4 +1,4 @@
-281315
+281318
 ,/1
 ---
 -/!b
@@ -50522,6 +50522,8 @@ domänobjektet/XY
 domänprioriteten/XY
 domänsida
 domänsocklar
+domänregistrar
+domänregistraren
 domänspecifik/XY
 domänspecifika/XY
 domänstorlek/XY
@@ -89507,6 +89509,7 @@ hakuträsk
 hal/P
 hala/ADmNP
 halahult
+halakisk/kO
 halal/XZ
 halal/k
 halalkött/ABv
