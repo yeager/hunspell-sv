@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add the valid Home Assistant review terms `mopptvättbricka` and `mopptvättbrickan`, `provisioneringsuppgift` and `provisioneringsuppgifter`, `grossistprisprognos` and its definite form, and `avaktiveringskod` and its definite form, and `avaktiveringskommando` with its inflections to both dictionaries. The reviewed Ecovacs, EnergyID, ecosmart, and Elmax strings exposed these Hunspell false positives. Dictionary counts refreshed; no package release created.
+
 - Add the Bluesound, Environment Canada, Canada, and Hydro-Québec names, the compounds `Bluesound-spelare` and `Bluesound-spelaren`, the genitive `Hydro-Québecs`, and the established Home Assistant weather term `nowcast` to both dictionaries and spelling regressions. No package release created.
 
 - Add the TOTP acronym and its Swedish compound `TOTP-hemlighet` with singular and plural inflections after Home Assistant Core review exposed false positives; add spelling regression coverage. No package release created.
