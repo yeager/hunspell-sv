@@ -2265,3 +2265,6 @@ Skill-ljudfil
 HS-färg
 Nearcast
 stegstorleken
+tupel
+talformatet
+HS-färgkommando

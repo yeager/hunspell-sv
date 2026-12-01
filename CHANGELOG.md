@@ -1,5 +1,9 @@
 ## Unreleased
 
+- Add the valid Home Assistant technical compound `HS-färgkommando` to both dictionaries and regression coverage after it was flagged in the reviewed light-template strings. No package release created.
+
+- Add the valid Swedish technical noun `tupel` and the established number-format compound `talformatet` to both dictionaries and regression coverage after they were flagged during Home Assistant Core review. `Tupel` is documented in [IDG’s Swedish IT glossary](https://it-ord.computersweden.se/ord/tupel/); `talformatet` is corroborated by Swedish localization memory. No package release created.
+
 - Add the WeatherFlow product name `Nearcast` and the valid inflected compound `stegstorleken` to both dictionaries and regression coverage after they were flagged during Home Assistant Core review. No package release created.
 
 - Add `HS-färg` to both dictionaries and regression coverage after Home Assistant Core review exposed a valid color-term false positive. No package release created.
