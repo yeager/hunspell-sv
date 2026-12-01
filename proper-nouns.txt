@@ -896,3 +896,17 @@ UptimeRobot-konto
 
 # Home Assistant brand verified against the official company site and Core source, 2026-12-01
 inexogy
+
+# Home Assistant source uses the ASCII API spelling; official product site styles Tankerkönig, 2026-12-01
+Tankerkoenig
+Tankerkönig
+
+# IFTTT service brand used by Home Assistant Core, verified against the official service site, 2026-12-01
+IFTTT
+
+# Ubiquiti airOS and UISP product names reviewed in Home Assistant Core, 2026-12-01
+airOS
+airOS-enhet
+airOS-enheten
+UISP
+UISP-appen

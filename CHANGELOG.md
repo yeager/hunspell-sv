@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add the Home Assistant spelling `Tankerkoenig`, the official brand spelling `Tankerkönig` and the service acronym `IFTTT`, and the reviewed Ubiquiti product forms `airOS`, `airOS-enhet`, `airOS-enheten`, `UISP` and `UISP-appen` to both dictionaries and regression coverage after Core review exposed false positives. Names are confirmed by the [Home Assistant source](https://github.com/home-assistant/core) and [Tankerkoenig site](https://www.tankerkoenig.de/). No package release created.
+
 - Add `säkerhetskopieringsfas` and five number/genitive forms to both dictionaries and regression vocabulary after Home Assistant Core review exposed the valid compound as a Hunspell false positive. Isof’s 2025 [*Sätta ihop ord* material](https://www.isof.se/download/18.489e1f88197a1dc214d42be3/1750856858716/%C3%96vningar_S%C3%A4tta_ihop_ord2025.pdf) says compounds are almost always written together; this transparent compound joins `säkerhetskopiering` and `fas`. No package release created.
 
 ## 2026-12-01
