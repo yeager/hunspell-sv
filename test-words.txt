@@ -2229,3 +2229,6 @@ halakiska
 halakiskt
 domänregistrar
 domänregistraren
+bortaläget
+bortalägen
+bortalägena

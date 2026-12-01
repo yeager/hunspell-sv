@@ -37,7 +37,8 @@ def validate(catalogue, corrections, cases=()):
             raise ValueError(f'Unknown rule: {key}')
         rule = rules[key]
         sources = entry.get('sources', [])
-        if not sources or not set(sources) <= set(rule['sources']):
+        catalogue_sources = set(rule['sources']) | set(rule.get('evidence_sources', []))
+        if not sources or not set(sources) <= catalogue_sources:
             raise ValueError(f'{key}: evidence must be recorded in the rule catalogue')
         if word_level and rule['dictionary_scope'] != 'word':
             raise ValueError(f'{key}: context rule cannot decide word acceptance')

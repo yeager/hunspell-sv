@@ -12,7 +12,13 @@
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ],
-      "dictionary_scope": "word"
+      "dictionary_scope": "word",
+      "evidence_sources": [
+        "https://assets.danfoss.com/documents/273304/BC361182955783sv-000301.pdf#page=67",
+        "https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11",
+        "https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4",
+        "https://www.tesla.com/support/powershare"
+      ]
     },
     {
       "id": "R02",
