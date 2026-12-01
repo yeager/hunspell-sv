@@ -4,6 +4,7 @@
 
 ## 2026-12-01
 
+- Add `spritskaka` and its singular, plural and genitive forms to both dictionaries and spelling regressions after Home Assistant Core review identified Miele’s `Drop cookies` programme. The Swedish `spritskakor` term matches Miele’s piping-bag preparation and Swedish usage (Miele recipe: https://media.miele.com/downloads/0e/5e/02_96106EC61D151EED91C05B15165F0E5E.pdf#page=42; https://svenska.se/?activeTab=alla&id=9339636&q=kaka). No package release created today.
 - Add `halakisk` with adjective inflections after confirming Swedish usage, and `domänregistrar`/`domänregistraren` after Hunspell flagged the reviewed WHOIS labels. Sources: [Bibel.se](https://www.bibel.se/objfiles/1/BokstavSRed_-1560433956.pdf#page=117), [Internetstiftelsen registration terms](https://www.iis.se/docs/Registreringsvillkor_sv.pdf#page=1) and [Google Workspace Swedish Help](https://knowledge.workspace.google.com/admin/domains/verify-your-domain-for-google-accounts?hl=sv). Refresh dictionary counts and spelling regression words. No package release created today.
 - Add `kylflänstemperatur`, `modultemperatur`, `flakskydd` and Tesla product name `Powershare` to both dictionaries and the spelling regression corpus after they were flagged during Home Assistant review. Sources: [Wilo Swedish manual](https://cms.media.wilo.com/dcidocpfinder/wilo744109/10293356/wilo744109.pdf#page=11), [Almeco Swedish pickup brochure](https://www.almeco.se/pdf/01-produktbroschyr-2017-ford-wildtrack.pdf#page=4) and [Tesla Powershare](https://www.tesla.com/support/powershare). Update checked-in dictionary counts. No package release created today.
 
@@ -600,6 +601,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## 2026-12-01
 
+- Add `spritskaka` and its singular, plural and genitive forms to both dictionaries and spelling regressions after Home Assistant Core review identified Miele’s `Drop cookies` programme. The Swedish `spritskakor` term matches Miele’s piping-bag preparation and Swedish usage (Miele recipe: https://media.miele.com/downloads/0e/5e/02_96106EC61D151EED91C05B15165F0E5E.pdf#page=42; https://svenska.se/?activeTab=alla&id=9339636&q=kaka). No package release created today.
 - Add the established food-service term `parisermorötter` to both Hunspell dictionaries and spelling regression coverage after Home Assistant Core review. Supported by Swedish food-service catalogs and product listings. No package release created.
 
 - Add `saucisson`, a French sausage term defined as `Saucisson (korv)` in the Swedish EU terminology, to both Hunspell dictionaries and spelling regression coverage after Home Assistant Core review. No package release created.
