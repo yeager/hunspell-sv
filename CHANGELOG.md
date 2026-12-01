@@ -1,3 +1,7 @@
+## 2026-12-01
+
+- Add reviewed Home Assistant acronyms and proper-name compounds (`MCP`, `NUT`, `UPS`, `SunWEG`) after Hunspell flagged them in reviewed strings. Include regression words for these names and acronyms, and add the valid Swedish compound `smartläge` and its inflections after Hunspell flagged it in reviewed text. Refresh README dictionary counts from the checked-in dictionaries. No package release created today.
+
 ## 2026-11-30
 
 - Add the established alarm term `avlarmning` to both dictionaries and spelling regressions after Hunspell flagged it in reviewed Home Assistant text. Swedish Alarm's terminology uses `avlarmning` and `på-/avlarmning` (https://support.svenskaalarm.se/sv/articles/2908747-ordlista). No package release created today.
