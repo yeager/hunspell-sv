@@ -887,3 +887,9 @@ Maytag-appen
 One-konto
 Powerline-enheter
 SMLIGHT-enheten
+
+# Google product names, Miele device term and UptimeRobot compound reviewed in Home Assistant Core, 2026-12-01
+Calendar
+Console
+Highlight-häll
+UptimeRobot-konto

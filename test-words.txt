@@ -2220,3 +2220,7 @@ kodförråd
 kodförrådet
 kodförråden
 kodförrådets
+Calendar
+Console
+Highlight-häll
+UptimeRobot-konto
