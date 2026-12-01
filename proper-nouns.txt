@@ -879,3 +879,11 @@ SunWEG-integrationen
 SunWEG-integrationsposter
 SunWEG-integrationsposterna
 SunWEG-tjänsterna
+
+# Reviewed Home Assistant Core integration and device names, 2026-12-01
+Imeon
+Imeon-växelriktare
+Maytag-appen
+One-konto
+Powerline-enheter
+SMLIGHT-enheten
