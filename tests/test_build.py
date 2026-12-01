@@ -127,7 +127,7 @@ class BuildTests(unittest.TestCase):
                      'pingpaket', 'pingpaketen', 'PCP', 'NAT-PMP', 'UPnP', 'Zodiac',
                      'Blomvit', 'blomvit', 'Dimrosa', 'dimrosa', 'Djuprosa', 'djuprosa',
                      'Gainsboro-grå', 'gainsboro-grå', 'Mellanlila', 'mellanlila',
-                     'parisermorötter', 'Saucisson', 'saucisson', 'Papayavisp', 'papayavisp', 'Rosenbrun', 'rosenbrun',
+                     'parisermorötter', 'Saucisson', 'saucisson', 'Romanesco', 'Romanesco-buketter', 'romanesco', 'snapper', 'Simiao', 'Sheyang', 'potatisnudlar', 'sous-vide', 'SolarSave', 'PowerWash', 'QuickPowerWash', 'sockerärt', 'sockerärter', 'sockerärterna', 'Ristretto', 'Poularde', 'Poulardebröst', 'Schupfnudeln', 'Papayavisp', 'papayavisp', 'Rosenbrun', 'rosenbrun',
                      'Gullrisgul', 'gullrisgul'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):

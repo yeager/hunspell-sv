@@ -596,3 +596,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add the established food-service term `parisermorötter` to both Hunspell dictionaries and spelling regression coverage after Home Assistant Core review. Supported by Swedish food-service catalogs and product listings. No package release created.
 
 - Add `saucisson`, a French sausage term defined as `Saucisson (korv)` in the Swedish EU terminology, to both Hunspell dictionaries and spelling regression coverage after Home Assistant Core review. No package release created.
+
+- Add reviewed Home Assistant food names, Miele programme names and cooking terms flagged during Core batch 0288 to both Hunspell dictionaries, with regression coverage. Sources were checked for the rice varieties, Romanesco, Schupfnudeln, sous-vide and Miele programme branding. No package release created.
