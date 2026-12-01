@@ -57,8 +57,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added from TM** | 11 552 words (≥3 occurrences) |
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
-| **Added proper nouns** | 315 curated software/brand/place names |
-| **Added custom terms** | 612 from review work |
+| **Added proper nouns** | 320 curated software/brand/place names |
+| **Added custom terms** | 620 from review work |
 | **Added compound morphemes** | 47 for better compound support |
 | **TM source** | 1 207 695 translation memory entries |
 | **License** | LGPL-3.0 |

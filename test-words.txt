@@ -2268,3 +2268,16 @@ stegstorleken
 tupel
 talformatet
 HS-färgkommando
+TOTP
+TOTP-hemlighet
+TOTP-hemligheten
+TOTP-hemligheter
+TOTP-hemligheterna
+Bluesound
+Bluesound-spelare
+Bluesound-spelaren
+Environment
+Canada
+Hydro-Québec
+Hydro-Québecs
+nowcast

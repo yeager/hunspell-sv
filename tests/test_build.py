@@ -183,7 +183,10 @@ class BuildTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_home_assistant_product_compounds(self):
         good = {'Plex', 'Plex-server', 'Plex-servern', 'SolarEdge',
-                'SolarEdge-anläggnings-ID', 'Soma', 'Soma-integrationen'}
+                'SolarEdge-anläggnings-ID', 'Soma', 'Soma-integrationen',
+                'Bluesound', 'Bluesound-spelare', 'Bluesound-spelaren',
+                'Environment', 'Canada', 'Hydro-Québec',
+                'Hydro-Québecs', 'nowcast'}
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(good, ROOT / name), set())

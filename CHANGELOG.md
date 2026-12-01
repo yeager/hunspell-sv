@@ -1,5 +1,9 @@
 ## Unreleased
 
+- Add the Bluesound, Environment Canada, Canada, and Hydro-Québec names, the compounds `Bluesound-spelare` and `Bluesound-spelaren`, the genitive `Hydro-Québecs`, and the established Home Assistant weather term `nowcast` to both dictionaries and spelling regressions. No package release created.
+
+- Add the TOTP acronym and its Swedish compound `TOTP-hemlighet` with singular and plural inflections after Home Assistant Core review exposed false positives; add spelling regression coverage. No package release created.
+
 - Add the valid Home Assistant technical compound `HS-färgkommando` to both dictionaries and regression coverage after it was flagged in the reviewed light-template strings. No package release created.
 
 - Add the valid Swedish technical noun `tupel` and the established number-format compound `talformatet` to both dictionaries and regression coverage after they were flagged during Home Assistant Core review. `Tupel` is documented in [IDG’s Swedish IT glossary](https://it-ord.computersweden.se/ord/tupel/); `talformatet` is corroborated by Swedish localization memory. No package release created.

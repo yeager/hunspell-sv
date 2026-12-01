@@ -913,3 +913,14 @@ UISP-appen
 
 # WeatherFlow forecast product name reviewed in Home Assistant Core, 2026-12-01
 Nearcast
+
+# TOTP authentication acronym used by Home Assistant, 2026-12-01
+TOTP
+
+# Bluesound product name used in Home Assistant Core, reviewed 2026-12-01
+Bluesound
+
+# Environment Canada agency name used in Home Assistant Core, reviewed 2026-12-01
+Environment Canada
+Canada
+Hydro-Québec
