@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add `HS-färg` to both dictionaries and regression coverage after Home Assistant Core review exposed a valid color-term false positive. No package release created.
+
 - Add reviewed compounds `driftlägeskommando` and `Skill-ljudfil` to both dictionaries and regression coverage after Home Assistant Core review exposed false positives. The latter is the Swedish compound containing the source product term “Alexa Skill”. No package release created.
 
 - Add the valid Swedish compounds `pipsignal`, `pipsignaler`, `studsljud`, `rumstoner` and `telefonpip` to both dictionaries and regression coverage after Home Assistant Core review exposed false positives. No package release created.
