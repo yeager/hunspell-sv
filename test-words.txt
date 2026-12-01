@@ -2260,3 +2260,5 @@ pipsignaler
 studsljud
 rumstoner
 telefonpip
+driftlägeskommando
+Skill-ljudfil
