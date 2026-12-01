@@ -893,3 +893,6 @@ Calendar
 Console
 Highlight-häll
 UptimeRobot-konto
+
+# Home Assistant brand verified against the official company site and Core source, 2026-12-01
+inexogy
