@@ -1,3 +1,7 @@
+## Unreleased
+
+- Add `säkerhetskopieringsfas` and five number/genitive forms to both dictionaries and regression vocabulary after Home Assistant Core review exposed the valid compound as a Hunspell false positive. Isof’s 2025 [*Sätta ihop ord* material](https://www.isof.se/download/18.489e1f88197a1dc214d42be3/1750856858716/%C3%96vningar_S%C3%A4tta_ihop_ord2025.pdf) says compounds are almost always written together; this transparent compound joins `säkerhetskopiering` and `fas`. No package release created.
+
 ## 2026-12-01
 
 - Add `halakisk` with adjective inflections after confirming Swedish usage, and `domänregistrar`/`domänregistraren` after Hunspell flagged the reviewed WHOIS labels. Sources: [Bibel.se](https://www.bibel.se/objfiles/1/BokstavSRed_-1560433956.pdf#page=117), [Internetstiftelsen registration terms](https://www.iis.se/docs/Registreringsvillkor_sv.pdf#page=1) and [Google Workspace Swedish Help](https://knowledge.workspace.google.com/admin/domains/verify-your-domain-for-google-accounts?hl=sv). Refresh dictionary counts and spelling regression words. No package release created today.
