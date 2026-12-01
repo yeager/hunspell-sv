@@ -590,3 +590,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 - Add Home Assistant terminology flagged during Core review: `Varmvattenhysteres` and its inflections, `frånslag`, `Zigbee-flashläge`, and the `17TRACK` product name/`17TRACK-API:t` compound. Add spelling regression coverage. No package release created today.
 
+
+## 2026-12-01
+
+- Add the established food-service term `parisermorötter` to both Hunspell dictionaries and spelling regression coverage after Home Assistant Core review. Supported by Swedish food-service catalogs and product listings. No package release created.

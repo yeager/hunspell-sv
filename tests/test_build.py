@@ -127,7 +127,7 @@ class BuildTests(unittest.TestCase):
                      'pingpaket', 'pingpaketen', 'PCP', 'NAT-PMP', 'UPnP', 'Zodiac',
                      'Blomvit', 'blomvit', 'Dimrosa', 'dimrosa', 'Djuprosa', 'djuprosa',
                      'Gainsboro-grå', 'gainsboro-grå', 'Mellanlila', 'mellanlila',
-                     'Papayavisp', 'papayavisp', 'Rosenbrun', 'rosenbrun',
+                     'parisermorötter', 'Papayavisp', 'papayavisp', 'Rosenbrun', 'rosenbrun',
                      'Gullrisgul', 'gullrisgul'})
         bad = {'zzqxxzz', 'stavvningskontroll'}
         for name in ('sv_SE', 'sv_SE_expanded'):
