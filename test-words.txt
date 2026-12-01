@@ -2256,3 +2256,5 @@ airOS-enheten
 UISP
 UISP-appen
 pipsignal
+pipsignaler
+studsljud

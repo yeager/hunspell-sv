@@ -1,6 +1,6 @@
 ## Unreleased
 
-- Add the valid Swedish compound `pipsignal` to both dictionaries and regression coverage after Home Assistant Core review exposed a false positive. No package release created.
+- Add the valid Swedish compounds `pipsignal`, `pipsignaler` and `studsljud` to both dictionaries and regression coverage after Home Assistant Core review exposed false positives. No package release created.
 
 - Add the Home Assistant spelling `Tankerkoenig`, the official brand spelling `Tankerkönig` and the service acronym `IFTTT`, and the reviewed Ubiquiti product forms `airOS`, `airOS-enhet`, `airOS-enheten`, `UISP` and `UISP-appen` to both dictionaries and regression coverage after Core review exposed false positives. Names are confirmed by the [Home Assistant source](https://github.com/home-assistant/core) and [Tankerkoenig site](https://www.tankerkoenig.de/). No package release created.
 
