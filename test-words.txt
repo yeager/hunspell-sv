@@ -2255,3 +2255,4 @@ airOS-enhet
 airOS-enheten
 UISP
 UISP-appen
+pipsignal
