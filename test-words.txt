@@ -1598,6 +1598,8 @@ mopptvätten
 motionEye
 motionEye-åtgärd
 multicast
+broadcast
+ostabiliserad
 multiroom
 multiroom-ljudsystem
 multiroom-ljudsystemen

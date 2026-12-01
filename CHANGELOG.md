@@ -1,5 +1,6 @@
 ## 2026-12-01
 
+- Add the established network term `broadcast` and valid adjective `ostabiliserad` to both dictionaries and spelling regressions after they were flagged in reviewed Home Assistant strings. FOSS terminology evidence confirms Swedish technical use of `broadcast` in compounds such as `broadcast-flagga`; the existing plural `ostabiliserade` corroborates the missing singular form. No further package release created today.
 - Add reviewed Home Assistant acronyms and proper-name compounds (`MCP`, `NUT`, `UPS`, `SunWEG`) after Hunspell flagged them in reviewed strings. Include regression words for these names and acronyms, and add the valid Swedish compound `smartläge` and its inflections after Hunspell flagged it in reviewed text. Refresh README dictionary counts from the checked-in dictionaries. No package release created today.
 
 ## 2026-11-30
