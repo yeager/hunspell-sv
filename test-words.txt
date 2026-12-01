@@ -2190,3 +2190,4 @@ frånslagen
 Zigbee-flashläge
 17TRACK
 17TRACK-API:t
+avfrågningsintervall

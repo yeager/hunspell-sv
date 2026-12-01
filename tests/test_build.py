@@ -107,7 +107,8 @@ class BuildTests(unittest.TestCase):
                      'Threema', 'SwitchBot', 'SwitchBots', 'SwitchBot-appen',
                      'SmartyPlants', 'SmartyPlants-appen', 'WiZ', 'WiZ-enheten',
                      'Acmeda', 'Acmeda-hubben', 'Rejseplanen.dk', 'pollning',
-                     'pollningen', 'pollningar', 'pollningarna', 'pollningsintervall'})
+                     'pollningen', 'pollningar', 'pollningarna', 'pollningsintervall',
+                     'avfrågningsintervall'})
         good.update({'Ambi', 'Ambiclimate', 'Ambiclimate-integrationen',
                      'Ambiclimate-tjänster', 'Circle', 'Circle-integrationen',
                      'Circle-integrationer', 'Circle-integrationsposter',

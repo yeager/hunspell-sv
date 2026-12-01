@@ -48,3 +48,5 @@ webbplats
 webbsida
 webbutik
 översikt
+
+avfrågningsintervall
