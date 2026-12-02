@@ -929,3 +929,10 @@ Geofency
 OwnTone
 TR-064
 go2rtc
+# Home Assistant product and service names verified in Home Assistant Core review, 2026-12-02
+Audio
+Bravia
+DWD
+EcoNet
+ElevenLabs
+EnergyID
