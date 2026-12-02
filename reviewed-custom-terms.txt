@@ -1,4 +1,23 @@
-# Granskade HA/Core-termer. Källa: yeager/translations/Home-Assistant/Lokalise/2026-12-02 batchar 0348–0349.
+# Granskade HA/Core-termer. Källa: yeager/translations/Home-Assistant/Lokalise/2026-12-02 batchar 0348–0364.
 Radaropacitet
 WAN-anslutning
 Habiticas
+Dimningsläge
+Dimningsläget
+Dimningslägen
+Dimningslägena
+Dimningsläges
+Dimningslägens
+aktivitetslås
+aktivitetslåset
+aktivitetslåsen
+aktivitetslåsens
+aktivitetslåsets
+låskrok
+låskroken
+låskrokar
+låskrokarna
+låskroks
+låskrokens
+låskrokars
+låskrokarnas

@@ -1,5 +1,11 @@
 ## Unreleased
 
+- Add `låskrok` and its checked inflections to both dictionaries after the Home Assistant ZHA/Aqara Curtain Driver E1 review; [ISOF guidance](https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf#page=84) says regular Swedish compounds are written together, and Hunspell had flagged the forms. Refresh dictionary counts. No package release created.
+
+- Add the reviewed Home Assistant technical term `aktivitetslås` and its checked inflections to both dictionaries after the Home Assistant 1-Wire documentation defines the entity as an activity latch on an input channel. No package release created.
+
+- Add the reviewed Home Assistant term `Dimningsläge` and its checked inflections to both dictionaries after SAOL lists `dimning` as a derived word under `dimma`; correct the dictionary counts. No package release created today.
+
 - Add reviewed Home Assistant vocabulary `Freebox`, `Geofency`, `OwnTone`, `Stream`, `TR-064`, and `go2rtc`, their observed Swedish compounds, and `Molnkonfiguration` to both dictionaries and spelling regressions. Correct stale README dictionary counts. No package release created.
 
 - Add the valid Home Assistant review terms `cyanfärgad` and its forms, `elvärmare` and its forms, and `isvarning` and its definite form to both dictionaries after Hunspell flagged them in reviewed strings. Refresh dictionary counts; no package release created.
