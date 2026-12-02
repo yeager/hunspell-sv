@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add `flamförlust` as a reviewed Home Assistant burner-diagnostic term; Swedish Viessmann documentation uses the same term. Update both dictionary counts. Source: https://www.viessmann.se/sv/information/underhall-och-reparation/felkoder-vitodens-200-w-300-w.html. No package release created.
+
 - Add `låskrok` and its checked inflections to both dictionaries after the Home Assistant ZHA/Aqara Curtain Driver E1 review; [ISOF guidance](https://www.isof.se/download/18.17dda5f1791cdbd2873a99/1620030264840/Mynd-skrivreg2014-1.pdf#page=84) says regular Swedish compounds are written together, and Hunspell had flagged the forms. Refresh dictionary counts. No package release created.
 
 - Add the reviewed Home Assistant technical term `aktivitetslås` and its checked inflections to both dictionaries after the Home Assistant 1-Wire documentation defines the entity as an activity latch on an input channel. No package release created.
