@@ -1,5 +1,8 @@
 ## Unreleased
 
+- Add the established Swedish audio term `Loudness` and its forms `loudnessfunktion`/`loudnessfunktionen` to both dictionaries and spelling regressions after the Home Assistant Russound RIO review confirmed the switch controls the loudness function rather than volume. Swedish amplifier manuals use “Loudness” and “loudnessfunktionen”. No package release created.
+
+
 - Add `oautentiserad` and `oautentiserat` to both dictionaries and spelling regressions after Home Assistant Core’s reviewed Huawei LTE error message exposed these valid forms as Hunspell false positives. Update dictionary counts. No package release created.
 
 - Add `flamförlust` as a reviewed Home Assistant burner-diagnostic term; Swedish Viessmann documentation uses the same term. Update both dictionary counts. Source: https://www.viessmann.se/sv/information/underhall-och-reparation/felkoder-vitodens-200-w-300-w.html. No package release created.
