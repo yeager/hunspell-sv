@@ -637,3 +637,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-02
 
 - Add reviewed Home Assistant product names `Audio`, `Bravia`, `DWD`, `EcoNet`, `ElevenLabs`, and `EnergyID`, `FGLair`, `WAN`, `Govee`, `Grandstream`, and the `Routes` API name, plus the valid compounds `radaropacitet` and `WAN-anslutning`, with regression coverage in both dictionaries. The review identified these dictionary gaps in Core batches 0348–0349. No package release created.
+
+- Add the Habitica genitive form and Helty brand compounds to both Hunspell dictionaries and spelling regression data after Home Assistant Core review exposed these valid forms. No package release created today.

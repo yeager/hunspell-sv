@@ -2313,3 +2313,7 @@ Govee-enheter
 Grandstream
 Grandstream-enhet
 Routes
+Habiticas
+Helty
+Helty-molnet
+Helty-molntjänsten
