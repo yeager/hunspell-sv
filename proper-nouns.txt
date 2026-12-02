@@ -285,6 +285,9 @@ Linköping
 LiteLLM
 LiteLLM-tjänsten
 LoRaWAN
+Govee
+Grandstream
+Routes
 Local
 Lund
 MELCloud
@@ -936,3 +939,8 @@ DWD
 EcoNet
 ElevenLabs
 EnergyID
+FGLair
+WAN
+Govee
+Grandstream
+Routes

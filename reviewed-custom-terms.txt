@@ -1,2 +1,3 @@
 # Granskade HA/Core-termer. Källa: yeager/translations/Home-Assistant/Lokalise/2026-12-02 batchar 0348–0349.
 Radaropacitet
+WAN-anslutning

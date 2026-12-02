@@ -2305,3 +2305,11 @@ EcoNet-åtgärden
 ElevenLabs
 EnergyID-entiteterna
 Radaropacitet
+FGLair
+WAN
+WAN-anslutning
+Govee
+Govee-enheter
+Grandstream
+Grandstream-enhet
+Routes
