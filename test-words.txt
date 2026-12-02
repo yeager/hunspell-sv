@@ -2325,3 +2325,6 @@ låskroks
 låskrokens
 låskrokars
 låskrokarnas
+oautentiserad
+oautentiserat
+oautentiserade
