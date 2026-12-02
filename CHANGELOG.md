@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add reviewed Home Assistant vocabulary `Freebox`, `Geofency`, `OwnTone`, `Stream`, `TR-064`, and `go2rtc`, their observed Swedish compounds, and `Molnkonfiguration` to both dictionaries and spelling regressions. Correct stale README dictionary counts. No package release created.
+
 - Add the valid Home Assistant review terms `cyanfärgad` and its forms, `elvärmare` and its forms, and `isvarning` and its definite form to both dictionaries after Hunspell flagged them in reviewed strings. Refresh dictionary counts; no package release created.
 
 - Add the valid Home Assistant review terms `mopptvättbricka` and `mopptvättbrickan`, `provisioneringsuppgift` and `provisioneringsuppgifter`, `grossistprisprognos` and its definite form, and `avaktiveringskod` and its definite form, and `avaktiveringskommando` with its inflections to both dictionaries. The reviewed Ecovacs, EnergyID, ecosmart, and Elmax strings exposed these Hunspell false positives. Dictionary counts refreshed; no package release created.

@@ -924,3 +924,8 @@ Bluesound
 Environment Canada
 Canada
 Hydro-Québec
+Freebox
+Geofency
+OwnTone
+TR-064
+go2rtc
