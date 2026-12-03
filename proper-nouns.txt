@@ -947,3 +947,7 @@ Routes
 Helty
 Helty-molnet
 Helty-molntjänsten
+
+# Home Assistant Core integration and device names verified 2026-12-03
+OpenHome
+Zendure

@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Add reviewed Home Assistant terms `returluftsgivare`, `OpenHome` and `Zendure` to both dictionaries and curated term lists. Swedish HVAC documentation uses “temperaturgivare returluft” (Swegon: https://www.swegon.com/globalassets/digizuite/9736-en-casacombiwin_installation_sv.pdf#page=13). No package release created.
+
 - Add the established Swedish audio term `Loudness` and its forms `loudnessfunktion`/`loudnessfunktionen` to both dictionaries and spelling regressions after the Home Assistant Russound RIO review confirmed the switch controls the loudness function rather than volume. Swedish amplifier manuals use “Loudness” and “loudnessfunktionen”. No package release created.
 
 

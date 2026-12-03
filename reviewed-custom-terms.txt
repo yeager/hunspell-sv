@@ -21,3 +21,8 @@ låskroks
 låskrokens
 låskrokars
 låskrokarnas
+
+# Home Assistant Core HVAC term verified 2026-12-03
+
+# Home Assistant Core HVAC term verified against Swegon Swedish documentation, 2026-12-03
+returluftsgivare
