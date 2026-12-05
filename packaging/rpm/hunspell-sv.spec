@@ -1,5 +1,5 @@
 Name:           hunspell-sv
-Version:        2026.11.28
+Version:        2026.12.05
 Release:        1%{?dist}
 Summary:        Swedish dictionary for Hunspell
 License:        LGPL-3.0-only
@@ -46,6 +46,9 @@ python3 -m unittest discover -s tests -v
 %{_docdir}/%{name}/examples/sv_SE_expanded.dic
 
 %changelog
+* Sat Dec 05 2026 Daniel Nylander <po@danielnylander.se> - 2026.12.05-1
+- Add reviewed Home Assistant frontend vocabulary to the dictionaries
+
 * Mon Nov 16 2026 Daniel Nylander <github@danielnylander.se> - 2026.11.16-1
 - Add reviewed Blender action-slot and compositing terminology
 

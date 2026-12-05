@@ -1,4 +1,4 @@
-## Unreleased
+## 2026-12-05
 
 - Add reviewed Home Assistant terms `returluftsgivare`, `OpenHome` and `Zendure` to both dictionaries and curated term lists. Swedish HVAC documentation uses “temperaturgivare returluft” (Swegon: https://www.swegon.com/globalassets/digizuite/9736-en-casacombiwin_installation_sv.pdf#page=13). No package release created.
 
