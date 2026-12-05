@@ -26,3 +26,10 @@ låskrokarnas
 
 # Home Assistant Core HVAC term verified against Swegon Swedish documentation, 2026-12-03
 returluftsgivare
+# Home Assistant frontend: dashboard editor compounds verified in Swedish review, 2026-12-05
+kameravy
+kameravyn
+panelvy
+panelvyn
+startvy
+startvyn
