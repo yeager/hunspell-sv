@@ -657,3 +657,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-05
 
 - Add reviewed Home Assistant frontend compounds: kameravy, kameravyn, panelvy, panelvyn, startvy, and startvyn.
+
+## 2026-12-06
+
+- Add the established programming term `iterator` and its regular forms to both dictionaries after Python C API review identified a Hunspell false positive.
