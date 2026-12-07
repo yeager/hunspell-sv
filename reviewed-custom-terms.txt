@@ -91,3 +91,7 @@ congan
 # https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3661?anylang=on&clang=en
 gayageum
 yangqin
+
+# Unicode CLDR Swedish name for the Ugaritic script; corroborated by the FOSS term bank and Swedish TM.
+# https://www.unicode.org/cldr/cldr-aux/charts/26/summary/sv.html
+ugaritiska
