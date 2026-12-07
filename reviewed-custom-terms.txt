@@ -50,3 +50,7 @@ sopranogemshorn
 tenorgemshorn
 
 # Duduk family plural follows reviewed Swedish forms dudukar/dudukarna.
+# Swedish instrument spelling verified against NE and Swedish Radio.
+# https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/ofikleid
+# https://www.sverigesradio.se/artikel/6690264
+ofikleid
