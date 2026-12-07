@@ -238,6 +238,7 @@
 ## 2026.11.28
 
 ## Unreleased
+- Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
 - Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.
 - Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
 - Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
@@ -452,6 +453,7 @@
 The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## Unreleased
+- Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
 - Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.
 - Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
 - Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
