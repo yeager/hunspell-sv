@@ -2355,6 +2355,10 @@ basgemshorns
 duduk
 duduken
 dudukens
+dudukar
+dudukarna
+dudukarnas
+dudukars
 sopranogemshorn
 sopranogemshornet
 sopranogemshorns
