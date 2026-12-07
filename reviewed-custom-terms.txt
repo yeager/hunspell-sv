@@ -74,3 +74,7 @@ cimbassors
 # https://xzxt.se/sv/news/a-fe90ce50998d4d69/
 # https://www.svenskgrammatik.com/wp-content/uploads/Brandels_grammatik.pdf#page=569
 guzheng
+
+# Swedish-preferred Ajaeng instrument name from MIMO; Swedish inflection remains unresolved.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/5140
+ajaeng
