@@ -151,3 +151,12 @@ parthianska
 psaltaren-pahlavi
 tai
 viet
+
+# MuseScore notation terms, reviewed against its Swedish handbook and Swedish music-printing terminology (2026-12-07).
+# https://musescore.org/sv/print/book/export/html/329757
+prydnadsnot
+# https://musescore.org/sv/print/book/export/html/329587
+# https://carkiv.musikverket.se/www/epublikationer/dokumenterat_47.pdf#page=26
+notflagga
+nothuvud
+nothuvudena
