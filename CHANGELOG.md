@@ -1,5 +1,7 @@
 ## 2026-12-07
 
+- Add the established Swedish music-notation term `ackolad` and its attested singular, plural and genitive forms to both dictionaries and spelling regressions. Update dictionary counts. No package release created.
+
 - Add the reviewed MuseScore instrument term `basflygelhorn` (MIMO Swedish preferred term) and the Swedish compound `polkaband` to both dictionaries and spelling regressions after context review exposed false positives. Update dictionary counts. No package release created.
 
 - Add 19 CLDR 48 Swedish Unicode script-name forms used by the reviewed MuseScore palette labels to both dictionaries and the shared spelling corpus. No package release created.
