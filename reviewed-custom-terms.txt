@@ -78,3 +78,10 @@ guzheng
 # Swedish-preferred Ajaeng instrument name from MIMO; Swedish inflection remains unresolved.
 # https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/5140
 ajaeng
+
+# MuseScore family labels: Swedish MIMO preferred term Bongos; conga has the documented Swedish forms conga/congan/congas.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/2515
+# https://sv.wiktionary.org/wiki/conga
+bongos
+conga
+congan
