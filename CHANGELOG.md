@@ -238,6 +238,7 @@
 ## 2026.11.28
 
 ## Unreleased
+- Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
 - Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
 
 - Add valid Home Assistant compounds `reglagelås` and `köobjekt` with inflections to both Swedish dictionaries after Core review surfaced false Hunspell flags. No package release created.
@@ -450,6 +451,7 @@
 The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## Unreleased
+- Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
 - Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
 
 - Add verified Home Assistant terms for Reolink speech volume, PoolDose, MQTT payloads, and reviewed Alexa sound labels to both Swedish Hunspell dictionaries and the regression corpus.
