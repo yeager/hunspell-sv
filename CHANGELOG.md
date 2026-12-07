@@ -1,3 +1,7 @@
+## 2026-12-08
+
+- Integrate reviewed Home Assistant branch terms for apné-hypopné-index, directional buttons, return-air temperature, MQTT certificates, PEM and Schlage certificates, prayer-time labels, and product names. Add spelling regressions and proper-name entries; refresh dictionary counts.
+
 ## 2026-12-07
 
 - Add the established Swedish music-notation term `ackolad` and its attested singular, plural and genitive forms to both dictionaries and spelling regressions. Update dictionary counts. No package release created.

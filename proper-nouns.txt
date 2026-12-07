@@ -951,3 +951,17 @@ Helty-molntjänsten
 # Home Assistant Core integration and device names verified 2026-12-03
 OpenHome
 Zendure
+
+# Home Assistant Core review branches, integrated 2026-12-08
+Asr
+Dhuhr
+Fajr
+Isha
+Maghrib
+Backup Gateway
+Devialet
+Music Assistant
+Persang
+Victron Remote Monitoring
+OpenData
+Victron
