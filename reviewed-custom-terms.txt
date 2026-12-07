@@ -179,3 +179,7 @@ altokarina
 basokarina
 sopranokarina
 tenorokarina
+
+# MuseScore music-notation term; the Swedish MuseScore handbook uses Brevis for the double-whole note.
+# https://musescore.org/sv/print/book/export/html/329600
+brevis
