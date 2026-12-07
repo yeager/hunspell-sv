@@ -45,6 +45,11 @@ tabulaturnotrad
 # https://www.synonymer.se/sv-syn/ackolad
 # https://www.kmh.se/download/18.7715d9e193be43278c10969/1734094965930/Provbeskrivning%20%2B%20o%CC%88vningsprov%20Kk%202025%5B10%5D.pdf#page=11
 ackolad
+# MuseScore string-instrument family compound; attested in Swedish museum and reference texts.
+# https://www.ne.se/uppslagsverk/skola/avancerad/viola-da-gamba
+# https://www.vaasa.fi/sv/se-och-upplev/kultur-i-vasa-och-vasaregionen/vasa-stadsorkester/barokin-loistoa-ja-kauneutta/
+gambafamilj
+
 # MuseScore instrument descriptions and family labels; checked in sv catalog context (2026-12-07).
 # MIMO Swedish preferred term for bass flugelhorn; polkaband is attested Swedish usage.
 # https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3880?anylang=on&clang=dk
