@@ -85,3 +85,9 @@ ajaeng
 bongos
 conga
 congan
+
+# MuseScore family labels use MIMO preferred Swedish instrument names without unsupported plural suffixes.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3713?clang=dk
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3661?anylang=on&clang=en
+gayageum
+yangqin
