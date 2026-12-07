@@ -160,3 +160,15 @@ prydnadsnot
 notflagga
 nothuvud
 nothuvudena
+
+# MuseScore numeric note-value labels; recognized only as the seven source-attested complete forms.
+1024-delsnot
+128-delsnot
+16-delsnot
+256-delsnot
+32-delsnot
+512-delsnot
+64-delsnot
+# MuseScore microtonal accidentals use syntonisk; Swedish terminology uses syntoniskt komma.
+# https://lilypond.org/doc/v2.25/Documentation/music-glossary/syntonic-comma
+syntonisk

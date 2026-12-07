@@ -1,4 +1,4 @@
-281505
+281513
 ,/1
 ---
 -/!b
@@ -40,11 +40,16 @@
 0/01
 08:orna/A
 1/01
+1024-delsnot/ADH
 1080p
+128-delsnot/ADH
+16-delsnot/ADH
 16V
 2/01
+256-delsnot/ADH
 2d/r
 3/01
+32-delsnot/ADH
 3DS/r
 3G/r
 3SAT/r
@@ -58,8 +63,10 @@
 4g/r
 4k
 5/01
+512-delsnot/ADH
 5g/r
 6/01
+64-delsnot/ADH
 7/01
 720p
 78-varvare/AEJ
@@ -11582,6 +11589,7 @@ Symantec/A
 Symbian/AX
 Synnöve/A
 Synovate/AX
+syntonisk/OQY
 Syrien/AX
 Syriza/AX
 Syrén/A

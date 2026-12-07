@@ -683,6 +683,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-07
 
 - Add the MuseScore notation terms `prydnadsnot`, `notflagga`, and `nothuvud` with their Swedish inflections to both dictionaries after reviewing the Swedish MuseScore handbook and Swedish music-printing terminology. No package release created.
+- Add `syntonisk` with adjective inflections and the seven source-attested numeric note-value labels ending in `-delsnot`. No package release created.
 
 ## 2026-12-06
 
