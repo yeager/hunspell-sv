@@ -1,4 +1,4 @@
-281454
+281517
 ,/1
 ---
 -/!b
@@ -40,11 +40,16 @@
 0/01
 08:orna/A
 1/01
+1024-delsnot/ADH
 1080p
+128-delsnot/ADH
+16-delsnot/ADH
 16V
 2/01
+256-delsnot/ADH
 2d/r
 3/01
+32-delsnot/ADH
 3DS/r
 3G/r
 3SAT/r
@@ -58,8 +63,10 @@
 4g/r
 4k
 5/01
+512-delsnot/ADH
 5g/r
 6/01
+64-delsnot/ADH
 7/01
 720p
 78-varvare/AEJ
@@ -112,6 +119,8 @@ AK47
 AK47:a/AEGJ
 AKU-/JX
 ALI-/JX
+altgemshorn/ABXY
+altokarina/AEGXY
 ALU
 AMD
 AMD-/JX
@@ -126,6 +135,7 @@ ANT/r
 AP-/JX
 AP-fond/ADHv
 API:/BH
+aprikosträ/AB
 APU/b
 APU:/AEH
 ARN
@@ -875,6 +885,8 @@ B2B/r
 B3/r
 B5/r
 B6/r
+basgemshorn/ABXY
+basokarina/AEGXY
 BB-/JX
 BBC-/JX
 BBC1/r
@@ -2296,6 +2308,7 @@ DDT/r
 DHL-/JX
 DI-/JX
 DIF-/JX
+didgeridoo/AEH
 dimning
 dimningen
 DJ:/AEGH
@@ -2312,6 +2325,7 @@ DSB-/JX
 DSL/r
 DSM-IV-/JX
 DSSO
+duduk/ADGH
 DVD:/AEH
 DVI/r
 Dac-/XZ
@@ -8321,6 +8335,8 @@ NKS/r
 NMR-/JX
 NMT/r
 NO/r
+notflagga/ADEGmNPY
+nothuvud/ABDXY
 NP/r
 NPT/r
 NRK-/JX
@@ -8820,6 +8836,7 @@ O'Connor/A
 O'Leary/A
 O'Neill/A
 OCR/r
+nothuvudena
 odia
 OECD-/JX
 OEF/r
@@ -9094,6 +9111,7 @@ PM:/ABD
 PMS/r
 PNR/r
 PoolSense
+oud/ADH
 potatisnudlar
 poularde
 Poulardebröst
@@ -9106,6 +9124,7 @@ PR/r
 PRO-/JX
 PRT/r
 PRV-/JX
+prydnadsnot/ADHY
 PS
 PS3:/AJ
 PS3:a/EG
@@ -10178,6 +10197,8 @@ sockerärt/J
 SOK-/JX
 SolarSave
 Sonos
+sopranogemshorn/ABXY
+sopranokarina/AEGXY
 SOS
 SOU/r
 sous-vide
@@ -11571,6 +11592,7 @@ Symantec/A
 Symbian/AX
 Synnöve/A
 Synovate/AX
+syntonisk/OQY
 Syrien/AX
 Syriza/AX
 Syrén/A
@@ -11702,6 +11724,8 @@ TCO-/JX
 TEI/r
 Telldus
 telugu
+tenorgemshorn/ABXY
+tenorokarina/AEGXY
 Teslemetry
 TFF-/JX
 THC/!r
@@ -12403,6 +12427,7 @@ UD-/JX
 UEFA-/JX
 UF-företag/ABDv
 UF-mässa/AEG
+ugaritiska
 UNESCO-/JX
 UNHCR-/JX
 UNICEF-/JX
@@ -13963,6 +13988,7 @@ accelererare
 accelereras
 accelererat
 accelererations/XZ
+decelerera/ABmNPY
 accelererbar
 accelerering/ADGvY
 accelerometer/AEIXY
@@ -14070,6 +14096,7 @@ acklimatisation
 acklimatisation/C
 acklimatisera/ADmNPY
 acklimatisering/ADfGvY
+ackolad/ADHXY
 ackommodation/ADHvY
 ackommodationsväxel/AEIY
 ackommodera/ADjmNP
@@ -15253,6 +15280,7 @@ aix-tråd/XY
 aiántion
 aja/J
 ajabaja
+ajaeng
 ajagöz
 ajapsandal
 ajaursjön
@@ -20190,6 +20218,7 @@ app/AbDGr
 appa
 appa/M
 appalacherna
+appalachisk/OQY
 appar/XY
 apparans/DH
 apparat/ADfHsY
@@ -20831,6 +20860,7 @@ archimedes
 archiponera
 archive/XY
 arciera
+arco
 arcusmoln
 arcusmoln/G
 arcyptera
@@ -27442,6 +27472,7 @@ basfiol/ADHY
 basfiolsfodral
 basfiolsfodral/G
 basfiolsfodralsmakare/E
+basflygelhorn/XY
 basflöde
 basflöjt
 basfunktion/ADHY
@@ -35890,6 +35921,7 @@ bongande
 bongande/C
 bongebogöl
 bongebosjön
+bongos
 bongotrumma/AEGY
 boniberi
 boning/ADGvY
@@ -39883,6 +39915,7 @@ buggrapport/ADHvXY
 buggrapportering/ADvY
 buggybana/AEG
 buggändringar
+buginesiska
 bugning/ADGvY
 bugsjön
 buguholm
@@ -44390,6 +44423,7 @@ cilie/AEI
 ciliocera
 cillation
 cimande
+cimbasso/AEIXY
 cimbocera
 cimbrer
 cimbrerna
@@ -44880,6 +44914,8 @@ conferencier
 conferencier/H
 config/XY
 confitera
+conga
+congan
 congas
 conicera
 conilera
@@ -49626,6 +49662,7 @@ divulge
 diväteoxid/ADHY
 dixie/AEX
 dixieland/AXY
+dizi
 diös
 dj/br
 dj:/AEGH
@@ -52051,6 +52088,7 @@ duktyg/ABDH
 dukvisning
 dulcian
 dulcian/H
+dulcimer/AE
 dulgadråp
 dulithöna
 dullbosjön
@@ -67221,6 +67259,7 @@ fornlämning/ADGvY
 fornlämningar
 fornlämningarna
 fornminne/ACEFvY
+fornnordarabiska
 fornnordisk/OY
 fornnorska/AE
 fornpermisk/kO
@@ -67235,6 +67274,7 @@ fornstig/ADG
 fornstor/kOQ
 fornsvenska/AEJY
 fornsvenskt/Y
+fornsydarabiska
 fornsök
 forntid/ADHvY
 forntida/k
@@ -78426,6 +78466,7 @@ gamasch/ADH
 gamaskär
 gamba/AbEG
 gambaensemble/AEIY
+gambafamilj/ADHY
 gambera
 gambier/AEJ
 gambieröarna
@@ -78491,6 +78532,7 @@ gammalmodighet/ADHY
 gammalnorska/AE
 gammalpiga/AEGY
 gammalrosa/Y
+gammalsogdiska
 gammalstavning/ADY
 gammalsvenska/AEY
 gammaltestamentlig/OQY
@@ -79336,6 +79378,7 @@ gavott/ADH
 gavsjö
 gavterna
 gay/X
+gayageum
 gayal
 gayal/H
 gaybar/ADH
@@ -87391,6 +87434,7 @@ guyanan/ADH
 guyanansk/OY
 guyananska/AEGY
 guys
+guzheng
 guzz/DG
 guåhan
 guérande
@@ -94086,6 +94130,7 @@ hittills
 hittillsvarande/Y
 hittisberg
 hittitisk
+hittitiska
 hittransportera/jmM
 hitvarning/ADG
 hitvägen
@@ -103594,6 +103639,7 @@ imperialsäng/ADGvY
 imperie/XZ
 imperiebyggare/AEJY
 imperieorden/A
+imperisk
 imperium/AJY
 impertinens/DHY
 impertinent/OQY
@@ -109219,6 +109265,7 @@ javanesisk/OQY
 javanesiska/AEGY
 javanoshörning/ADG
 javansk
+javanska
 javars
 javasjön
 javasmygsångare
@@ -115769,6 +115816,7 @@ kaxig/OPQY
 kaxighet/ADHvY
 kaxskäla
 kaxträsket
+kaya
 kayaköy
 kayseri
 kaysersberg
@@ -116220,6 +116268,7 @@ kholm
 khomeinism
 khudäganj
 khuyankör
+khwarezmiska
 khölönbuir
 khövsgöl
 khöwsgol
@@ -127465,6 +127514,7 @@ kursförändring/ADGY
 kursgård/ADGvY
 kursinnehåll/ABDY
 kursiv/kO
+kursiv-meroitiska
 kursivera/AjmNP
 kursiverat
 kursiverbar
@@ -138603,6 +138653,7 @@ ludmila
 ludvigsberg
 ludvik
 ludwigshöhe
+lue
 lues
 luetisk/kO
 luff
@@ -139510,6 +139561,7 @@ lygnöholm
 lygnösjö
 lyhörd/OPQY
 lyhördhet/ADvY
+lykiska
 lykkeborg
 lykkeland
 lykopen/ABHX
@@ -145167,6 +145219,7 @@ manifoldgränserna
 manifoldgränskanter/XY
 manifoldnät/XY
 manihalvön
+manikeanska
 manikeisk/OY
 manikeism/ADY
 manikeistisk
@@ -167984,6 +168037,7 @@ offsidefälla/AEG
 offsidemål/ABD
 offsideregel/AEJY
 offsjön
+ofikleid/ADH
 ofilad
 ofilead
 ofilerad
@@ -175067,6 +175121,7 @@ pagodstare
 pagodträd
 paguera
 pahajärvet
+pahlavi
 pahtajärvet
 pahtohavare
 painiaisjöarna
@@ -175362,6 +175417,7 @@ palmträdet
 palmträdgård/ADGv
 palmvin/ABH
 palmvävare
+palmyreniska
 palnaktjärnarna
 palnaträsket
 paloheinä
@@ -176407,6 +176463,7 @@ partenogenetisk/OY
 parterna
 parterr/ADH
 partherna
+parthianska
 parti/ABHUXY
 partial
 partial-
@@ -180898,6 +180955,7 @@ polititjänst
 politruk/ADHXY
 polityr/ADHY
 polka/AEGY
+polkaband/XY
 polkagris/DGXY
 polkagrisrandig/OY
 polkahår
@@ -184922,6 +184980,7 @@ psalmtext/ADH
 psalmton/ADH
 psaltar/XZ
 psaltare/AEY
+psaltaren-pahlavi
 psare
 psecacera
 psectrocera
@@ -235081,6 +235140,7 @@ tabulatorposition
 tabulatorpositionerna
 tabulatorstoppsmönster
 tabulatur/ADHXY
+tabulaturnotrad/ADH
 tabulera/ADmNP
 tabulerar
 tabulering
@@ -235301,6 +235361,7 @@ tahitier/AEJ
 tahitisångare
 tahoesjön
 taholm
+tai
 tai-språk
 taiga/AbE
 taigafläta
@@ -261427,6 +261488,7 @@ vierramvare
 viesjögölen
 viesjön
 vieskeri
+viet
 vietnames/DHTY
 vietnamesisk
 vietnamesiska/AEGY
@@ -269240,6 +269302,7 @@ yalelås/H
 yamalhalvön
 yamanakasjön
 yaml/XY
+yangqin
 yangtorp
 yanisades
 yankee/AEY

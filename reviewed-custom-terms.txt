@@ -33,3 +33,149 @@ panelvy
 panelvyn
 startvy
 startvyn
+
+# MuseScore feathered-beam command; Bonniers svenska ordbok via Synonymer.se.
+# https://www.synonymer.se/sv-syn/decelerera
+decelerera
+
+# MuseScore tablature-staff terminology; reviewed compound: tabulatur + notrad.
+tabulaturnotrad
+
+# MuseScore notation term: ackolad joins two or more staves; Swedish spelling and inflections verified.
+# https://www.synonymer.se/sv-syn/ackolad
+# https://www.kmh.se/download/18.7715d9e193be43278c10969/1734094965930/Provbeskrivning%20%2B%20o%CC%88vningsprov%20Kk%202025%5B10%5D.pdf#page=11
+ackolad
+# MuseScore string-playing indication; Swedish music references define arco as playing with the bow.
+# https://internt.lkss.se/musiktermer
+# https://www.kammarmusikforbundet.se/wp-content/uploads/2019/12/A2-Introduktion.pdf#page=8
+arco
+
+# MuseScore Chinese transverse-flute name; Swedish product and instrument sources retain dizi.
+# https://www.terre.de/dl/Product_information/23Fl%C3%B6ten_Produktinformationen.pdf#page=33
+# https://vi-co.org/resources-study/instrument-corner/dizi/
+dizi
+
+# MuseScore instrument name; Swedish music writing uses dulcimer for the Appalachian instrument.
+# https://hymn.se/2020/05/05/mitt-instrument-mountain-dulcimer-hannah-shermis-eldstorm/
+# https://www.ensounder.com/sv/stranginstrument-fran-varlden/
+dulcimer
+
+# MuseScore instrument descriptor; Swedish adjective attested in Swedish language and instrument references.
+# https://www.ne.se/uppslagsverk/skola/avancerad/appalacherna
+# https://www.ensounder.com/sv/stranginstrument-fran-varlden/
+appalachisk
+
+# MuseScore string-instrument family compound; attested in Swedish museum and reference texts.
+# https://www.ne.se/uppslagsverk/skola/avancerad/viola-da-gamba
+# https://www.vaasa.fi/sv/se-och-upplev/kultur-i-vasa-och-vasaregionen/vasa-stadsorkester/barokin-loistoa-ja-kauneutta/
+gambafamilj
+
+# MuseScore instrument descriptions and family labels; checked in sv catalog context (2026-12-07).
+# MIMO Swedish preferred term for bass flugelhorn; polkaband is attested Swedish usage.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3880?anylang=on&clang=dk
+# https://www.aftonbladet.se/nojesbladet/a/EoPJdl/har-ar-varldens-fulaste-julskivor-se-och-hor
+basflygelhorn
+polkaband
+aprikosträ
+altgemshorn
+basgemshorn
+duduk
+sopranogemshorn
+tenorgemshorn
+
+# Duduk family plural follows reviewed Swedish forms dudukar/dudukarna.
+# Swedish instrument spelling verified against NE and Swedish Radio.
+# https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/ofikleid
+# https://www.sverigesradio.se/artikel/6690264
+ofikleid
+# MuseScore instrument-family forms verified in Swedish references.
+# https://www.ordlista.se/ordbok/oud/
+# https://sv.wiktionary.org/wiki/didgeridoo
+oud
+didgeridoo
+
+# MuseScore instrument-family label; Swedish plural inferred from the established -o/-or pattern (cembalo–cembalor) and Swedish definite form cimbasson.
+# Swedish usage: en cimbasso; cimbasson. SAG documents cembalo:cembalor.
+# https://his.diva-portal.org/smash/get/diva2%3A1752263/FULLTEXT01.pdf#page=12
+# https://svenska.se/SAG_Volym_2.pdf?Ww4PWQ8VN=OzUg8aqrmbRn#page=87
+cimbasso
+cimbasson
+cimbassor
+cimbassorna
+cimbassors
+
+# MuseScore Guzheng family label; Swedish source uses ett guzheng and the ordinary neuter-consonant zero plural.
+# https://xzxt.se/sv/news/a-fe90ce50998d4d69/
+# https://www.svenskgrammatik.com/wp-content/uploads/Brandels_grammatik.pdf#page=569
+guzheng
+
+# Swedish-preferred Ajaeng instrument name from MIMO; Swedish inflection remains unresolved.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/5140
+ajaeng
+
+# MuseScore family labels: Swedish MIMO preferred term Bongos; conga has the documented Swedish forms conga/congan/congas.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/2515
+# https://sv.wiktionary.org/wiki/conga
+bongos
+conga
+congan
+
+# MuseScore family labels use MIMO preferred Swedish instrument names without unsupported plural suffixes.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3713?clang=dk
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3661?anylang=on&clang=en
+gayageum
+yangqin
+
+# Unicode CLDR Swedish name for the Ugaritic script; corroborated by the FOSS term bank and Swedish TM.
+# https://www.unicode.org/cldr/cldr-aux/charts/26/summary/sv.html
+ugaritiska
+
+# CLDR 48 Swedish display names for reviewed MuseScore Unicode script labels.
+# https://www.unicode.org/cldr/charts/48/summary/sv.html
+buginesiska
+fornnordarabiska
+fornsydarabiska
+gammalsogdiska
+hittitiska
+imperisk
+javanska
+kaya
+khwarezmiska
+kursiv-meroitiska
+lue
+lykiska
+manikeanska
+pahlavi
+palmyreniska
+parthianska
+psaltaren-pahlavi
+tai
+viet
+
+# MuseScore notation terms, reviewed against its Swedish handbook and Swedish music-printing terminology (2026-12-07).
+# https://musescore.org/sv/print/book/export/html/329757
+prydnadsnot
+# https://musescore.org/sv/print/book/export/html/329587
+# https://carkiv.musikverket.se/www/epublikationer/dokumenterat_47.pdf#page=26
+notflagga
+nothuvud
+nothuvudena
+
+# MuseScore numeric note-value labels; recognized only as the seven source-attested complete forms.
+1024-delsnot
+128-delsnot
+16-delsnot
+256-delsnot
+32-delsnot
+512-delsnot
+64-delsnot
+# MuseScore microtonal accidentals use syntonisk; Swedish terminology uses syntoniskt komma.
+# https://lilypond.org/doc/v2.25/Documentation/music-glossary/syntonic-comma
+syntonisk
+# MuseScore ocarina instrument names; productive Swedish compounds built from Swedish range terms + okarina.
+# Bonniers Swedish Dictionary: https://www.synonymer.se/sv-syn/ocarina
+# Göteborg City Museum catalogs a historical basokarina: https://www.samlingar.goteborgsstadsmuseum.se/carlotta/web/object/153231/REFERENCES/340
+altokarina
+basokarina
+sopranokarina
+tenorokarina

@@ -1,3 +1,11 @@
+## 2026-12-07
+
+- Add the established Swedish music-notation term `ackolad` and its attested singular, plural and genitive forms to both dictionaries and spelling regressions. Update dictionary counts. No package release created.
+
+- Add the reviewed MuseScore instrument term `basflygelhorn` (MIMO Swedish preferred term) and the Swedish compound `polkaband` to both dictionaries and spelling regressions after context review exposed false positives. Update dictionary counts. No package release created.
+
+- Add 19 CLDR 48 Swedish Unicode script-name forms used by the reviewed MuseScore palette labels to both dictionaries and the shared spelling corpus. No package release created.
+
 ## 2026-12-06
 
 - Add `ohanterad`, `ohanterade` and `ohanterat` to the expanded dictionary and spelling regressions; the base dictionary already contains the forms, and review of bareFTP exposed their omission from the expanded list. No package release created.
@@ -230,6 +238,11 @@
 ## 2026.11.28
 
 ## Unreleased
+- Add `arco` as a reviewed Swedish music-notation term to both dictionaries. No package release created.
+- Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
+- Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.
+- Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
+- Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
 
 - Add valid Home Assistant compounds `reglagelås` and `köobjekt` with inflections to both Swedish dictionaries after Core review surfaced false Hunspell flags. No package release created.
 
@@ -441,6 +454,11 @@
 The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## Unreleased
+- Add `arco` as a reviewed Swedish music-notation term to both dictionaries. No package release created.
+- Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
+- Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.
+- Add the Swedish adjective `appalachisk` with inflections to both dictionaries after reviewing MuseScore instrument labels against Swedish references. No package release created.
+- Add the reviewed Swedish MuseScore compound `gambafamilj` to both dictionaries after confirming it in Swedish music and reference sources. No package release created.
 
 - Add verified Home Assistant terms for Reolink speech volume, PoolDose, MQTT payloads, and reviewed Alexa sound labels to both Swedish Hunspell dictionaries and the regression corpus.
 
@@ -661,6 +679,11 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-05
 
 - Add reviewed Home Assistant frontend compounds: kameravy, kameravyn, panelvy, panelvyn, startvy, and startvyn.
+
+## 2026-12-07
+
+- Add the MuseScore notation terms `prydnadsnot`, `notflagga`, and `nothuvud` with their Swedish inflections to both dictionaries after reviewing the Swedish MuseScore handbook and Swedish music-printing terminology. No package release created.
+- Add `syntonisk` with adjective inflections and the seven source-attested numeric note-value labels ending in `-delsnot`. No package release created.
 
 ## 2026-12-06
 
