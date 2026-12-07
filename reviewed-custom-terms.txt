@@ -69,3 +69,8 @@ cimbasson
 cimbassor
 cimbassorna
 cimbassors
+
+# MuseScore Guzheng family label; Swedish source uses ett guzheng and the ordinary neuter-consonant zero plural.
+# https://xzxt.se/sv/news/a-fe90ce50998d4d69/
+# https://www.svenskgrammatik.com/wp-content/uploads/Brandels_grammatik.pdf#page=569
+guzheng
