@@ -3131,33 +3131,6 @@
       "sources": [
         "https://www.tesla.com/support/powershare"
       ]
-    },
-    {
-      "id": "T282",
-      "rule": "LEX",
-      "scope": "word",
-      "text": "ohanterad",
-      "expected_accept": true,
-      "basis": "Etablerad svensk böjning av adjektivet ohanterad; formerna finns redan i grundordlistan.",
-      "sources": []
-    },
-    {
-      "id": "T283",
-      "rule": "LEX",
-      "scope": "word",
-      "text": "ohanterade",
-      "expected_accept": true,
-      "basis": "Etablerad svensk böjning av adjektivet ohanterad; formerna finns redan i grundordlistan.",
-      "sources": []
-    },
-    {
-      "id": "T284",
-      "rule": "LEX",
-      "scope": "word",
-      "text": "ohanterat",
-      "expected_accept": true,
-      "basis": "Etablerad svensk böjning av adjektivet ohanterad; formerna finns redan i grundordlistan.",
-      "sources": []
     }
   ]
 }

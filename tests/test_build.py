@@ -136,7 +136,8 @@ class BuildTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_project_vocabulary_inflections_and_compounds(self):
-        good = set((ROOT / 'test-words.txt').read_text().split())
+        good = {line.strip() for line in (ROOT / 'test-words.txt').read_text().splitlines()
+                if line.strip() and not line.lstrip().startswith('#')}
         good.update({'katt', 'katten', 'katter', 'katterna', 'katternas',
                      'springa', 'springer', 'sprang', 'sprungit', 'fallucka',
                      'kvävemonoxidnivå', 'kvävemonoxidnivån', 'kvävemonoxidnivåer',
