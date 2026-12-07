@@ -6,6 +6,11 @@ decelererat
 decelererad
 decelereras
 5V
+tabulaturnotrad
+tabulaturnotraden
+tabulaturnotradens
+tabulaturnotrader
+tabulaturnotraderna
 ADU
 AFI
 AM

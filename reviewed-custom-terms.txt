@@ -37,3 +37,6 @@ startvyn
 # MuseScore feathered-beam command; Bonniers svenska ordbok via Synonymer.se.
 # https://www.synonymer.se/sv-syn/decelerera
 decelerera
+
+# MuseScore tablature-staff terminology; reviewed compound: tabulatur + notrad.
+tabulaturnotrad
