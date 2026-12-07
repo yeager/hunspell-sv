@@ -54,3 +54,8 @@ tenorgemshorn
 # https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/ofikleid
 # https://www.sverigesradio.se/artikel/6690264
 ofikleid
+# MuseScore instrument-family forms verified in Swedish references.
+# https://www.ordlista.se/ordbok/oud/
+# https://sv.wiktionary.org/wiki/didgeridoo
+oud
+didgeridoo
