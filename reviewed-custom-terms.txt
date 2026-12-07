@@ -172,3 +172,10 @@ nothuvudena
 # MuseScore microtonal accidentals use syntonisk; Swedish terminology uses syntoniskt komma.
 # https://lilypond.org/doc/v2.25/Documentation/music-glossary/syntonic-comma
 syntonisk
+# MuseScore ocarina instrument names; productive Swedish compounds built from Swedish range terms + okarina.
+# Bonniers Swedish Dictionary: https://www.synonymer.se/sv-syn/ocarina
+# Göteborg City Museum catalogs a historical basokarina: https://www.samlingar.goteborgsstadsmuseum.se/carlotta/web/object/153231/REFERENCES/340
+altokarina
+basokarina
+sopranokarina
+tenorokarina
