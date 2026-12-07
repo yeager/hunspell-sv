@@ -1,3 +1,7 @@
+## 2026-12-07
+
+- Add 19 CLDR 48 Swedish Unicode script-name forms used by the reviewed MuseScore palette labels to both dictionaries and the shared spelling corpus. No package release created.
+
 ## 2026-12-06
 
 - Add `ohanterad`, `ohanterade` and `ohanterat` to the expanded dictionary and spelling regressions; the base dictionary already contains the forms, and review of bareFTP exposed their omission from the expanded list. No package release created.

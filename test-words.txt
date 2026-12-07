@@ -2412,3 +2412,23 @@ congas
 gayageum
 
 yangqin
+Buginesiska
+Fornnordarabiska
+Fornsydarabiska
+Gammalsogdiska
+Hittitiska
+Imperisk
+Javanska
+Kaya
+Khwarezmiska
+Kursiv-meroitiska
+Li
+Lue
+Lykiska
+Manikeanska
+pahlavi
+Palmyreniska
+parthianska
+Psaltaren-pahlavi
+Tai
+Viet
