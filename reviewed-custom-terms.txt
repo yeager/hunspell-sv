@@ -59,3 +59,13 @@ ofikleid
 # https://sv.wiktionary.org/wiki/didgeridoo
 oud
 didgeridoo
+
+# MuseScore instrument-family label; Swedish plural inferred from the established -o/-or pattern (cembalo–cembalor) and Swedish definite form cimbasson.
+# Swedish usage: en cimbasso; cimbasson. SAG documents cembalo:cembalor.
+# https://his.diva-portal.org/smash/get/diva2%3A1752263/FULLTEXT01.pdf#page=12
+# https://svenska.se/SAG_Volym_2.pdf?Ww4PWQ8VN=OzUg8aqrmbRn#page=87
+cimbasso
+cimbasson
+cimbassor
+cimbassorna
+cimbassors
