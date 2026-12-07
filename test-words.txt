@@ -11,6 +11,9 @@ tabulaturnotraden
 tabulaturnotradens
 tabulaturnotrader
 tabulaturnotraderna
+# Reviewed MuseScore instrument terms.
+basflygelhorn
+polkaband
 ADU
 AFI
 AM

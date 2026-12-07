@@ -42,6 +42,11 @@ decelerera
 tabulaturnotrad
 
 # MuseScore instrument descriptions and family labels; checked in sv catalog context (2026-12-07).
+# MIMO Swedish preferred term for bass flugelhorn; polkaband is attested Swedish usage.
+# https://vocabulary.mimo-international.com/InstrumentsKeywords/sv/page/3880?anylang=on&clang=dk
+# https://www.aftonbladet.se/nojesbladet/a/EoPJdl/har-ar-varldens-fulaste-julskivor-se-och-hor
+basflygelhorn
+polkaband
 aprikosträ
 altgemshorn
 basgemshorn
