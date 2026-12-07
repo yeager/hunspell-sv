@@ -1,4 +1,10 @@
 24-timmarsmedelvärde
+decelerera
+decelererar
+decelererade
+decelererat
+decelererad
+decelereras
 5V
 ADU
 AFI
