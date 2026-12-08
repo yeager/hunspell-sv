@@ -1,5 +1,7 @@
 ## 2026-12-08
 
+- Add `Bugzilla` as a reviewed issue-tracking product name after Deepin feedback localization exposed a Hunspell false positive. Refresh both dictionary counts; no package release created.
+
 - Accept the MTP and PTP USB connection-mode abbreviations after a Deepin Phone Assistant localization review; update both Hunspell dictionaries and their counts. No package release created.
 
 - Add `rotnod` and its definite and genitive forms after Godot review; the reviewed FOSS terminology bank and Swedish translation memory use this established technical term. Add spelling regression coverage.

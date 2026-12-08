@@ -967,3 +967,6 @@ OpenData
 Victron
 MTP
 PTP
+
+# Issue-tracking product name verified in Deepin feedback interface, 2026-12-08
+Bugzilla
