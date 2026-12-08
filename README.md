@@ -57,7 +57,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added from TM** | 11 552 words (≥3 occurrences) |
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
-| **Added proper nouns** | 331 curated software/brand/place names |
+| **Added proper nouns** | 333 curated software/brand/place names |
 | **Added custom terms** | 655 from review work |
 | **Added compound morphemes** | 47 for better compound support |
 | **TM source** | 1 207 695 translation memory entries |
@@ -172,9 +172,9 @@ frequency alone is not evidence that a spelling is correct. New entries receive
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281,564 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281,566 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,290 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,292 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow

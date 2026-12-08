@@ -1,5 +1,7 @@
 ## 2026-12-08
 
+- Accept the MTP and PTP USB connection-mode abbreviations after a Deepin Phone Assistant localization review; update both Hunspell dictionaries and their counts. No package release created.
+
 - Add `rotnod` and its definite and genitive forms after Godot review; the reviewed FOSS terminology bank and Swedish translation memory use this established technical term. Add spelling regression coverage.
 - Reject `plugin`, `plugins`, `plug-in`, `plug-ins` and Swedish compounds containing these forms in both Hunspell dictionaries. The build now also removes legacy entries from input dictionaries and prevents reintroduction through TM imports. Keep technical identifiers such as `EditorPlugin` outside ordinary prose review. Add regression tests.
 - Add reviewed Godot terms `bildark` and Swedish compounds derived from `hörnpunkt` to both dictionaries and spelling regressions.
