@@ -2512,3 +2512,13 @@ reglagelås
 reglagelåset
 OpenData
 Victron
+
+# LMMS audio production terms reviewed 2026-12-09
+allpassfilter
+ljudpatchar
+loopläge
+multibandskompression
+multibandskompressor
+tonhöjdsförskjutare
+vågtabellssynt
+vågformning

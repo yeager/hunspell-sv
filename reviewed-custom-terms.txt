@@ -206,3 +206,13 @@ rotnod
 rotnoden
 rotnods
 rotnodens
+
+# LMMS audio production terms verified during row review, 2026-12-09
+allpassfilter
+ljudpatchar
+loopläge
+multibandskompression
+multibandskompressor
+tonhöjdsförskjutare
+vågtabellssynt
+vågformning

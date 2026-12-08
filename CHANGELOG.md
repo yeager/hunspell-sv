@@ -1,3 +1,7 @@
+## 2026-12-09
+
+- Add eight reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt` and `vågformning`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, and the reviewed Swedish FOSS terminology bank/TM. Refresh dictionary counts and spelling regression data. No package release created.
+
 ## 2026-12-08
 
 - Add `Bugzilla` as a reviewed issue-tracking product name after Deepin feedback localization exposed a Hunspell false positive. Refresh both dictionary counts; no package release created.
@@ -250,6 +254,8 @@
 ## 2026.11.28
 
 ## Unreleased
+
+- Add eight reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt` and `vågformning`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, and the reviewed Swedish FOSS terminology bank/TM. Refresh dictionary counts and spelling regression data.
 - Add `arco` as a reviewed Swedish music-notation term to both dictionaries. No package release created.
 - Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
 - Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.
