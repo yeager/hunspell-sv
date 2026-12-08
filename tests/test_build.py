@@ -254,6 +254,19 @@ class BuildTests(unittest.TestCase):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(accepted, ROOT / name), set())
 
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_godot_swedish_graphics_and_vertex_terms(self):
+        accepted = {
+            'bildark', 'bildarket', 'bildarkets', 'bildarken', 'bildarkens',
+            'bildarkstextur', 'bildarkstexturen', 'bildarkstexturer',
+            'bildarkstexturerna', 'bildarksbaserade', 'hörnpunktsanimering',
+            'hörnpunktsfärger', 'hörnpunktsfunktionen', 'hörnpunktsljussättning',
+            'hörnpunktspositionerna', 'hörnpunktsskuggprogrammet',
+        }
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(accepted, ROOT / name), set())
+
     def test_dictionary_counts_and_exact_duplicates(self):
         for filename in ('sv_SE.dic', 'sv_SE_expanded.dic'):
             with self.subTest(filename=filename):

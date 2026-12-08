@@ -28,6 +28,23 @@ låskrokarnas
 returluftsgivare
 # Home Assistant frontend: dashboard editor compounds verified in Swedish review, 2026-12-05
 kameravy
+# Godot: Swedish graphics and geometry terms used in the reviewed sv_SE catalogs.
+bildark
+bildarket
+bildarkets
+bildarken
+bildarkens
+bildarkstextur
+bildarkstexturen
+bildarkstexturer
+bildarkstexturerna
+bildarksbaserade
+hörnpunktsanimering
+hörnpunktsfärger
+hörnpunktsfunktionen
+hörnpunktsljussättning
+hörnpunktspositionerna
+hörnpunktsskuggprogrammet
 kameravyn
 panelvy
 panelvyn
