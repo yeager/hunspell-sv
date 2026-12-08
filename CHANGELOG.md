@@ -1,6 +1,6 @@
 ## 2026-12-09
 
-- Add eight reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt` and `vågformning`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, and the reviewed Swedish FOSS terminology bank/TM. Refresh dictionary counts and spelling regression data. No package release created.
+- Add nine reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt`, `vågformning` and `ingångsbrus`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, the reviewed Swedish FOSS terminology bank/TM and Swedish technical audio material. Refresh dictionary counts and spelling regression data. No package release created.
 
 ## 2026-12-08
 
@@ -255,7 +255,7 @@
 
 ## Unreleased
 
-- Add eight reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt` and `vågformning`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, and the reviewed Swedish FOSS terminology bank/TM. Refresh dictionary counts and spelling regression data.
+- Add nine reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt`, `vågformning` and `ingångsbrus`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, the reviewed Swedish FOSS terminology bank/TM and Swedish technical audio material. Refresh dictionary counts and spelling regression data.
 - Add `arco` as a reviewed Swedish music-notation term to both dictionaries. No package release created.
 - Add `dizi` as a reviewed Swedish instrument name to both dictionaries after confirming it in Swedish flute references. No package release created.
 - Add `dulcimer` and its Swedish definite and genitive forms to both dictionaries after confirming the name in Swedish music writing. No package release created.

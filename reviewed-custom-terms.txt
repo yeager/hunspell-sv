@@ -208,7 +208,9 @@ rotnods
 rotnodens
 
 # LMMS audio production terms verified during row review, 2026-12-09
+# “Ingångsbrus” is attested in Swedish technical material and the reviewed FOSS terminology bank.
 allpassfilter
+ingångsbrus
 ljudpatchar
 loopläge
 multibandskompression
