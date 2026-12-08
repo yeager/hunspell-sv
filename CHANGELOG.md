@@ -1,7 +1,7 @@
 ## 2026-12-08
 
 - Add `rotnod` and its definite and genitive forms after Godot review; the reviewed FOSS terminology bank and Swedish translation memory use this established technical term. Add spelling regression coverage.
-- Reject `plugin`, `plugins`, `plug-in`, `plug-ins` and Swedish compounds containing `plugin` in both Hunspell dictionaries; prevent new entries containing `plugin` from TM imports. Keep technical identifiers such as `EditorPlugin` outside ordinary prose review. Add regression tests.
+- Reject `plugin`, `plugins`, `plug-in`, `plug-ins` and Swedish compounds containing these forms in both Hunspell dictionaries. The build now also removes legacy entries from input dictionaries and prevents reintroduction through TM imports. Keep technical identifiers such as `EditorPlugin` outside ordinary prose review. Add regression tests.
 
 - Integrate reviewed Home Assistant branch terms for apné-hypopné-index, directional buttons, return-air temperature, MQTT certificates, PEM and Schlage certificates, prayer-time labels, and product names. Add spelling regressions and proper-name entries; refresh dictionary counts.
 

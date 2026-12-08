@@ -17,7 +17,11 @@ def load_dic(path):
     lines = Path(path).read_text(encoding='utf-8').splitlines()
     if not lines or not lines[0].isdigit():
         raise ValueError(f'{path}: missing numeric entry count')
-    entries = list(dict.fromkeys(line for line in lines[1:] if line.strip()))
+    entries = list(dict.fromkeys(
+        line for line in lines[1:]
+        if line.strip()
+        and not re.search(r'plug-?in', line.split('\t')[0].split('/')[0], re.I)
+    ))
     words = {line.split('\t')[0].split('/')[0].lower() for line in entries}
     return words, [str(len(entries)) + '\n'] + [line + '\n' for line in entries]
 
@@ -73,7 +77,7 @@ def main():
     new_words = sorted(w for w in tm_words if w not in existing
                        and any(ch in 'åäö' for ch in w) and len(w) >= 5
                        and re.fullmatch(r'[a-zåäö-]+', w)
-                       and 'plugin' not in w)
+                       and not re.search(r'plug-?in', w, re.I))
     entries = lines[1:] + [w + '/XY\n' for w in new_words]
     content = str(len(entries)) + '\n' + ''.join(entries)
     # Keep existing file permissions and leave the original intact on failure.

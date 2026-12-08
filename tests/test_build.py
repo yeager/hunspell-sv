@@ -37,6 +37,18 @@ class BuildTests(unittest.TestCase):
                            check=True, capture_output=True)
             self.assertEqual(output.read_text(), '3\nUbuntu/XY\nord/AB\nsmörgås/XY\n')
 
+    def test_build_removes_plugin_spellings_from_base_dictionary(self):
+        with tempfile.TemporaryDirectory() as folder:
+            base, output = Path(folder) / 'base.dic', Path(folder) / 'out.dic'
+            base.write_text(
+                '6\nplugin/A\nplugins/A\nplug-in/A\nplug-ins/A\n'
+                'pluginhanterare/XY\ninsticksmodul/XY\n', encoding='utf-8')
+            subprocess.run([sys.executable, str(ROOT / 'build.py'), '--no-tm',
+                            '--base', str(base), '--output', str(output)],
+                           check=True, capture_output=True)
+            self.assertEqual(output.read_text(encoding='utf-8'),
+                             '1\ninsticksmodul/XY\n')
+
     def test_missing_database_preserves_output(self):
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder) / 'out.dic'
@@ -227,14 +239,13 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(build.check_hunspell(rejected, ROOT / name), rejected)
 
     def test_dictionaries_forbid_plugin_spellings(self):
-        expected = {'plugin/%', 'plugins/%', 'plug-in/%', 'plug-ins/%'}
         for filename in ('sv_SE.dic', 'sv_SE_expanded.dic'):
             with self.subTest(filename=filename):
                 lines = (ROOT / filename).read_text(encoding='utf-8').splitlines()[1:]
                 plugin_lines = {line.lower() for line in lines
                                 if 'plugin' in line.split('/')[0].split('\t')[0].lower()
                                 or line.split('/')[0].split('\t')[0].lower() in {'plug-in', 'plug-ins'}}
-                self.assertEqual(plugin_lines, expected)
+                self.assertEqual(plugin_lines, set())
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_godot_root_node_term_and_inflections(self):
