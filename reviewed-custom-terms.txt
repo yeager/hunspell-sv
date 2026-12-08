@@ -183,3 +183,9 @@ tenorokarina
 # MuseScore music-notation term; the Swedish MuseScore handbook uses Brevis for the double-whole note.
 # https://musescore.org/sv/print/book/export/html/329600
 brevis
+
+# Godot root-node terminology, corroborated by the reviewed FOSS terminology bank and Swedish TM.
+rotnod
+rotnoden
+rotnods
+rotnodens

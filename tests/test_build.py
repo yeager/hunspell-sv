@@ -236,6 +236,13 @@ class BuildTests(unittest.TestCase):
                                 or line.split('/')[0].split('\t')[0].lower() in {'plug-in', 'plug-ins'}}
                 self.assertEqual(plugin_lines, expected)
 
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_godot_root_node_term_and_inflections(self):
+        accepted = {'rotnod', 'rotnoden', 'rotnods', 'rotnodens'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(accepted, ROOT / name), set())
+
     def test_dictionary_counts_and_exact_duplicates(self):
         for filename in ('sv_SE.dic', 'sv_SE_expanded.dic'):
             with self.subTest(filename=filename):
