@@ -218,6 +218,24 @@ class BuildTests(unittest.TestCase):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(good | bad, ROOT / name), bad)
 
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_plugin_spellings_are_rejected(self):
+        rejected = {'plugin', 'plugins', 'plug-in', 'plug-ins',
+                    'pluginberoende', 'pluginhanterare'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(rejected, ROOT / name), rejected)
+
+    def test_dictionaries_forbid_plugin_spellings(self):
+        expected = {'plugin/%', 'plugins/%', 'plug-in/%', 'plug-ins/%'}
+        for filename in ('sv_SE.dic', 'sv_SE_expanded.dic'):
+            with self.subTest(filename=filename):
+                lines = (ROOT / filename).read_text(encoding='utf-8').splitlines()[1:]
+                plugin_lines = {line.lower() for line in lines
+                                if 'plugin' in line.split('/')[0].split('\t')[0].lower()
+                                or line.split('/')[0].split('\t')[0].lower() in {'plug-in', 'plug-ins'}}
+                self.assertEqual(plugin_lines, expected)
+
     def test_dictionary_counts_and_exact_duplicates(self):
         for filename in ('sv_SE.dic', 'sv_SE_expanded.dic'):
             with self.subTest(filename=filename):

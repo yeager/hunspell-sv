@@ -72,7 +72,8 @@ def main():
     # does not establish correct spelling; review additions before publishing.
     new_words = sorted(w for w in tm_words if w not in existing
                        and any(ch in 'åäö' for ch in w) and len(w) >= 5
-                       and re.fullmatch(r'[a-zåäö-]+', w))
+                       and re.fullmatch(r'[a-zåäö-]+', w)
+                       and 'plugin' not in w)
     entries = lines[1:] + [w + '/XY\n' for w in new_words]
     content = str(len(entries)) + '\n' + ''.join(entries)
     # Keep existing file permissions and leave the original intact on failure.

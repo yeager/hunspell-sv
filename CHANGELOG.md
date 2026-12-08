@@ -1,5 +1,7 @@
 ## 2026-12-08
 
+- Reject `plugin`, `plugins`, `plug-in`, `plug-ins` and Swedish compounds containing `plugin` in both Hunspell dictionaries; prevent new entries containing `plugin` from TM imports. Keep technical identifiers such as `EditorPlugin` outside ordinary prose review. Add regression tests.
+
 - Integrate reviewed Home Assistant branch terms for apné-hypopné-index, directional buttons, return-air temperature, MQTT certificates, PEM and Schlage certificates, prayer-time labels, and product names. Add spelling regressions and proper-name entries; refresh dictionary counts.
 
 ## 2026-12-07

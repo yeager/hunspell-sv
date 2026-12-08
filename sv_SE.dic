@@ -1,4 +1,4 @@
-281551
+281548
 ,/1
 ---
 -/!b
@@ -129702,7 +129702,6 @@ källrader/XY
 källramen/XY
 källredigering/XY
 källredigeringen
-källredigeringspluginets
 källregister/XY
 källregistret
 källremsa
@@ -180240,7 +180239,6 @@ plottrig/OPY
 plottrighet/ADY
 plufsig/OPQY
 plufsighet/ADY
-plug-in/A
 plugg/AbBDG
 plugga/ABJmNPTYz
 pluggbok/AD
@@ -180290,10 +180288,6 @@ pluggvecka/AEG
 pluggväg
 pluggämne/ACEFY
 pluggångest/AD
-plugin/A
-pluginberoende
-pluginhanterare
-plugins/XY
 plumbland
 plump/ADGY
 plump/kOPQ
@@ -268755,7 +268749,6 @@ webbläsarlayout/XY
 webbläsarna/XY
 webbläsaroberoende
 webbläsarpanelen/XY
-webbläsarplugin
 webbläsarstilar
 webbläsarträdet
 webbläsarverktyg/XY
@@ -281550,3 +281543,7 @@ Reglagelåset
 reglagelåset
 OpenData
 Victron
+plugin/%
+plugins/%
+plug-in/%
+plug-ins/%

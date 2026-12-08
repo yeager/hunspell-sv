@@ -1,4 +1,4 @@
-169273
+169274
 -/-06XY
 -/!b
 ---
@@ -97439,8 +97439,6 @@ pluggvecka/AEG
 pluggväg
 pluggångest/AD
 pluggämne/ACEFY
-plug-in/A
-plugin/A
 plump/kOPQ
 plump/ADGY
 plumphet/ADH
@@ -166644,7 +166642,6 @@ pid/XY
 plattforminställningar/XY
 plattformsinställningar/XY
 plattformsinställningarna/XY
-plugins/XY
 po-fil/XY
 po-filer/XY
 portable/XY
@@ -169272,3 +169269,7 @@ Reglagelåset
 reglagelåset
 OpenData
 Victron
+plugin/%
+plugins/%
+plug-in/%
+plug-ins/%
