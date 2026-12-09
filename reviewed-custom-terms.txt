@@ -218,3 +218,6 @@ multibandskompressor
 tonhöjdsförskjutare
 vågtabellssynt
 vågformning
+
+# LMMS Monstro sub-oscillator term, verified against Swedish MS-1 manual (2026-12-09).
+suboscillatorblandning
