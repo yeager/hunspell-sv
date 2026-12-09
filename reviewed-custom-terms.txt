@@ -53,3 +53,23 @@ suboscillatorblandning
 # LMMS automation-editor terminology reviewed 2026-12-09
 Hermite-interpolering
 hjälpnoter
+
+# LMMS compressor and MIDI controller terminology reviewed 2026-12-09
+sidokedjesignalen
+sidokedjesignalens
+utklingningsfasen
+utklingningsfaserna
+RMS-fönster
+RMS-buffertens
+Stereolänksblandning
+stereolänklägena
+Mittfrekvens
+effektåtergångssignal
+utklingningstid
+utklingningsvärdet
+stereolänklägen
+deltasignalen
+sidokedjeingång
+MIDI-styrenhet
+
+anslagsfasen
