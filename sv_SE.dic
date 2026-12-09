@@ -1,4 +1,4 @@
-281613
+281445
 ,/1
 ---
 -/!b
@@ -40,16 +40,11 @@
 0/01
 08:orna/A
 1/01
-1024-delsnot/ADH
 1080p
-128-delsnot/ADH
-16-delsnot/ADH
 16V
 2/01
-256-delsnot/ADH
 2d/r
 3/01
-32-delsnot/ADH
 3DS/r
 3G/r
 3SAT/r
@@ -63,10 +58,8 @@
 4g/r
 4k
 5/01
-512-delsnot/ADH
 5g/r
 6/01
-64-delsnot/ADH
 7/01
 720p
 78-varvare/AEJ
@@ -119,8 +112,6 @@ AK47
 AK47:a/AEGJ
 AKU-/JX
 ALI-/JX
-altgemshorn/ABXY
-altokarina/AEGXY
 ALU
 AMD
 AMD-/JX
@@ -135,7 +126,6 @@ ANT/r
 AP-/JX
 AP-fond/ADHv
 API:/BH
-aprikosträ/AB
 APU/b
 APU:/AEH
 ARN
@@ -885,8 +875,6 @@ B2B/r
 B3/r
 B5/r
 B6/r
-basgemshorn/ABXY
-basokarina/AEGXY
 BB-/JX
 BBC-/JX
 BBC1/r
@@ -2308,7 +2296,6 @@ DDT/r
 DHL-/JX
 DI-/JX
 DIF-/JX
-didgeridoo/AEH
 dimning
 dimningen
 DJ:/AEGH
@@ -2325,7 +2312,6 @@ DSB-/JX
 DSL/r
 DSM-IV-/JX
 DSSO
-duduk/ADGH
 DVD:/AEH
 DVI/r
 Dac-/XZ
@@ -8335,8 +8321,6 @@ NKS/r
 NMR-/JX
 NMT/r
 NO/r
-notflagga/ADEGmNPY
-nothuvud/ABDXY
 NP/r
 NPT/r
 NRK-/JX
@@ -8836,7 +8820,6 @@ O'Connor/A
 O'Leary/A
 O'Neill/A
 OCR/r
-nothuvudena
 odia
 OECD-/JX
 OEF/r
@@ -9111,7 +9094,6 @@ PM:/ABD
 PMS/r
 PNR/r
 PoolSense
-oud/ADH
 potatisnudlar
 poularde
 Poulardebröst
@@ -9124,7 +9106,6 @@ PR/r
 PRO-/JX
 PRT/r
 PRV-/JX
-prydnadsnot/ADHY
 PS
 PS3:/AJ
 PS3:a/EG
@@ -10197,8 +10178,6 @@ sockerärt/J
 SOK-/JX
 SolarSave
 Sonos
-sopranogemshorn/ABXY
-sopranokarina/AEGXY
 SOS
 SOU/r
 sous-vide
@@ -11592,7 +11571,6 @@ Symantec/A
 Symbian/AX
 Synnöve/A
 Synovate/AX
-syntonisk/OQY
 Syrien/AX
 Syriza/AX
 Syrén/A
@@ -11724,8 +11702,6 @@ TCO-/JX
 TEI/r
 Telldus
 telugu
-tenorgemshorn/ABXY
-tenorokarina/AEGXY
 Teslemetry
 TFF-/JX
 THC/!r
@@ -12427,7 +12403,6 @@ UD-/JX
 UEFA-/JX
 UF-företag/ABDv
 UF-mässa/AEG
-ugaritiska
 UNESCO-/JX
 UNHCR-/JX
 UNICEF-/JX
@@ -13988,7 +13963,6 @@ accelererare
 accelereras
 accelererat
 accelererations/XZ
-decelerera/ABmNPY
 accelererbar
 accelerering/ADGvY
 accelerometer/AEIXY
@@ -14096,7 +14070,6 @@ acklimatisation
 acklimatisation/C
 acklimatisera/ADmNPY
 acklimatisering/ADfGvY
-ackolad/ADHXY
 ackommodation/ADHvY
 ackommodationsväxel/AEIY
 ackommodera/ADjmNP
@@ -14593,9 +14566,7 @@ adressrymd/ADHY
 adressrymdsbegränsning
 adressrymdskvalificerare
 adressrymdspekare
-adressskanning/%
 adresskanning
-adressspårningsinställningar/XY
 adresstyrning
 adressuppslagning
 adressuträkning
@@ -15280,7 +15251,6 @@ aix-tråd/XY
 aiántion
 aja/J
 ajabaja
-ajaeng
 ajagöz
 ajapsandal
 ajaursjön
@@ -20218,7 +20188,6 @@ app/AbDGr
 appa
 appa/M
 appalacherna
-appalachisk/OQY
 appar/XY
 apparans/DH
 apparat/ADfHsY
@@ -20860,7 +20829,6 @@ archimedes
 archiponera
 archive/XY
 arciera
-arco
 arcusmoln
 arcusmoln/G
 arcyptera
@@ -27472,7 +27440,6 @@ basfiol/ADHY
 basfiolsfodral
 basfiolsfodral/G
 basfiolsfodralsmakare/E
-basflygelhorn/XY
 basflöde
 basflöjt
 basfunktion/ADHY
@@ -35606,7 +35573,6 @@ bollklöver
 bollkontakt/ADH
 bollkontroll/ADY
 bollkänsla/AEY
-bollliknande/%
 bolliknande
 bollmattvävare
 bollmåra
@@ -35921,7 +35887,6 @@ bongande
 bongande/C
 bongebogöl
 bongebosjön
-bongos
 bongotrumma/AEGY
 boniberi
 boning/ADGvY
@@ -39915,7 +39880,6 @@ buggrapport/ADHvXY
 buggrapportering/ADvY
 buggybana/AEG
 buggändringar
-buginesiska
 bugning/ADGvY
 bugsjön
 buguholm
@@ -44423,7 +44387,6 @@ cilie/AEI
 ciliocera
 cillation
 cimande
-cimbasso/AEIXY
 cimbocera
 cimbrer
 cimbrerna
@@ -44886,9 +44849,6 @@ commandotrupp
 commandotrupp/H
 committerna
 commoptera
-communities/Y
-community/AEXY
-communitymoderatorerna
 como-sjön
 comorerna
 comorier
@@ -44914,8 +44874,6 @@ conferencier
 conferencier/H
 config/XY
 confitera
-conga
-congan
 congas
 conicera
 conilera
@@ -46995,6 +46953,9 @@ dec.
 decamerone
 deccanlärka
 deccanplatån
+decelerera/ABmNPY
+decelererade
+decelererat
 december/AXY
 decemberdag/ADGY
 decemberkväll/ADGvY
@@ -49662,7 +49623,6 @@ divulge
 diväteoxid/ADHY
 dixie/AEX
 dixieland/AXY
-dizi
 diös
 dj/br
 dj:/AEGH
@@ -52088,7 +52048,6 @@ duktyg/ABDH
 dukvisning
 dulcian
 dulcian/H
-dulcimer/AE
 dulgadråp
 dulithöna
 dullbosjön
@@ -54051,7 +54010,6 @@ edåstjärn
 edåstjärnen
 eec
 eedilhjävri
-eeedagarna
 eeg
 eeköre
 eeliskeri
@@ -61360,7 +61318,6 @@ femtioentusen/5
 femtioett/2
 femtioettmiljarder/5
 femtioettmiljoner/5
-femtioetttusen/5
 femtioettårig/OQY
 femtiofem/2
 femtiofemmiljarder/5
@@ -64284,7 +64241,6 @@ fjärrprogram/XY
 fjärrprotokoll/XY
 fjärrprotokollet/XY
 fjärrpunkt
-fjärrresursen/%
 fjärresursen/XY
 fjärrsajten
 fjärrseriell/XY
@@ -67259,7 +67215,6 @@ fornlämning/ADGvY
 fornlämningar
 fornlämningarna
 fornminne/ACEFvY
-fornnordarabiska
 fornnordisk/OY
 fornnorska/AE
 fornpermisk/kO
@@ -67274,7 +67229,6 @@ fornstig/ADG
 fornstor/kOQ
 fornsvenska/AEJY
 fornsvenskt/Y
-fornsydarabiska
 fornsök
 forntid/ADHvY
 forntida/k
@@ -71125,7 +71079,6 @@ fyrtioentusen/5
 fyrtioett/2
 fyrtioettmiljarder/5
 fyrtioettmiljoner/5
-fyrtioetttusen/5
 fyrtiofem/2
 fyrtiofemmiljarder/5
 fyrtiofemmiljoner/5
@@ -78466,7 +78419,6 @@ gamasch/ADH
 gamaskär
 gamba/AbEG
 gambaensemble/AEIY
-gambafamilj/ADHY
 gambera
 gambier/AEJ
 gambieröarna
@@ -78532,7 +78484,6 @@ gammalmodighet/ADHY
 gammalnorska/AE
 gammalpiga/AEGY
 gammalrosa/Y
-gammalsogdiska
 gammalstavning/ADY
 gammalsvenska/AEY
 gammaltestamentlig/OQY
@@ -79355,7 +79306,6 @@ gaussenhet
 gaussfördelning
 gaussisk
 gausskrökning
-gaussstråle
 gausstråle
 gaustad
 gausträsket
@@ -79378,7 +79328,6 @@ gavott/ADH
 gavsjö
 gavterna
 gay/X
-gayageum
 gayal
 gayal/H
 gaybar/ADH
@@ -87434,7 +87383,6 @@ guyanan/ADH
 guyanansk/OY
 guyananska/AEGY
 guys
-guzheng
 guzz/DG
 guåhan
 guérande
@@ -94130,7 +94078,6 @@ hittills
 hittillsvarande/Y
 hittisberg
 hittitisk
-hittitiska
 hittransportera/jmM
 hitvarning/ADG
 hitvägen
@@ -102179,7 +102126,6 @@ hörnpaskarn
 hörnpassering/ADG
 hörnpelar/XZ
 hörnpelare/AEJY
-hörnpinnnod
 hörnplacering/ADG
 hörnplats/DH
 hörnpunkt/ADHY
@@ -103639,7 +103585,6 @@ imperialsäng/ADGvY
 imperie/XZ
 imperiebyggare/AEJY
 imperieorden/A
-imperisk
 imperium/AJY
 impertinens/DHY
 impertinent/OQY
@@ -106696,6 +106641,7 @@ insticksgränssnittet
 insticksinläsaren
 instickslås/BD
 insticksmodulerna
+insticksmodul/ADHY
 insticksmodulinformation
 insticksmodulmiljö
 insticksprogram/ACFY
@@ -109265,7 +109211,6 @@ javanesisk/OQY
 javanesiska/AEGY
 javanoshörning/ADG
 javansk
-javanska
 javars
 javasjön
 javasmygsångare
@@ -110575,7 +110520,6 @@ junkarsborg
 junker/AEIY
 junkrarna
 junkön
-junnnioholm
 junnushvärri
 junonisk/kO
 junta/AEGXY
@@ -115816,7 +115760,6 @@ kaxig/OPQY
 kaxighet/ADHvY
 kaxskäla
 kaxträsket
-kaya
 kayaköy
 kayseri
 kaysersberg
@@ -116268,7 +116211,6 @@ kholm
 khomeinism
 khudäganj
 khuyankör
-khwarezmiska
 khölönbuir
 khövsgöl
 khöwsgol
@@ -127514,7 +127456,6 @@ kursförändring/ADGY
 kursgård/ADGvY
 kursinnehåll/ABDY
 kursiv/kO
-kursiv-meroitiska
 kursivera/AjmNP
 kursiverat
 kursiverbar
@@ -138652,7 +138593,6 @@ ludmila
 ludvigsberg
 ludvik
 ludwigshöhe
-lue
 lues
 luetisk/kO
 luff
@@ -139560,7 +139500,6 @@ lygnöholm
 lygnösjö
 lyhörd/OPQY
 lyhördhet/ADvY
-lykiska
 lykkeborg
 lykkeland
 lykopen/ABHX
@@ -141118,7 +141057,6 @@ läsningen/XY
 läsningens
 läsnings/XY
 läsningsantal
-läsningscommunityn
 läsningsfel/XY
 läsningsfilter
 läsningsgrupp
@@ -144756,7 +144694,6 @@ malligga/%J
 mallighet/ADv
 mallinställningarna
 mallkategorierna
-mallleverantören/%
 malleverantören/XY
 mallmallargument
 mallnivå
@@ -145218,7 +145155,6 @@ manifoldgränserna
 manifoldgränskanter/XY
 manifoldnät/XY
 manihalvön
-manikeanska
 manikeisk/OY
 manikeism/ADY
 manikeistisk
@@ -161610,7 +161546,6 @@ nittioentusen/5
 nittioett/2
 nittioettmiljarder/5
 nittioettmiljoner/5
-nittioetttusen/5
 nittiofem/2
 nittiofemmiljarder/5
 nittiofemmiljoner/5
@@ -165118,7 +165053,6 @@ nätbrottslighet
 nätbrynja
 nätbur/ADG
 nätbutik/ADHY
-nätcommunity
 nätdata/XY
 nätdejta/ADjmNP
 nätdejting/ADXY
@@ -168036,7 +167970,6 @@ offsidefälla/AEG
 offsidemål/ABD
 offsideregel/AEJY
 offsjön
-ofikleid/ADH
 ofilad
 ofilead
 ofilerad
@@ -175120,7 +175053,6 @@ pagodstare
 pagodträd
 paguera
 pahajärvet
-pahlavi
 pahtajärvet
 pahtohavare
 painiaisjöarna
@@ -175416,7 +175348,6 @@ palmträdet
 palmträdgård/ADGv
 palmvin/ABH
 palmvävare
-palmyreniska
 palnaktjärnarna
 palnaträsket
 paloheinä
@@ -176462,7 +176393,6 @@ partenogenetisk/OY
 parterna
 parterr/ADH
 partherna
-parthianska
 parti/ABHUXY
 partial
 partial-
@@ -180949,7 +180879,6 @@ polititjänst
 politruk/ADHXY
 polityr/ADHY
 polka/AEGY
-polkaband/XY
 polkagris/DGXY
 polkagrisrandig/OY
 polkahår
@@ -184974,7 +184903,6 @@ psalmtext/ADH
 psalmton/ADH
 psaltar/XZ
 psaltare/AEY
-psaltaren-pahlavi
 psare
 psecacera
 psectrocera
@@ -195633,7 +195561,6 @@ ryssmössa/AEG
 ryssnäs
 ryssnäva
 ryssröra/!AE
-ryssskär
 rysstjärn
 rysstjärnarna
 rysstjärnen
@@ -197291,8 +197218,6 @@ rååbåtarna
 råån
 råångest/AD
 rååsjön
-råååbanan
-rååån
 råön
 råören
 régades
@@ -203588,7 +203513,6 @@ sextioentusen/5
 sextioett/2
 sextioettmiljarder/5
 sextioettmiljoner/5
-sextioetttusen/5
 sextiofalt
 sextiofem/2
 sextiofemmiljarder/5
@@ -205942,7 +205866,6 @@ sjuttioentusen/5
 sjuttioett/2
 sjuttioettmiljarder/5
 sjuttioettmiljoner/5
-sjuttioetttusen/5
 sjuttiofem/2
 sjuttiofemma/AEGY
 sjuttiofemmiljarder/5
@@ -207850,7 +207773,6 @@ skattskyldig/AOQRY
 skattskyldighet/ADY
 skattskär
 skattsänkning/%ADG
-skatttefria/%
 skattefria
 skattverket/%A
 skattån
@@ -215758,7 +215680,6 @@ snabba/AjmMN
 snabbakad/kNQ
 snabbare
 snabbavståndet
-snabbborsta/%ADmNP
 snabbdejta/ADjmNP
 snabbdopp/ABDY
 snabbdusch/ADGvY
@@ -233930,7 +233851,6 @@ såvida
 såvitt
 såväl
 såå
-sååå
 sæbråensis
 sæbøsvärdet
 sæbøvik
@@ -235134,7 +235054,6 @@ tabulatorposition
 tabulatorpositionerna
 tabulatorstoppsmönster
 tabulatur/ADHXY
-tabulaturnotrad/ADH
 tabulera/ADmNP
 tabulerar
 tabulering
@@ -235355,7 +235274,6 @@ tahitier/AEJ
 tahitisångare
 tahoesjön
 taholm
-tai
 tai-språk
 taiga/AbE
 taigafläta
@@ -239880,7 +239798,6 @@ tillkännagiven/MY
 tillkännagiver/Y
 tillkännagivit/AY
 tillköp
-tilllåta/%
 tillmakning
 tillmatning/ADv
 tillmatningsset/ABD
@@ -241278,7 +241195,6 @@ tjugoetthundra/4
 tjugoettmiljarder/5
 tjugoettmiljoner/5
 tjugoettsnåret
-tjugoetttusen/5
 tjugoettårig/OQY
 tjugoettåring/ADGY
 tjugofaldig/OY
@@ -244943,7 +244859,6 @@ trettioentusen/5
 trettioett/2
 trettioettmiljarder/5
 trettioettmiljoner/5
-trettioetttusen/5
 trettiofalt
 trettiofem/2
 trettiofemmiljarder/5
@@ -250912,7 +250827,6 @@ tösjön
 tösnö/AE
 töss
 tössriederen
-tössstock
 tösstjärnen
 tössö
 töst!
@@ -261482,7 +261396,6 @@ vierramvare
 viesjögölen
 viesjön
 vieskeri
-viet
 vietnames/DHTY
 vietnamesisk
 vietnamesiska/AEGY
@@ -269128,7 +269041,6 @@ wutöschingen
 wuyisångare
 wuzzlarna
 wwf
-www
 wyborneberg
 wymysöriska
 wächter
@@ -269295,7 +269207,6 @@ yalelås/H
 yamalhalvön
 yamanakasjön
 yaml/XY
-yangqin
 yangtorp
 yanisades
 yankee/AEY
@@ -273098,7 +273009,6 @@ zürichsjön
 åhedån
 åhej
 åhgren
-åhhh
 åhldräkten
 åhlens
 åhlström
@@ -275572,7 +275482,6 @@ zürichsjön
 åttioett/2
 åttioettmiljarder/5
 åttioettmiljoner/5
-åttioetttusen/5
 åttiofem/2
 åttiofemmiljarder/5
 åttiofemmiljoner/5
@@ -275686,8 +275595,6 @@ zürichsjön
 åvägabringa/ADjmNP
 åängestjärn
 åängsdammen
-åååå
-ååååå/XY
 æbelholm
 ægholm
 æröskjöbing
@@ -279395,8 +279302,6 @@ internnummer
 autofyllning/XY
 utfärdandedatum/XY
 utfärdandeland/XY
-processstatus
-adressspårningsverktyg
 inferens/XY
 målord/XY
 demoförfrågan/XY
@@ -281503,112 +281408,39 @@ Zendure-enheten
 returluftsgivare
 returluftsgivaren
 returluftsgivarens
-kameravy/XY
-panelvy/XY
-panelvyn/XY
-startvy/XY
-startvyn/XY
-kameravyn/XY
-brevis
-apné-hypopné-index
-nedåtknapp
-returluftstemperatur
-uppåtknapp
-MQTT-klientcertifikatfil
-MQTT-klientcertifikatfilen
-PEM-format
-PEM-formatet
-Schlage-konto
-Schlage-kontot
-klientcertifikatfil
-klientcertifikatfilen
-klientcertifikatfiler
-klientcertifikatfilerna
-åtkomstkod
-Åtkomstkod
-Asr
-Dhuhr
-Fajr
-Isha
-Maghrib
-midnattsläge
-midnattsläget
-Backup
-Devialet
-Music
-Monitoring
-Persang
-Remote
-Reglagelåset
-reglagelåset
-OpenData
-Victron
-rotnod
-rotnoden
-rotnods
-rotnodens
-bildark/XY
-bildarket/XY
-bildarkets/XY
-bildarken/XY
-bildarkens/XY
-bildarkstextur/XY
-bildarkstexturen/XY
-bildarkstexturer/XY
-bildarkstexturerna/XY
-bildarksbaserade/XY
-hörnpunktsanimering/XY
-hörnpunktsfärger/XY
-hörnpunktsfunktionen/XY
-hörnpunktsljussättning/XY
-hörnpunktspositionerna/XY
-hörnpunktsskuggprogrammet/XY
+adresspårningsinställningar/XY
+adresspårningsverktyg
+Gauss-stråle
+processtatus
+mac-adresspårningsinställningar
+Nextcloud/XY
+Nextclouds
+anroparen
+Bluesky/XY
+autoarrangera/ADmNPY
+autosammanfogning/ADfGvY
+ikonstorlek/ADfGvY
+dynamikkompressor
+sampler
+resplanerare
+TransitBuddy
+SignBridge
+Deepin
+Deepin/X
+Markdown
+Markdown/X
+OpenID
+OpenID/X
+Collectives
+Collectives/X
+samtalsvy/AEH
+leverantörsapp/AbDGr
+mappnamn/8ABDXY
 MTP
 PTP
 Bugzilla
-allpassfilter
-ljudpatchar
-loopläge
-multibandskompression
-multibandskompressor
-tonhöjdsförskjutare
-vågtabellssynt
-vågformning
-ingångsbrus
 suboscillatorblandning
-Avklingningstid
-Hållnivå
-Kurvform
-Utklingningstid
-envelop
-LFO
-Moog
-Moog-sågtandsvåg
-Brusfrekvens
-brusfrekvens
-Brusfrekvenssvep
-brusfrekvenssvep
-Brusläge
-brusläge
-Enveloplängd
-enveloplängd
-Svepintensitet
-svepintensitet
-Tremolodjup
-tremolodjup
-avklingningstid
-envelophastighet
-envelopläge
-hållnivå
-perkussivt
-utklingningstid
-Blackman-Harris
-FFT
-FFT-fönster
-FFT-fönstertyp
-Hamming
-Hanning
-LMMS
-Mixerkanal
-Stereotonhöjdsförskjutning
-gammakorrigering
+Hermite-interpolering
+hjälpnoter
+låtredigeraren
+splinekurvan
