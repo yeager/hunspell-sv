@@ -1,4 +1,4 @@
-281585
+281603
 ,/1
 ---
 -/!b
@@ -281584,3 +281584,21 @@ envelop
 LFO
 Moog
 Moog-sågtandsvåg
+Brusfrekvens
+brusfrekvens
+Brusfrekvenssvep
+brusfrekvenssvep
+Brusläge
+brusläge
+Enveloplängd
+enveloplängd
+Svepintensitet
+svepintensitet
+Tremolodjup
+tremolodjup
+avklingningstid
+envelophastighet
+envelopläge
+hållnivå
+perkussivt
+utklingningstid

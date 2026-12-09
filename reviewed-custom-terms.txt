@@ -233,3 +233,23 @@ envelop
 LFO
 Moog
 Moog-sågtandsvåg
+
+# LMMS NES and operator controls verified in source, review 2026-12-09
+Brusfrekvens
+brusfrekvens
+Brusfrekvenssvep
+brusfrekvenssvep
+Brusläge
+brusläge
+Enveloplängd
+enveloplängd
+Svepintensitet
+svepintensitet
+Tremolodjup
+tremolodjup
+avklingningstid
+envelophastighet
+envelopläge
+hållnivå
+perkussivt
+utklingningstid
