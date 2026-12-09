@@ -54,7 +54,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
-| **Added from TM** | 11 552 words (≥3 occurrences) |
+| **TM-derived additions** | None are added automatically; each candidate requires review |
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
 | **Added proper nouns** | 334 curated software/brand/place names |
@@ -85,7 +85,7 @@ The standard `sv_SE.dic` shipping with most Linux distros and LibreOffice is fro
 
 1. **Starts from SFOL 2.42** (2020) — 1 500+ more words than the distro version
 2. **Adds SALDO + SALDOM** — 35 000+ words from Språkbanken with proper affix paradigms
-3. **Adds 12 000+ words from TM** — real words used in Swedish software translations
+3. **Uses translation memory as evidence** — frequency alone never adds a word
 4. **Improves compound support** — better handling of Swedish compound words
 5. **Includes modern terminology** — IT, social media, climate, and tech terms from SAOL 15
 
@@ -140,11 +140,8 @@ The script extends the checked-in main dictionary. It does not download or
 rebuild SFOL, SALDO, or the historical expanded dictionary from upstream sources.
 
 ```bash
-# Normalize/copy the checked-in dictionary without a TM database
-python3 build.py --no-tm --output /tmp/sv_SE.dic
-
-# Add candidates from a local SQLite TM database (translation_memory.target)
-python3 build.py --tm-db /path/to/translation-memory.db --min-count 5
+# Normalize/copy the checked-in curated dictionary
+python3 build.py --output sv_SE-built.dic
 
 # Use a different input dictionary
 python3 build.py --base sv_SE.dic --no-tm --output /tmp/sv_SE.dic
@@ -154,15 +151,11 @@ python3 -m unittest discover -s tests -v
 ```
 
 The default input and output are `sv_SE.dic` next to the script, regardless of
-working directory. Missing or invalid TM databases stop the build; use `--no-tm`
-to explicitly skip TM. Counts are recalculated, exact duplicate rows removed,
-and existing spelling, case and affix flags preserved. Different flag sets for
-the same spelling remain separate entries.
-
-TM additions use the existing heuristic (at least five characters, including
-å, ä or ö, and the configured occurrence threshold). Review these candidates:
-frequency alone is not evidence that a spelling is correct. New entries receive
-`XY` compound flags; inflection flags are not inferred.
+working directory. Counts are recalculated, exact duplicate rows removed, and
+existing spelling, case and affix flags preserved. Different flag sets for the
+same spelling remain separate entries. `--tm-db` is rejected: translation
+frequency is not evidence that a spelling is correct. Additions must be
+individually checked against reliable Swedish sources and reviewed in context.
 
 ### Build requirements
 - Python 3.8+ (standard library only)
@@ -210,7 +203,8 @@ interpreting the sources still requires review.
 The best way to contribute:
 1. Translate open source software to Swedish
 2. Your translations feed into the [Translation Memory](https://github.com/yeager/swedish-tm)
-3. New words are automatically extracted and added to this dictionary
+3. Candidate words are checked against Swedish language sources and reviewed
+   before they are added to the curated dictionary
 
 ## Related projects
 

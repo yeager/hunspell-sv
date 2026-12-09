@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Extend the checked-in Swedish dictionary with translation-memory candidates."""
+"""Build the Swedish dictionary from its curated base and reviewed additions."""
 
 import argparse
-from collections import Counter
 from pathlib import Path
 import re
-import sqlite3
 import subprocess
 import tempfile
 
@@ -22,21 +20,7 @@ def load_dic(path):
         if line.strip()
         and not re.search(r'plug-?in', line.split('\t')[0].split('/')[0], re.I)
     ))
-    words = {line.split('\t')[0].split('/')[0].lower() for line in entries}
-    return words, [str(len(entries)) + '\n'] + [line + '\n' for line in entries]
-
-
-def extract_tm_words(db_path, min_count=5):
-    """Count Swedish word occurrences, streaming a read-only database."""
-    uri = Path(db_path).resolve().as_uri() + '?mode=ro'
-    conn = sqlite3.connect(uri, uri=True)
-    try:
-        all_words = Counter()
-        for (target,) in conn.execute("SELECT target FROM translation_memory WHERE target != ''"):
-            all_words.update(w.lower() for w in re.findall(r'\b[a-zåäöA-ZÅÄÖ]{4,}\b', target))
-        return {w: c for w, c in all_words.items() if c >= min_count}
-    finally:
-        conn.close()
+    return [str(len(entries)) + '\n'] + [line + '\n' for line in entries]
 
 
 def check_hunspell(words, dic_path):
@@ -54,31 +38,16 @@ def check_hunspell(words, dic_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--tm-db', default='~/.openclaw/data/translation-memory.db')
+    parser.add_argument('--tm-db', help='Deprecated; TM frequency is not evidence that a word is Swedish')
     parser.add_argument('--no-tm', action='store_true', help='Skip translation memory')
-    parser.add_argument('--min-count', type=int, default=5)
     parser.add_argument('--base', type=Path, default=ROOT / 'sv_SE.dic',
                         help='Input dictionary (defaults to the checked-in dictionary)')
     parser.add_argument('--output', type=Path, default=ROOT / 'sv_SE.dic')
     args = parser.parse_args()
-    if args.min_count < 1:
-        parser.error('--min-count must be positive')
-
-    existing, lines = load_dic(args.base)
-    tm_words = {}
-    if not args.no_tm:
-        tm_db = Path(args.tm_db).expanduser()
-        if not tm_db.is_file():
-            parser.error(f'TM database not found: {tm_db}; use --no-tm to skip it')
-        tm_words = extract_tm_words(tm_db, args.min_count)
-
-    # Preserve the existing conservative candidate heuristic. Frequency alone
-    # does not establish correct spelling; review additions before publishing.
-    new_words = sorted(w for w in tm_words if w not in existing
-                       and any(ch in 'åäö' for ch in w) and len(w) >= 5
-                       and re.fullmatch(r'[a-zåäö-]+', w)
-                       and not re.search(r'plug-?in', w, re.I))
-    entries = lines[1:] + [w + '/XY\n' for w in new_words]
+    lines = load_dic(args.base)
+    if args.tm_db:
+        parser.error('--tm-db is disabled: add only individually verified words to the curated dictionary')
+    entries = lines[1:]
     content = str(len(entries)) + '\n' + ''.join(entries)
     # Keep existing file permissions and leave the original intact on failure.
     mode = args.output.stat().st_mode & 0o777 if args.output.exists() else 0o644
@@ -93,7 +62,7 @@ def main():
     finally:
         if temporary is not None and temporary.exists():
             temporary.unlink()
-    print(f'Written {len(entries)} entries ({len(new_words)} new) to {args.output}')
+    print(f'Written {len(entries)} curated entries to {args.output}')
 
 
 if __name__ == '__main__':
