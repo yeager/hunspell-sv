@@ -73,3 +73,12 @@ sidokedjeingång
 MIDI-styrenhet
 
 anslagsfasen
+
+# LMMS dynamic processor and all-pass terminology reviewed 2026-12-09
+allpassfilter
+LFO-frekvens
+LFO-mängd
+utklingningstid
+
+kontrollern
+UTKLANGNINGSTID

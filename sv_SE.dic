@@ -1,4 +1,4 @@
-281462
+281467
 ,/1
 ---
 -/!b
@@ -281461,3 +281461,8 @@ deltasignalen
 sidokedjeingång
 MIDI-styrenhet
 anslagsfasen
+allpassfilter
+LFO-frekvens
+LFO-mängd
+kontrollern
+UTKLANGNINGSTID
