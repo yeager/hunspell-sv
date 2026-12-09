@@ -221,3 +221,15 @@ vågformning
 
 # LMMS Monstro sub-oscillator term, verified against Swedish MS-1 manual (2026-12-09).
 suboscillatorblandning
+
+# LMMS Monstro envelopes and synth controls reviewed in context, 2026-12-09
+Avklingningstid
+Hållnivå
+Kurvform
+Utklingningstid
+envelop
+
+# Reviewed LMMS oscillator acronym, synth brand and waveform compound, 2026-12-09
+LFO
+Moog
+Moog-sågtandsvåg

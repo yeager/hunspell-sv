@@ -970,3 +970,7 @@ PTP
 
 # Issue-tracking product name verified in Deepin feedback interface, 2026-12-08
 Bugzilla
+
+# Synthesizer brand and low-frequency oscillator acronym verified in LMMS Monstro review, 2026-12-09
+LFO
+Moog
