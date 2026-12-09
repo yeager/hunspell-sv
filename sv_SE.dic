@@ -1,4 +1,4 @@
-281467
+281475
 ,/1
 ---
 -/!b
@@ -281466,3 +281466,11 @@ LFO-frekvens
 LFO-mängd
 kontrollern
 UTKLANGNINGSTID
+hållnivå
+enveloppmängd
+avklingningstid
+AVKL
+HÅLLN
+UTKLANG
+FREKV
+ENVELOPMÄNGD

@@ -82,3 +82,15 @@ utklingningstid
 
 kontrollern
 UTKLANGNINGSTID
+
+# LMMS envelope control terms reviewed 2026-12-09
+hållnivå
+enveloppmängd
+
+avklingningstid
+hålltid
+AVKL
+HÅLLN
+UTKLANG
+FREKV
+ENVELOPMÄNGD
