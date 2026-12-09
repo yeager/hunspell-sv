@@ -3153,6 +3153,28 @@
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ]
+    },
+    {
+      "id": "T284",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärrresurserna",
+      "expected_accept": false,
+      "basis": "Tre r möts vid sammansättningsgränsen även i bestämd plural; ISOF anger att en stryks.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "id": "T285",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärresurserna",
+      "expected_accept": true,
+      "basis": "Bestämd plural av korrekt rättad form fjärresurser.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     }
   ]
 }

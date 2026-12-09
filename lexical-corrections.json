@@ -147,6 +147,14 @@
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ]
+    },
+    {
+      "word": "fjärrresurserna",
+      "replacement": "fjärresurserna",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     }
   ]
 }

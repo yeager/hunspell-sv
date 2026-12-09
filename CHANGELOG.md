@@ -1,5 +1,7 @@
 ## 2026-12-09
 
+- Add `fjärrresurserna` → `fjärresurserna` as a reviewed ISOF R01 correction, add a plural regression pair, and remove the erroneous spelling from the expanded dictionary. No package release created.
+
 - Add nine reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt`, `vågformning` and `ingångsbrus`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, the reviewed Swedish FOSS terminology bank/TM and Swedish technical audio material. Refresh dictionary counts and spelling regression data. No package release created.
 
 ## 2026-12-08
