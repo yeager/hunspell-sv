@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-09",
   "scope": "Modern svensk standardskrift, med uttryckligt angivna varianter och stilskillnader.",
   "warning": "Urval för feldiagnostik; inte heltäckande grammatik eller representativt kvalitetsmått.",
   "cases": [
@@ -3130,6 +3130,28 @@
       "basis": "Teslas officiella produktstavning.",
       "sources": [
         "https://www.tesla.com/support/powershare"
+      ]
+    },
+    {
+      "id": "T282",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärrresurser",
+      "expected_accept": false,
+      "basis": "Tre r i rad vid sammansättningsgräns; ISOF anger att en av tre likadana konsonanter stryks.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "id": "T283",
+      "rule": "R01",
+      "scope": "word",
+      "text": "fjärresurser",
+      "expected_accept": true,
+      "basis": "Korrekt form efter att en av tre likadana konsonanter strukits enligt ISOF.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
       ]
     }
   ]
