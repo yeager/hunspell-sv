@@ -94,3 +94,11 @@ HÅLLN
 UTKLANG
 FREKV
 ENVELOPMÄNGD
+
+# LMMS envelope noun reviewed 2026-12-09
+envelop
+envelopen
+envelopens
+envelopper
+envelopperna
+enveloppernas
