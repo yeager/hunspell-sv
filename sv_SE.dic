@@ -1,4 +1,4 @@
-281475
+281477
 ,/1
 ---
 -/!b
@@ -64140,7 +64140,7 @@ fjärrenhet/XY
 fjärrenheten/XY
 fjärrenhetens
 fjärrenheter/XY
-fjärresurs/XY
+fjärrresurs/XY
 fjärrfart/Y
 fjärrfel/XY
 fjärrfelsökaren
@@ -64241,7 +64241,7 @@ fjärrprogram/XY
 fjärrprotokoll/XY
 fjärrprotokollet/XY
 fjärrpunkt
-fjärresursen/XY
+fjärrresursen/XY
 fjärrsajten
 fjärrseriell/XY
 fjärrserver/XY
@@ -281474,3 +281474,5 @@ HÅLLN
 UTKLANG
 FREKV
 ENVELOPMÄNGD
+fjärrresurser
+fjärrresurserna

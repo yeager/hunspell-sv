@@ -2424,11 +2424,8 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärresursen",
-      "expected_accept": true,
-      "basis": "Egen granskning av poster med tre lika konsonanter; korrekt motform kontrolleras separat.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": false,
+      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
     },
     {
       "id": "T215",
@@ -2501,11 +2498,8 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresursen",
-      "expected_accept": false,
-      "basis": "Egen granskning av poster med tre lika konsonanter; korrekt motform kontrolleras separat.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": true,
+      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
     },
     {
       "id": "T222",
@@ -3137,44 +3131,32 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresurser",
-      "expected_accept": false,
-      "basis": "Tre r i rad vid sammansättningsgräns; ISOF anger att en av tre likadana konsonanter stryks.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": true,
+      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
     },
     {
       "id": "T283",
       "rule": "R01",
       "scope": "word",
       "text": "fjärresurser",
-      "expected_accept": true,
-      "basis": "Korrekt form efter att en av tre likadana konsonanter strukits enligt ISOF.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": false,
+      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
     },
     {
       "id": "T284",
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresurserna",
-      "expected_accept": false,
-      "basis": "Tre r möts vid sammansättningsgränsen även i bestämd plural; ISOF anger att en stryks.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": true,
+      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
     },
     {
       "id": "T285",
       "rule": "R01",
       "scope": "word",
       "text": "fjärresurserna",
-      "expected_accept": true,
-      "basis": "Bestämd plural av korrekt rättad form fjärresurser.",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
+      "expected_accept": false,
+      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
     }
   ]
 }

@@ -1309,7 +1309,7 @@ filamenten
 filamentet
 filnamnsändelse
 filsystemsmetadata
-fjärresursen
+fjärrresursen
 fjärrkod
 fjärrkoden
 flyttalsöverflöden
@@ -2523,3 +2523,6 @@ multibandskompressor
 tonhöjdsförskjutare
 vågtabellssynt
 vågformning
+fjärrresurs
+fjärrresurser
+fjärrresurserna

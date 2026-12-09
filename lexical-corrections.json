@@ -37,22 +37,6 @@
       ]
     },
     {
-      "word": "fjärrresursen",
-      "replacement": "fjärresursen",
-      "rule": "R01",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
-    },
-    {
-      "word": "fjärrresurser",
-      "replacement": "fjärresurser",
-      "rule": "R01",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
-    },
-    {
       "word": "formattera",
       "replacement": "formatera",
       "rule": "R04",
@@ -143,14 +127,6 @@
     {
       "word": "skatttefria",
       "replacement": "skattefria",
-      "rule": "R01",
-      "sources": [
-        "https://frageladan.isof.se/faqs/31080"
-      ]
-    },
-    {
-      "word": "fjärrresurserna",
-      "replacement": "fjärresurserna",
       "rule": "R01",
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
