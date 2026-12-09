@@ -172,9 +172,9 @@ frequency alone is not evidence that a spelling is correct. New entries receive
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281,576 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281,477 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,302 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,304 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow
@@ -186,7 +186,8 @@ Use hunspell-sv as one stage in a Swedish localization review, together with
 and [swedish-tm](https://github.com/yeager/swedish-tm). A reported word is a
 review prompt: verify the source, context, terminology and proper names before
 changing a translation or adding a dictionary entry. Do not add a word merely
-because it occurs in one catalog.
+because it occurs in one catalog. Add entries only after confirming the Swedish
+spelling and intended meaning; catalog frequency alone does not establish correctness.
 
 Hunspell does not decide punctuation, typography or meaning. Apply the shared
 Swedish style policy separately: no comma immediately before `och`, Swedish
