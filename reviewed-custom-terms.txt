@@ -253,3 +253,8 @@ envelopläge
 hållnivå
 perkussivt
 utklingningstid
+
+# LMMS analyzer and oscillator terms, reviewed in source context, 2026-12-09
+Mixerkanal
+Stereotonhöjdsförskjutning
+gammakorrigering

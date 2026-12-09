@@ -974,3 +974,10 @@ Bugzilla
 # Synthesizer brand and low-frequency oscillator acronym verified in LMMS Monstro review, 2026-12-09
 LFO
 Moog
+
+# LMMS analyzer FFT window function names and project acronym, verified 2026-12-09
+Blackman-Harris
+FFT
+Hamming
+Hanning
+LMMS

@@ -1,4 +1,4 @@
-281603
+281613
 ,/1
 ---
 -/!b
@@ -281602,3 +281602,13 @@ envelopläge
 hållnivå
 perkussivt
 utklingningstid
+Blackman-Harris
+FFT
+FFT-fönster
+FFT-fönstertyp
+Hamming
+Hanning
+LMMS
+Mixerkanal
+Stereotonhöjdsförskjutning
+gammakorrigering
