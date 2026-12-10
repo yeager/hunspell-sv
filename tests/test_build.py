@@ -147,6 +147,15 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(build.check_hunspell(good | bad, ROOT / name), bad)
 
     @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+    def test_autospara_verb_forms(self):
+        # Swedish University documentation uses the regular verb form "autosparar".
+        good = {'autospara', 'autosparar', 'autosparade', 'autosparat',
+                'autosparande', 'autosparning'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(good, ROOT / name), set())
+
+    @unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
     def test_project_vocabulary_inflections_and_compounds(self):
         good = {line.strip() for line in (ROOT / 'test-words.txt').read_text().splitlines()
                 if line.strip() and not line.lstrip().startswith('#')}

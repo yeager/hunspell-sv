@@ -124,3 +124,8 @@ extrudera
 # https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/extrudering
 # https://www.ri.se/sv/material-och-bestandighet/plast/tjanster/kompoundering-formsprutning-och-extrudering-av-plast
 extrudering
+# Established Swedish autosave verb and inflections; Stockholm University usage, reviewed 2026-12-10
+autospara
+autosparar
+autosparade
+autosparat

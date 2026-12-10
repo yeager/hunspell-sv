@@ -1,5 +1,7 @@
 ## 2026-12-10
 
+- Add `autospara` and its regular verb forms `autosparar`, `autosparade`, and `autosparat` to both dictionaries and spelling regressions after Merkaartor settings review exposed false positives. Stockholm University documentation uses `autosparar`. Update dictionary counts. No package release created.
+
 - Add the attested technical noun `extrudering` and its regular inflections to both dictionaries after Merkaartor review exposed a Hunspell false positive; refresh dictionary and custom-term counts. Sources: NE and RISE. No package release created.
 
 - Add the attested Swedish technical verb `extrudera` with regular inflections to both dictionaries after review exposed a missing base form; refresh dictionary counts. Source: Chalmers technical thesis. No package release created.
