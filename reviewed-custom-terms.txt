@@ -119,3 +119,8 @@ ritlager
 # Swedish technical infinitive attested in Chalmers thesis, reviewed 2026-12-10
 # https://odr.chalmers.se/server/api/core/bitstreams/280ffc7f-6d31-4e1d-89d7-1bc4620d339e/content
 extrudera
+
+# Swedish technical noun attested by NE and RISE, reviewed 2026-12-10
+# https://www.ne.se/uppslagsverk/encyklopedi/l%C3%A5ng/extrudering
+# https://www.ri.se/sv/material-och-bestandighet/plast/tjanster/kompoundering-formsprutning-och-extrudering-av-plast
+extrudering
