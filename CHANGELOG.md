@@ -1,3 +1,7 @@
+## 2026-12-10
+
+- Restore the main dictionary entries accidentally removed by the preceding `avpublicera` commit, retain that verified entry, add the attested Swedish technical term `ritlager` (Lantmäteriet GeoVy guide), and synchronize documented dictionary counts. No package release created.
+
 ## 2026-12-09
 
 - Add `fjärrresurserna` → `fjärresurserna` as a reviewed ISOF R01 correction, add a plural regression pair, and remove the erroneous spelling from the expanded dictionary. No package release created.

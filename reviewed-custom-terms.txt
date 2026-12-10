@@ -112,3 +112,6 @@ flatbäddens
 
 # CjLib technical verb validated from Swedish publishing documentation, 2026-12-10
 avpublicera
+
+# Swedish technical term used in Lantmäteriet GeoVy guide, reviewed 2026-12-10
+ritlager
