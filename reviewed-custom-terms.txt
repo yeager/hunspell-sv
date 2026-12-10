@@ -109,3 +109,6 @@ aktivitetsvyn
 
 # Verified scanner compound inflection, supported by Swedish scanner terminology usage
 flatbäddens
+
+# CjLib technical verb validated from Swedish publishing documentation, 2026-12-10
+avpublicera
