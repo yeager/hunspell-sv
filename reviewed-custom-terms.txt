@@ -102,3 +102,7 @@ envelopens
 envelopper
 envelopperna
 enveloppernas
+
+# Ushahidi Mobile: validated activity-view compound in UI string, reviewed 2026-12-10
+aktivitetsvy
+aktivitetsvyn
