@@ -49,8 +49,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 482 |
-| **Expanded entries** | 169 304 |
+| **Dictionary entries** | 281 483 |
+| **Expanded entries** | 169 305 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
@@ -165,7 +165,7 @@ individually checked against reliable Swedish sources and reviewed in context.
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281,482 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281,483 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
 | `sv_SE_expanded.dic` | Historical supplementary dictionary (169,304 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
