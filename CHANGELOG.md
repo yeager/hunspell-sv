@@ -1,5 +1,7 @@
 ## 2026-12-11
 
+- Restore the established Swedish astronomy term `djuprymdsobjekt` to both dictionaries after review found it missing despite the previous changelog claiming it was included. Usage is attested by the Swedish Amateur Astronomical Society; update dictionary counts. No package release created.
+
 - Add the established Swedish ethnonym `jukagirer` and its genitive plural `jukagirernas` to both dictionaries and the accepted-word list after Stellarium review exposed false positives; source: Nationalencyklopedin. No package release created.
 
 - Add the verified Swedish astronomy term `astrometri` to both dictionaries and the accepted-word list after Stellarium review exposed a false positive; source: Nationalencyklopedin. No package release created.

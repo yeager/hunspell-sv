@@ -183,3 +183,7 @@ moirerna
 Cherokee
 Hopi
 mångudom
+
+# Stellarium: established Swedish astronomy term, used by the Swedish Amateur Astronomical Society.
+# https://maia.saaf.se/startsida/sektioner/djuprymdsssektionen/
+djuprymdsobjekt
