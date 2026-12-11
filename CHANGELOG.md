@@ -1,3 +1,9 @@
+## 2026-12-11
+
+- Add `dörrregel` and its singular and plural forms to both dictionaries and spelling regressions after Stellarium review exposed a false positive; checked NE, SISAB and SAOB usage. No package release created.
+
+- Add reviewed astronomy terms `asterism`, `asterismer`, `xingguan` and their forms, plus metadata term `romanisering` and forms to both dictionaries and spelling regressions after Stellarium review. The separate noun `djuprymdsobjekt` and plural `asterismer` were already accepted by the dictionary. Direct usage sources were checked. No package release created.
+
 ## 2026-12-10
 
 - Add `autospara` and its regular verb forms `autosparar`, `autosparade`, and `autosparat` to both dictionaries and spelling regressions after Merkaartor settings review exposed false positives. Stockholm University documentation uses `autosparar`. Update dictionary counts. No package release created.

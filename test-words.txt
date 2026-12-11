@@ -2532,3 +2532,26 @@ autosparande
 autosparar
 autosparat
 autosparning
+
+# Stellarium review 2026-12-11: verified Swedish astronomy and metadata terms
+asterism
+asterismen
+asterismer
+asterismens
+asterismers
+romanisering
+romaniseringen
+romaniseringens
+romaniseringar
+romaniseringarna
+romaniseringars
+xingguan
+xingguanet
+xingguanerna
+xingguanens
+dörrregel
+dörrregeln
+dörrregelns
+dörrreglar
+dörrreglarna
+dörrreglars

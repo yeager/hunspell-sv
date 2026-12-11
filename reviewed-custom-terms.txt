@@ -129,3 +129,35 @@ autospara
 autosparar
 autosparade
 autosparat
+
+# Astronomy: accepted Swedish term for asterism; NE astronomy entry checked 2026-12-11
+asterism
+asterismen
+asterismer
+asterismens
+asterismers
+
+# Stellarium: pinyin term for a traditional Chinese stellar group; reviewed from source and context
+xingguan
+xingguanet
+xingguanerna
+xingguanens
+
+# Library/metadata: Swedish term romanisering, verified in KB Metadatabyrån 2026-12-11
+romanisering
+romaniseringen
+romaniseringens
+romaniseringar
+romaniseringarna
+romaniseringars
+
+# Lås och dörrbeslag: tekniskt belagd term för door bolt/reglmekanism.
+# NE låsregel: https://www.ne.se/uppslagsverk/skola/avancerad/regel-%282l%C3%A5sregel%29
+# SISAB dörrutförande: https://sisab.kravportal.se/projekteringsanvisningar/innehall-dorrar/anvisningar/dorrutforande/
+# SAOB uppslagsord regel: https://www.saob.se/artikel/?pz=5&unik=R_0493-0365.4i3o
+dörrregel
+dörrregeln
+dörrregelns
+dörrreglar
+dörrreglarna
+dörrreglars
