@@ -171,3 +171,8 @@ tröskarna
 # Stellarium batch 004 astronomy terminology; astrogeolog: https://www.geologi.lu.se/utbildning/karriar/arbetsmarknad/utbildning-och-arbetsliv; astrometri: https://www.ne.se/uppslagsverk/skola/avancerad/astrometri
 astrogeolog
 astrometri
+
+# Stellarium batch 008 ethnonym adjective; SAOB and TT-språket confirm mordvinsk.
+# https://www.saob.se/artikel/?unik=M_1261-0301.JeYm
+# https://tt-spraket.tt.se/stat-och-nationalitet/
+mordvinsk

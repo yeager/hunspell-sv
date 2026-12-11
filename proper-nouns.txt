@@ -981,3 +981,6 @@ FFT
 Hamming
 Hanning
 LMMS
+
+# Greek mythological name, Swedish spelling verified in NE.
+Kallisto

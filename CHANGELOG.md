@@ -732,3 +732,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-06
 
 - Add the established programming term `iterator` and its regular forms to both dictionaries after Python C API review identified a Hunspell false positive.
+
+## 2026-12-11
+
+- Added the Swedish proper name `Kallisto` (NE) and adjective `mordvinsk` (SAOB, TT-språket) after Stellarium review exposed Hunspell false positives. No package release created.
