@@ -2562,3 +2562,6 @@ tröskare
 tröskarna
 # Verified astronomy term (NE: astrometri).
 astrometri
+# NE headword and reviewed genitive plural.
+jukagirer
+jukagirernas
