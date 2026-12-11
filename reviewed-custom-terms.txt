@@ -171,3 +171,11 @@ tröskarna
 # Stellarium batch 004 astronomy terminology; astrogeolog: https://www.geologi.lu.se/utbildning/karriar/arbetsmarknad/utbildning-och-arbetsliv; astrometri: https://www.ne.se/uppslagsverk/skola/avancerad/astrometri
 astrogeolog
 astrometri
+
+# Stellarium batch 007; geokemist: NE biographical and geochemistry entries; Minotauros: NE headword; moirerna: NE Greek fate goddesses.
+geokemist
+Minotauros
+moirerna
+Cherokee
+Hopi
+mångudom
