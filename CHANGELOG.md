@@ -1,5 +1,7 @@
 ## 2026-12-11
 
+- Add the verified Swedish astronomy term `astrometri` to both dictionaries and the accepted-word list after Stellarium review exposed a false positive; source: Nationalencyklopedin. No package release created.
+
 - Add reviewed Stellarium sky-culture words `anknäste`, `tröskare` and `tröskarna` to both dictionaries and spelling regressions; add verified usage notes and update dictionary counts. No package release created.
 
 - Add `dörrregel` and its singular and plural forms to both dictionaries and spelling regressions after Stellarium review exposed a false positive; checked NE, SISAB and SAOB usage. No package release created.

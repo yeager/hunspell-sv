@@ -2560,3 +2560,5 @@ dörrreglars
 anknäste
 tröskare
 tröskarna
+# Verified astronomy term (NE: astrometri).
+astrometri
