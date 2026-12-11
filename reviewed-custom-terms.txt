@@ -183,3 +183,7 @@ moirerna
 Cherokee
 Hopi
 mångudom
+
+# Stellarium batch 009; komierna/komiernas: established Swedish ethnonym per NE, https://www.ne.se/uppslagsverk/skola/avancerad/komer
+komierna
+komiernas

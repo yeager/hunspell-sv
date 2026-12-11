@@ -5,3 +5,4 @@
 - Added `geokemist` with common noun inflections and the verified mythological forms `Minotauros` and `moirerna`; added `moirerna` to the expanded dictionary.
 - Added `Cherokee`, `Hopi`, and `mångudom` to cover the source-specific ethnonym and mythological compound in batch 8.
 - Added the Swedish proper name `Kallisto` and adjective `mordvinsk` after checking their spelling in NE, SAOB and TT-språket.
+- Added `komierna` and `komiernas` after checking the Swedish ethnonym against NE's entry for *komer*; added focused Stellarium regression coverage in both dictionaries.
