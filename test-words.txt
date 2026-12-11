@@ -2565,3 +2565,11 @@ astrometri
 # NE headword and reviewed genitive plural.
 jukagirer
 jukagirernas
+geokemist
+geokemisten
+geokemister
+Minotauros
+moirerna
+Cherokee
+Hopi
+mångudom

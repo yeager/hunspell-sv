@@ -176,3 +176,10 @@ astrometri
 # https://www.saob.se/artikel/?unik=M_1261-0301.JeYm
 # https://tt-spraket.tt.se/stat-och-nationalitet/
 mordvinsk
+# Stellarium batch 007; geokemist: NE biographical and geochemistry entries; Minotauros: NE headword; moirerna: NE Greek fate goddesses.
+geokemist
+Minotauros
+moirerna
+Cherokee
+Hopi
+mångudom
