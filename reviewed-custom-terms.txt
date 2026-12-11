@@ -161,3 +161,10 @@ dörrregelns
 dörrreglar
 dörrreglarna
 dörrreglars
+
+# Stellarium: Swedish sky-culture terms reviewed 2026-12-11
+# Anknäste attested in Swedish duck-breeding documentation: https://handbok.alternativ.nu/%40api/deki/pages/910/Ankraser.pdf
+# Tröskare attested in Swedish lexicographic sources: https://runeberg.org/ensv1948/0873.html
+anknäste
+tröskare
+tröskarna

@@ -1,5 +1,7 @@
 ## 2026-12-11
 
+- Add reviewed Stellarium sky-culture words `anknäste`, `tröskare` and `tröskarna` to both dictionaries and spelling regressions; add verified usage notes and update dictionary counts. No package release created.
+
 - Add `dörrregel` and its singular and plural forms to both dictionaries and spelling regressions after Stellarium review exposed a false positive; checked NE, SISAB and SAOB usage. No package release created.
 
 - Add reviewed astronomy terms `asterism`, `asterismer`, `xingguan` and their forms, plus metadata term `romanisering` and forms to both dictionaries and spelling regressions after Stellarium review. The separate noun `djuprymdsobjekt` and plural `asterismer` were already accepted by the dictionary. Direct usage sources were checked. No package release created.

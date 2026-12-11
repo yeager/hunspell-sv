@@ -2555,3 +2555,8 @@ dörrregelns
 dörrreglar
 dörrreglarna
 dörrreglars
+
+# Stellarium sky-culture terms reviewed 2026-12-11.
+anknäste
+tröskare
+tröskarna
