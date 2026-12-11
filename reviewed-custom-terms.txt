@@ -168,3 +168,6 @@ dörrreglars
 anknäste
 tröskare
 tröskarna
+# Stellarium batch 004 astronomy terminology; astrogeolog: https://www.geologi.lu.se/utbildning/karriar/arbetsmarknad/utbildning-och-arbetsliv; astrometri: https://www.ne.se/uppslagsverk/skola/avancerad/astrometri
+astrogeolog
+astrometri

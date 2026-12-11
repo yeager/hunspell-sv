@@ -41,6 +41,12 @@ class SwedishRulesTests(unittest.TestCase):
         finally:
             lib.Hunspell_destroy(handle)
 
+    def test_verified_stellarium_astronomy_terms(self):
+        cases = [('astrogeolog', True), ('astrogeologen', True),
+                 ('astrogeologer', True), ('astrometri', True)]
+        for dictionary in ('sv_SE', 'sv_SE_expanded'):
+            self.check_words(dictionary, cases)
+
     def test_sourced_word_cases(self):
         corpus = json.loads((ROOT/'tests/swedish-rules.json').read_text())
         self.check_words('sv_SE', [(c['text'], c['expected_accept']) for c in corpus['cases']
