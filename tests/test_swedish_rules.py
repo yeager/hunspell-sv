@@ -58,7 +58,7 @@ class SwedishRulesTests(unittest.TestCase):
     def test_verified_stellarium_batch_009_terms(self):
         # Komierna is NE's Swedish ethnonym for the Komi people; the genitive
         # form appears in the reviewed Stellarium description.
-        cases = [('komierna', True), ('komiernas', True)]
+        cases = [('komierna', True), ('komiernas', True), ('Tjuktjien', True)]
         for dictionary in ('sv_SE', 'sv_SE_expanded'):
             self.check_words(dictionary, cases)
 

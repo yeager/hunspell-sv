@@ -187,3 +187,7 @@ mångudom
 # Stellarium batch 009; komierna/komiernas: established Swedish ethnonym per NE, https://www.ne.se/uppslagsverk/skola/avancerad/komer
 komierna
 komiernas
+
+# Stellarium batch 009; Tjuktjien is the Swedish exonym used for the Chukotka area in SAOB.
+# https://www.saob.se/artikel/?unik=T_1691-0011.xV2x
+Tjuktjien
