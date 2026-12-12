@@ -242,3 +242,14 @@ NexStar
 Messiermaraton
 månskala
 talmotor
+
+# OpenCloud Transifex review, batch 053; MSB Termbanken for Informationssäkerhet
+totalsträckskrypterad
+totalsträckskrypterade
+totalsträckskrypterat
+totalsträckskryptering
+totalsträckskrypteringen
+totalsträckskrypteringens
+totalsträckskrypteringar
+totalsträckskrypteringarna
+totalsträckskrypteringars
