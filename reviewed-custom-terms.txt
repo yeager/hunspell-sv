@@ -213,3 +213,13 @@ ADS-B-positioner
 ICAO-identifierare
 snedavstånd
 Stellarium
+
+# Stellarium batch 015; polavstånd is attested in Swedish astronomy/navigation; inex and tritos are eclipse-cycle names used by NASA; J2000 is the epoch designation; eclipse-phase forms are used in AstroCalc.
+# https://physics.gu.se/~tfams/Astro/Nav/KNordstrom.pdf
+# https://eclipse.gsfc.nasa.gov/SEsaros/SEperiodicity.html
+J2000
+polavstånd
+förmörkelsefas
+förmörkelsefasen
+inex
+tritos
