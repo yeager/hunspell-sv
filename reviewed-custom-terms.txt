@@ -226,3 +226,12 @@ tritos
 
 # Stellarium batch 016; Khi is the Swedish name of Greek chi.
 Khi
+
+# Stellarium batch 017; telescope, CCD, satellite provider, and epoch designations verified against source code.
+CCD
+Celestrak
+Celestron
+Eutelsat
+J2000.0
+LX200
+NexStar
