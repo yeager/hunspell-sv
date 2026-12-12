@@ -1,5 +1,6 @@
 ## 2026-12-12
 
+- Add the verified Stellarium occupation `kosmofysiker` and its `-na` and genitive forms to both dictionaries and the reviewed custom-term list; the FOSS terminology export and Stellarium review confirm the spelling. Correct stale README counts and update dictionary counts.
 - Add Stellarium source-specific telescope, CCD, satellite-provider and epoch names to Hunspell-SV; update dictionary counts. No package release created.
 - Add the Swedish Greek-letter name `Khi` to Hunspell-SV; update dictionary counts. No package release created.
 - Add Swedish astronomy and eclipse-cycle terms `polavstånd`, `inex`, `tritos`, `förmörkelsefas`, and `J2000`; update dictionary counts. No package release created.

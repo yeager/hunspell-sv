@@ -253,3 +253,8 @@ totalsträckskrypteringens
 totalsträckskrypteringar
 totalsträckskrypteringarna
 totalsträckskrypteringars
+
+# Stellarium planetary-features profession; verified against the reviewed Swedish FOSS terminology export, 2026-12-12
+kosmofysiker
+kosmofysikerna
+kosmofysikers
