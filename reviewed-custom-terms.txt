@@ -223,3 +223,6 @@ förmörkelsefas
 förmörkelsefasen
 inex
 tritos
+
+# Stellarium batch 016; Khi is the Swedish name of Greek chi.
+Khi

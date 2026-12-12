@@ -1,5 +1,6 @@
 ## 2026-12-12
 
+- Add the Swedish Greek-letter name `Khi` to Hunspell-SV; update dictionary counts. No package release created.
 - Add Swedish astronomy and eclipse-cycle terms `polavstånd`, `inex`, `tritos`, `förmörkelsefas`, and `J2000`; update dictionary counts. No package release created.
 - Add ADS-B/ICAO aviation terms, `snedavstånd` and the Stellarium product name after localization QA; update dictionary counts. No package release created.
 - Add `Meton`, `gaussiskt` and `saros` for verified Stellarium astronomy terms and generated forms; update dictionary counts. No package release created.
