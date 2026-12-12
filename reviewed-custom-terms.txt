@@ -235,3 +235,10 @@ Eutelsat
 J2000.0
 LX200
 NexStar
+
+# Stellarium batch 018; terms accepted by the reviewed Stellarium glossary and Swedish astronomy usage.
+# https://github.com/yeager/swedish-foss-terminology/blob/04de584/reviewed/glossaries/stellarium.csv
+# https://www.saaf.se/startsida/publikationer/fokus/
+Messiermaraton
+månskala
+talmotor

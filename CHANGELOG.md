@@ -747,3 +747,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 ## 2026-12-11
 
 - Added the Swedish proper name `Kallisto` (NE) and adjective `mordvinsk` (SAOB, TT-språket) after Stellarium review exposed Hunspell false positives. No package release created.
+
+## 2026-12-12
+
+- Add `Messiermaraton`, `månskala`, and `talmotor` to both dictionaries. The first is used by Swedish amateur astronomy organizations; the latter two close Hunspell gaps for terms already approved in the reviewed Stellarium terminology glossary. No package release created.
