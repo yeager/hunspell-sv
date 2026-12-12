@@ -1,3 +1,7 @@
+## 2026-12-12
+
+- Add the established Swedish astronomy term `precession` to both dictionaries and the reviewed custom-term list after Stellarium review exposed a false positive; source: Stockholms observatorium. Update dictionary counts. No package release created.
+
 ## 2026-12-11
 
 - Restore the established Swedish astronomy term `djuprymdsobjekt` to both dictionaries after review found it missing despite the previous changelog claiming it was included. Usage is attested by the Swedish Amateur Astronomical Society; update dictionary counts. No package release created.

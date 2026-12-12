@@ -195,3 +195,7 @@ Tjuktjien
 # Stellarium: established Swedish astronomy term, used by the Swedish Amateur Astronomical Society.
 # https://maia.saaf.se/startsida/sektioner/djuprymdsssektionen/
 djuprymdsobjekt
+
+# Stellarium batch 012; established Swedish astronomy term in Stockholm Observatory glossary.
+# https://ttt.astro.su.se/utbildning/astronom_termer.html
+precession
