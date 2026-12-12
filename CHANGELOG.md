@@ -1,5 +1,6 @@
 ## 2026-12-12
 
+- Add ADS-B/ICAO aviation terms, `snedavstånd` and the Stellarium product name after localization QA; update dictionary counts. No package release created.
 - Add `Meton`, `gaussiskt` and `saros` for verified Stellarium astronomy terms and generated forms; update dictionary counts. No package release created.
 - Add the established Swedish astronomy term `precession` to both dictionaries and the reviewed custom-term list after Stellarium review exposed a false positive; source: Stockholms observatorium. Update dictionary counts. No package release created.
 

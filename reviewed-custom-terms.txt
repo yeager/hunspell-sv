@@ -205,3 +205,11 @@ precession
 Meton
 gaussiskt
 saros
+
+# Stellarium batch 014; verified source-specific aviation terms and product name.
+ADS-B
+ADS-B-position
+ADS-B-positioner
+ICAO-identifierare
+snedavstånd
+Stellarium
