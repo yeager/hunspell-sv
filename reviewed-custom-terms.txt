@@ -199,3 +199,9 @@ djuprymdsobjekt
 # Stellarium batch 012; established Swedish astronomy term in Stockholm Observatory glossary.
 # https://ttt.astro.su.se/utbildning/astronom_termer.html
 precession
+
+# Stellarium batch 013; `Metons cykel` is attested by Stockholm Observatory; `gaussiskt` is the neuter form of `gaussisk`; `saros` is an astronomical cycle term.
+# https://ttt.astro.su.se/utbildning/astronom_termer.html
+Meton
+gaussiskt
+saros
