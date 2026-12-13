@@ -258,3 +258,6 @@ totalsträckskrypteringars
 kosmofysiker
 kosmofysikerna
 kosmofysikers
+
+# Svensk medicinsk bildanalysterm; KI använder radiomik i kursplan om precisionsmedicinsk cancerdiagnostik. Källa: https://utbildning.ki.se/kurs-och-utbildningsplaner/course-syllabus-2LA211 (granskad 2026-12-13).
+radiomik

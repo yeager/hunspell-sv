@@ -1,3 +1,7 @@
+## 2026-12-13
+
+- Add the established Swedish medical imaging term `radiomik` with standard noun inflections to both dictionaries and the spelling regression list after SlicerRadiomics review exposed a false positive. KI uses the term in its precision medicine course syllabus. No package release created.
+
 ## 2026-12-12
 
 - Add the verified Stellarium occupation `kosmofysiker` and its `-na` and genitive forms to both dictionaries and the reviewed custom-term list; the FOSS terminology export and Stellarium review confirm the spelling. Correct stale README counts and update dictionary counts.

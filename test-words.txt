@@ -2573,3 +2573,5 @@ moirerna
 Cherokee
 Hopi
 mångudom
+# Verified Swedish medical imaging term (KI course syllabus, 2026-12-13)
+radiomik
