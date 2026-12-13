@@ -261,3 +261,8 @@ kosmofysikers
 
 # Svensk medicinsk bildanalysterm; KI använder radiomik i kursplan om precisionsmedicinsk cancerdiagnostik. Källa: https://utbildning.ki.se/kurs-och-utbildningsplaner/course-syllabus-2LA211 (granskad 2026-12-13).
 radiomik
+
+# Swedish currency names, verified in Swedish usage on 2026-12-13
+# Sources: https://sv.wiktionary.org/wiki/rial ; https://www.svd.se/a/jlXK8n/klimatspranget-zambia-kan-visa-vagen-hoppar-over-fossila-steget
+rial
+kwacha
