@@ -266,3 +266,7 @@ radiomik
 # Sources: https://sv.wiktionary.org/wiki/rial ; https://www.svd.se/a/jlXK8n/klimatspranget-zambia-kan-visa-vagen-hoppar-over-fossila-steget
 rial
 kwacha
+
+# Established Swedish technical noun for re-indexing; verified in official Swedish product documentation (2026-12-14).
+# https://help.sitevision.se/12700576.html
+omindexering

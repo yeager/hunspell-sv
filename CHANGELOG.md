@@ -1,3 +1,7 @@
+## 2026-12-14
+
+- Add the established Swedish technical noun `omindexering` to both dictionaries after Nextcloud Memories review exposed a valid-term false positive. Sitevision's official Swedish help uses and defines “omindexering”. No release created.
+
 ## 2026-12-13
 
 - Add the established Swedish medical imaging term `radiomik` with standard noun inflections to both dictionaries and the spelling regression list after SlicerRadiomics review exposed a false positive. KI uses the term in its precision medicine course syllabus. No package release created.
