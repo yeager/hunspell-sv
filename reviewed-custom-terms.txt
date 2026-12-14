@@ -293,3 +293,9 @@ pushaviseringstjänsters
 # https://learn.microsoft.com/sv-se/entra/identity-platform/reply-url
 omdirigerings-URI
 Omdirigerings-URI
+
+# Nextcloud Organization Folders terms reviewed 2026-12-14; see docs/term-review-nextcloud-organization-folders-2026-12-14.md
+mappansvarig
+mappmedlem
+mapphantering
+ärv
