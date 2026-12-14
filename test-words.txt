@@ -2575,3 +2575,17 @@ Hopi
 mångudom
 # Verified Swedish medical imaging term (KI course syllabus, 2026-12-13)
 radiomik
+
+# Verified Nextcloud technical compound: push notification; Swedish use cited in reviewed-custom-terms.txt.
+pushavisering
+pushaviseringen
+pushaviseringens
+pushaviseringar
+pushaviseringarna
+pushaviseringars
+pushaviseringstjänst
+pushaviseringstjänsten
+pushaviseringstjänstens
+pushaviseringstjänster
+pushaviseringstjänsterna
+pushaviseringstjänsters

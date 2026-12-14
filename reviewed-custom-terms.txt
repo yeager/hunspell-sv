@@ -270,3 +270,21 @@ kwacha
 # Established Swedish technical noun for re-indexing; verified in official Swedish product documentation (2026-12-14).
 # https://help.sitevision.se/12700576.html
 omindexering
+
+# Nextcloud Transifex: established Swedish compound for push notifications.
+# “Avisering” is an accepted IT translation of “notification” (Språkrådet),
+# and Swedish usage includes “pushaviseringar” (Google Waze help).
+# https://spraktidningen.se/qa/notis-och-avisering-funkar-pa-svenska/
+# https://support.google.com/waze/answer/9904192?hl=sv
+pushavisering
+pushaviseringen
+pushaviseringens
+pushaviseringar
+pushaviseringarna
+pushaviseringars
+pushaviseringstjänst
+pushaviseringstjänsten
+pushaviseringstjänstens
+pushaviseringstjänster
+pushaviseringstjänsterna
+pushaviseringstjänsters

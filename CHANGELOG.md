@@ -1,5 +1,9 @@
 ## 2026-12-14
 
+- Add `pushavisering` and its regular forms, including `pushaviseringstjänst`, to both dictionaries and spelling regressions. Swedish usage was confirmed against Språkrådet guidance on `avisering` and Google Waze’s Swedish help using `pushaviseringar`. No release created.
+
+## 2026-12-14
+
 - Add the established Swedish technical noun `omindexering` to both dictionaries after Nextcloud Memories review exposed a valid-term false positive. Sitevision's official Swedish help uses and defines “omindexering”. No release created.
 
 ## 2026-12-13
