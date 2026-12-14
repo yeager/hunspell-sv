@@ -1,5 +1,7 @@
 ## 2026-12-14
 
+- Add the approved Deepin Draw term `rityta` (canvas) with standard noun inflections to both Hunspell dictionaries. It is the high-confidence canonical equivalent in the Swedish FOSS term bank. No package release created.
+
 - Add `omdirigerings-URI` and its title-case display form `Omdirigerings-URI` to both dictionaries and the spelling regression list; established by Swedish Microsoft Learn OAuth documentation. No release created.
 - Add `pushavisering` and its regular forms, including `pushaviseringstjänst`, to both dictionaries and spelling regressions. Swedish usage was confirmed against Språkrådet guidance on `avisering` and Google Waze’s Swedish help using `pushaviseringar`. No release created.
 

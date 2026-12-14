@@ -299,3 +299,6 @@ mappansvarig
 mappmedlem
 mapphantering
 ärv
+
+# Deepin Draw; Swedish FOSS term bank maps canvas to rityta. The AEGY flags provide standard noun forms. Reviewed 2026-12-14.
+rityta
