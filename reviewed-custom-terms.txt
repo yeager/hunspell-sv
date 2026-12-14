@@ -288,3 +288,8 @@ pushaviseringstjänstens
 pushaviseringstjänster
 pushaviseringstjänsterna
 pushaviseringstjänsters
+
+# Established OAuth 2.0 term in Swedish Microsoft Learn documentation.
+# https://learn.microsoft.com/sv-se/entra/identity-platform/reply-url
+omdirigerings-URI
+Omdirigerings-URI
