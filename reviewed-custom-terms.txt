@@ -313,3 +313,14 @@ nothuvud
 nothuvudena
 notskaft
 spöknot
+
+# MuseScore Swedish handbook terms, verified against official Swedish handbook and glossary (2026-12-16).
+# https://musescore.org/sv/print/book/export/html/329209
+# https://musescore.org/sv/handbook/4/ordforklaringar
+ackolad
+notradstyp
+tabulaturnotradstyp
+voltor
+voltorna
+voltornas
+sticknot
