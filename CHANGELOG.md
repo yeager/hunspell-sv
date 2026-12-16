@@ -1,5 +1,7 @@
 ## 2026-12-16
 
+- Uppdatera 157 svenska fackord och sammansättningar med böjningsformer i båda ordlistorna. Se [granskningsunderlaget](docs/granskning-20261216.md).
+
 - Add the verified MuseScore terms `ackolad`, `notradstyp`, `tabulaturnotradstyp`, `sticknot`, `voltor`, and `voltorna` to the dictionaries. The Swedish MuseScore handbook uses these notation terms; update both dictionary counts. No package release created.
 
 - Add official MuseScore Swedish notation terms `spöknot`, `flertaktspaus`, `nothuvud`, `notskaft` and `dynamikmarkering` to the main dictionary with standard inflections; add the irregular plural `nothuvudena`, document the Swedish Handbook sources and update dictionary counts. No package release created.

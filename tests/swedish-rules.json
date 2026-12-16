@@ -2424,8 +2424,11 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärresursen",
-      "expected_accept": false,
-      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
+      "expected_accept": true,
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     },
     {
       "id": "T215",
@@ -2498,8 +2501,11 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresursen",
-      "expected_accept": true,
-      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
+      "expected_accept": false,
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     },
     {
       "id": "T222",
@@ -3131,32 +3137,44 @@
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresurser",
-      "expected_accept": true,
-      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
+      "expected_accept": false,
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     },
     {
       "id": "T283",
       "rule": "R01",
       "scope": "word",
       "text": "fjärresurser",
-      "expected_accept": false,
-      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
+      "expected_accept": true,
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     },
     {
       "id": "T284",
       "rule": "R01",
       "scope": "word",
       "text": "fjärrresurserna",
-      "expected_accept": true,
-      "basis": "Manuellt granskad giltig form i den etablerade familjen fjärrresurs."
+      "expected_accept": false,
+      "basis": "Fjärr och resurs ger två r vid ordledsgränsen enligt huvudregeln.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     },
     {
       "id": "T285",
       "rule": "R01",
       "scope": "word",
       "text": "fjärresurserna",
-      "expected_accept": false,
-      "basis": "Felaktig form; ska följa den etablerade stavningen fjärrresurs."
+      "expected_accept": true,
+      "basis": "Sammansättning av fjärr och resurs. Tre likadana konsonanter vid ordledsgränsen blir två.",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     }
   ]
 }

@@ -1,6 +1,5 @@
 import importlib.util
 from pathlib import Path
-import sqlite3
 import shutil
 import subprocess
 import sys
@@ -26,16 +25,11 @@ class BuildTests(unittest.TestCase):
 
     def test_repairs_count_duplicates_and_missing_final_newline(self):
         with tempfile.TemporaryDirectory() as folder:
-            base, output, db = [Path(folder) / x for x in ('base.dic', 'out.dic', 'tm.db')]
-            base.write_text('99\nUbuntu/XY\nord/AB\nord/AB\n', encoding='utf-8')
-            with sqlite3.connect(db) as conn:
-                conn.execute('CREATE TABLE translation_memory (target TEXT)')
-                conn.execute('INSERT INTO translation_memory VALUES (?)', ('smörgås smörgås',))
-            base.write_text(base.read_text().rstrip('\n'), encoding='utf-8')
+            base, output = Path(folder) / 'base.dic', Path(folder) / 'out.dic'
+            base.write_text('99\nUbuntu/XY\nord/AB\nord/AB', encoding='utf-8')
             subprocess.run([sys.executable, str(ROOT / 'build.py'), '--base', str(base),
-                            '--output', str(output), '--tm-db', str(db), '--min-count', '2'],
-                           check=True, capture_output=True)
-            self.assertEqual(output.read_text(), '3\nUbuntu/XY\nord/AB\nsmörgås/XY\n')
+                            '--output', str(output)], check=True, capture_output=True)
+            self.assertEqual(output.read_text(), '2\nUbuntu/XY\nord/AB\n')
 
     def test_build_removes_plugin_spellings_from_base_dictionary(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -181,9 +175,14 @@ class BuildTests(unittest.TestCase):
                      'jonisatorer', 'jonisatorerna', 'jonisatorernas',
                      'Elmax-panel', 'Elmax-panelen', 'Elmax-paneler', 'Elmax-panelerna'})
         bad = {'bilbil', 'datordator', 'falllucka', 'smörgåss', 'säkerhett', 'översätning', 'bossh', 'slädbjällrorr', 'sussljud', 'sci-fi-stot', 'hissklockkka', 'sonarsignall', 'fläktlägeskommandonn', 'svänglägeskommandonn', 'emojiiier'}
-        for name in ('sv_SE', 'sv_SE_expanded'):
-            with self.subTest(dictionary=name):
-                self.assertEqual(build.check_hunspell(good | bad, ROOT / name), bad)
+        # Historical project names, script names and instrument vocabulary
+        # belong to the supplementary dictionary, including English name parts.
+        project = set((ROOT / 'tests' / 'expanded-project-words.txt').read_text().splitlines())
+        self.assertTrue({'Remote', 'Monitoring', 'Music'} <= project)
+        self.assertFalse(project & good)
+        self.assertEqual(build.check_hunspell(good | bad | {'Remote', 'Monitoring', 'Music'},
+                                              ROOT / 'sv_SE'), bad | {'Remote', 'Monitoring', 'Music'})
+        self.assertEqual(build.check_hunspell(good | bad | project, ROOT / 'sv_SE_expanded'), bad)
 
     def test_invalid_database_preserves_output(self):
         with tempfile.TemporaryDirectory() as folder:

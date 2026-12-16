@@ -131,6 +131,110 @@
       "sources": [
         "https://frageladan.isof.se/faqs/31080"
       ]
+    },
+    {
+      "word": "fjärrresurs",
+      "replacement": "fjärresurs",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "fjärrresursen",
+      "replacement": "fjärresursen",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "fjärrresurser",
+      "replacement": "fjärresurser",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "fjärrresurserna",
+      "replacement": "fjärresurserna",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrregel",
+      "replacement": "dörregel",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrregels",
+      "replacement": "dörregels",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrregeln",
+      "replacement": "dörregeln",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrregelns",
+      "replacement": "dörregelns",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrreglar",
+      "replacement": "dörreglar",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrreglars",
+      "replacement": "dörreglars",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrreglarna",
+      "replacement": "dörreglarna",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "dörrreglarnas",
+      "replacement": "dörreglarnas",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
+    },
+    {
+      "word": "snabbblänk",
+      "replacement": "snabblänk",
+      "rule": "R01",
+      "sources": [
+        "https://frageladan.isof.se/faqs/31080"
+      ]
     }
   ]
 }
