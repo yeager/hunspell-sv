@@ -1,3 +1,7 @@
+## 2026-12-16
+
+- Add official MuseScore Swedish notation terms `spöknot`, `flertaktspaus`, `nothuvud`, `notskaft` and `dynamikmarkering` to the main dictionary with standard inflections; add the irregular plural `nothuvudena`, document the Swedish Handbook sources and update dictionary counts. No package release created.
+
 ## 2026-12-14
 
 - Add the approved Deepin Draw term `rityta` (canvas) with standard noun inflections to both Hunspell dictionaries. It is the high-confidence canonical equivalent in the Swedish FOSS term bank. No package release created.

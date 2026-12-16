@@ -302,3 +302,14 @@ mapphantering
 
 # Deepin Draw; Swedish FOSS term bank maps canvas to rityta. The AEGY flags provide standard noun forms. Reviewed 2026-12-14.
 rityta
+
+# MuseScore Swedish notation, verified in the official Handbook on 2026-12-16.
+# https://musescore.org/sv/handbook/4/ordforklaringar
+# https://musescore.org/sv/print/book/export/html/329209
+# https://musescore.org/sv/print/book/export/html/329586
+dynamikmarkering
+flertaktspaus
+nothuvud
+nothuvudena
+notskaft
+spöknot
