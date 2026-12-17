@@ -33,7 +33,7 @@ class ReviewedCompounds(unittest.TestCase):
     def test_december_17_inflections(self):
         forms = (ROOT / 'tests/reviewed-forms-20261217.txt').read_text(encoding='utf-8')
         accepted = set(forms.splitlines())
-        self.assertEqual(len(accepted), 619)
+        self.assertEqual(len(accepted), 682)
         self.assertNotRegex(forms, r'(.)\1\1')
         rejected = {'spektrogramet', 'skivningsprogramet', 'makrokommandoer',
                     'standardfelströmar', 'sidkartar', 'brusgrinder', 'spårvyar',

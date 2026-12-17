@@ -11,7 +11,7 @@ Underlaget är [granskningar i yeager/translations](https://github.com/yeager/tr
 | SuperTux | kodbidrag |
 | Veyon | datorvalspanel, nyckelbildsintervall, fokuspanel, standardfelström |
 
-Beläggen finns i respektive projekts reviewed-rows-all.json eller reviewed-rows.json, i SuperTux granskningsomgångar och i Keycloaks changed-units-review-20261216.json. En böjd form har i vissa fall förts tillbaka till grundform. Se [Språkrådets regel om tre lika konsonanter](https://frageladan.isof.se/faqs/31080). Testerna prövar 619 former och elva felstavningar i båda ordböckerna.
+Beläggen finns i respektive projekts reviewed-rows-all.json eller reviewed-rows.json, i SuperTux granskningsomgångar och i Keycloaks changed-units-review-20261216.json. En böjd form har i vissa fall förts tillbaka till grundform. Se [Språkrådets regel om tre lika konsonanter](https://frageladan.isof.se/faqs/31080). Testerna prövar 682 former och elva felstavningar i båda ordböckerna.
 
 ## Senare uppladdningar
 
@@ -37,3 +37,7 @@ I programmering heter det en makrofil och flera makrofiler. Testet avvisar plura
 * Domoticz har ikonstil, börvärdesmetod, enhetskod, kylgraddag och ikonbibliotek.
 * Pencil2D har ritytemarkör, nyckelbildruteposition, polylinje, polylinjeverktyg, visningsverktygsfält och fönsteropacitet.
 * Wiki.js har byteföljd, kodpunkt, modifierarsymbol, byteposition, mötestidsplanerare, styckeavskiljare och bokstavstal.
+
+## 0 A.D. och GNU Parted
+
+Den [avslutande genomgången](https://github.com/yeager/translations/tree/eca31f2bcc7caf3caf2f77c850f1e55537cb0a6f) gav nio uppslag och 63 former. Hinderöverlägg, räckviddsöverlägg, produktionskö, nomadläge, tornposition, bleckflöjt och snabbspara kommer från 0 A.D. Parted har också loopenhet, som böjs likadant som enhet. Parteds flagga för startbarhet ger startbar, startbart och startbara. Orden gruppkod, huskod och tvåfaktorskod har samma böjningsflaggor och källstöd som i huvudgrenen vid 64a1036. De förekommer en gång var i respektive ordbok.

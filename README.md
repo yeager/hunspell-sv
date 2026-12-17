@@ -49,8 +49,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 849 |
-| **Expanded entries** | 169 647 |
+| **Dictionary entries** | 281 857 |
+| **Expanded entries** | 169 656 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
@@ -58,7 +58,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
 | **Added proper nouns** | 335 curated software/brand/place names |
-| **Added custom terms** | 706 from review work |
+| **Added custom terms** | 444 distinct entries in reviewed-custom-terms.txt |
 | **Added compound morphemes** | 47 for better compound support |
 | **TM source** | 1 207 695 translation memory entries |
 | **License** | LGPL-3.0 |
@@ -165,9 +165,9 @@ individually checked against reliable Swedish sources and reviewed in context.
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281 849 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281 857 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,647 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,656 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow

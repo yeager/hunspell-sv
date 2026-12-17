@@ -445,7 +445,6 @@ tillkopplingsläge
 tillverkarkod
 tornfläkt
 tvåfaktorsautentiseringskod
-tvåfaktorskod
 utfil
 utgångsfas
 utsugsfläkt
@@ -527,8 +526,6 @@ avatartext
 avatartyp
 avslutskod
 begärandetext
-gruppkod
-huskod
 jokerteckenmask
 kodsignering
 makronamn
@@ -574,3 +571,22 @@ ritytemarkör
 startmur
 styckeavskiljare
 visningsverktygsfält
+
+# Domoticz localization review; spelling confirmed in Swedish product/support documentation (2026-12-17).
+# Gruppkod: Axema VAKA official Swedish documentation https://info.axema.se/man/vaka38/b60/sv/technical+documentation/manual/system/vaka/3.8/passagekontrol/gruppkod.htm
+gruppkod/ADHY
+# Tvåfaktorskod: Swedish support usage, https://www.dialova.com/sv/hjalp/tvaafaktorskod
+tvåfaktorskod/ADHY
+# Huskod: official Swedish Visonic X-10 manual https://docs.johnsoncontrols.com/visonic/api/khub/documents/B635eXeCT0RBdRvnLd9wGg/content
+huskod/ADHY
+
+# 0 A.D. och GNU Parted 2026-12-17
+bleckflöjt
+hinderöverlägg
+nomadläge
+produktionskö
+räckviddsöverlägg
+snabbspara
+startbar
+tornposition
+loopenhet

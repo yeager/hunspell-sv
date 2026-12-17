@@ -1,4 +1,4 @@
-281849
+281857
 omindexering/ADGvY
 CCD
 Celestrak
@@ -138257,7 +138257,7 @@ loop/ADGY
 loopade
 loopande
 looparna
-loopenhet
+loopenhet/ADH
 looping/ADGY
 loopinstruktion
 loopmål
@@ -281687,7 +281687,7 @@ hörnpunktsgrupp/ADH
 röstassistentenhet/ADH
 händelsekod/ADH
 förslagsnot/ADH
-tvåfaktorskod/ADH
+tvåfaktorskod/ADHY
 låsenhet/ADH
 tvåfaktorsautentiseringskod/ADH
 reläkanal/ADH
@@ -281812,8 +281812,8 @@ avatartext/ADH
 avatartyp/ADH
 avslutskod/ADH
 begärandetext/ADH
-gruppkod/ADH
-huskod/ADH
+gruppkod/ADHY
+huskod/ADHY
 jokerteckenmask/ADH
 kodsignering/ADG
 makronamn/ABD
@@ -281848,3 +281848,11 @@ polylinjeverktyg/ABD
 visningsverktygsfält/ABD
 bokstavstal/ABD
 fönsteropacitet/AD
+hinderöverlägg/ABD
+räckviddsöverlägg/ABD
+produktionskö/AEH
+nomadläge/ACEF
+tornposition/ADH
+bleckflöjt/ADH
+snabbspara/AmNP
+startbar/O

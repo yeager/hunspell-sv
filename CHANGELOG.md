@@ -1,6 +1,8 @@
 ## 2026-12-17
 
-- Lägg till 86 uppslagsord och kontrollera 619 former i båda ordböckerna. Se [beläggen](docs/granskning-20261217.md).
+- Lägg till 95 uppslagsord och kontrollera 682 former i båda ordböckerna. Se [beläggen](docs/granskning-20261217.md).
+
+- Add the verified Swedish terms gruppkod, huskod and tvåfaktorskod with noun inflections to both dictionaries after Domoticz review exposed false positives. Usage was checked against Swedish product/support documentation, including the official Visonic X-10 manual. No package release created.
 
 ## 2026-12-16
 
