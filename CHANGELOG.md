@@ -1,3 +1,7 @@
+## 2026-12-17
+
+- Lägg till 86 uppslagsord och kontrollera 619 former i båda ordböckerna. Se [beläggen](docs/granskning-20261217.md).
+
 ## 2026-12-16
 
 - Uppdatera 157 svenska fackord och sammansättningar med böjningsformer i båda ordlistorna. Se [granskningsunderlaget](docs/granskning-20261216.md).

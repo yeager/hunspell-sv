@@ -29,3 +29,15 @@ class ReviewedCompounds(unittest.TestCase):
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(accepted | rejected, ROOT / name), rejected)
+
+    def test_december_17_inflections(self):
+        forms = (ROOT / 'tests/reviewed-forms-20261217.txt').read_text(encoding='utf-8')
+        accepted = set(forms.splitlines())
+        self.assertEqual(len(accepted), 619)
+        self.assertNotRegex(forms, r'(.)\1\1')
+        rejected = {'spektrogramet', 'skivningsprogramet', 'makrokommandoer',
+                    'standardfelströmar', 'sidkartar', 'brusgrinder', 'spårvyar',
+                    'avklingningsfaktorar', 'makrofilller', 'makrofilar', 'makrofilarna'}
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(accepted | rejected, ROOT / name), rejected)
