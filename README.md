@@ -6,9 +6,39 @@ hunspell-sv är en modern svensk ordlista för Hunspell. Den bygger på SFOL och
 kompletteras med SALDO, Folkets lexikon, SAOL, etablerad IT-terminologi och
 manuellt granskade svenska FOSS-översättningar.
 
-### Installera
+## [Utgåva 2026.12.17](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.17) · 17 december 2026
 
-### Python / PyPI
+Huvudordlistan innehåller **281 857 uppslag**. Den kompletterande ordlistan
+har **169 656 uppslag** och egna böjningsregler. Ordlistorna överlappar.
+Ett uppslag kan ge flera ordformer.
+
+[Granskningen den 17 december](docs/granskning-20261217.md) omfattar
+95 uppslag och [682 testade ordformer](tests/reviewed-forms-20261217.txt).
+Exempel från 0 A.D. och GNU Parted är *produktionsköer*, *loopenheten*
+och *startbara*.
+
+När tre lika konsonanter möts i en sammansättning skriver man normalt två,
+som i *dörregel* och *snabblänk*. Se [Språkrådets svar](https://frageladan.isof.se/faqs/31080)
+och [projektets språkpolicy](docs/sprakpolicy.md).
+
+### Installation och stavningsprov
+
+Med [Debianförrådet](https://github.com/yeager/debian-repo) aktiverat kör du
+`sudo apt install hunspell-sv`. På Fedora 44 använder du
+[RPM-förrådet](https://github.com/yeager/rpm-repo) och `sudo dnf install hunspell-sv`.
+
+Systempaketen installerar huvudordlistan i `/usr/share/hunspell/`.
+Den kompletterande ordlistan finns i `/usr/share/doc/hunspell-sv/examples/`.
+Använd den `.aff`-fil som hör till respektive `.dic`-fil.
+
+Kör följande i projektkatalogen med Hunspell installerat.
+Bara den avsiktliga felstavningen `snabbblänk` ska skrivas ut.
+
+```bash
+printf '%s\n' produktionsköer loopenheten startbara snabblänk snabbblänk | hunspell -p /dev/null -d ./sv_SE -l
+```
+
+### Python och PyPI
 
 Installera ordlistans filer med pip:
 
@@ -20,14 +50,6 @@ Filerna placeras under Python-miljöns `share/hunspell`-katalog. Distribuera
 dem från systemets paket eller kopiera `sv_SE.dic` och `sv_SE.aff` till
 Hunspells systemkatalog när systeminstallation önskas. Paketet innehåller också
 `sv_SE_expanded` som ett separat, kompletterande lexikon.
-
-```bash
-# Linux
-sudo cp sv_SE.dic sv_SE.aff /usr/share/hunspell/
-
-# macOS med Homebrew
-cp sv_SE.dic sv_SE.aff /opt/homebrew/share/hunspell/
-```
 
 ### Använd vid översättningsgranskning
 
@@ -60,7 +82,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added proper nouns** | 335 curated software/brand/place names |
 | **Added custom terms** | 444 distinct entries in reviewed-custom-terms.txt |
 | **Added compound morphemes** | 47 for better compound support |
-| **TM source** | 1 207 695 translation memory entries |
+| **TM source** | [Reviewed translations](https://github.com/yeager/translations) |
 | **License** | LGPL-3.0 |
 
 ## Sources
@@ -71,13 +93,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 - **[Folkets Lexikon](https://folkets-lexikon.csc.kth.se/)** — Swedish-English dictionary from KTH
 - **[Datatermgruppen](https://www.datatermgruppen.se/)** — Official Swedish IT terminology
 - **[SAOL 15](https://svenska.se/)** — Latest edition of the Swedish Academy's dictionary
-- **Translation Memory** — 1 207 695 entries from professional Swedish translations across:
-  - GNOME, KDE, LibreOffice, Mozilla
-  - Ubuntu, Fedora, Debian
-  - Weblate, Transifex, Crowdin
-  - Blender, Inkscape, QGIS, Stellarium, ScummVM
-  - 3 299 open source projects total
-  - Full TM available: [yeager/swedish-tm](https://github.com/yeager/swedish-tm)
+- **[Swedish TM](https://github.com/yeager/swedish-tm)** — source texts and Swedish translations used to check candidate words in context.
 
 ## What's different from the standard sv_SE?
 
@@ -121,7 +137,7 @@ sudo cp sv_SE.dic sv_SE.aff /usr/share/hunspell/
 cp sv_SE.dic sv_SE.aff /opt/homebrew/share/hunspell/
 ```
 
-### macOS (system-wide)
+### macOS (current user)
 ```bash
 mkdir -p ~/Library/Spelling
 cp sv_SE.dic sv_SE.aff ~/Library/Spelling/
@@ -158,7 +174,7 @@ frequency is not evidence that a spelling is correct. Additions must be
 individually checked against reliable Swedish sources and reviewed in context.
 
 ### Build requirements
-- Python 3.8+ (standard library only)
+- Python 3.9+ (standard library only)
 - Hunspell for spelling checks
 
 ## Dictionary files
@@ -167,7 +183,7 @@ individually checked against reliable Swedish sources and reviewed in context.
 |------|-------------|
 | `sv_SE.dic` | Main dictionary (281 857 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169,656 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169 656 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow
@@ -208,8 +224,8 @@ The best way to contribute:
 
 ## Related projects
 
-- **[swedish-tm](https://github.com/yeager/swedish-tm)** — 777K Swedish translation pairs (TMX + PO)
-- **[swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology)** — 326K curated Swedish terms
+- **[swedish-tm](https://github.com/yeager/swedish-tm)** — Swedish translation memories in TMX and PO
+- **[swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology)** — Swedish term pairs and project glossaries
 - **[TR Quality Dashboard](https://danielnylander.se/sv-quality/)** — Live translation quality metrics
 
 ## License
