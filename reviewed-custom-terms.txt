@@ -330,3 +330,5 @@ sticknot
 gruppkod/ADHY
 # Tvåfaktorskod: Swedish support usage, https://www.dialova.com/sv/hjalp/tvaafaktorskod
 tvåfaktorskod/ADHY
+# Huskod: official Swedish Visonic X-10 manual https://docs.johnsoncontrols.com/visonic/api/khub/documents/B635eXeCT0RBdRvnLd9wGg/content
+huskod/ADHY

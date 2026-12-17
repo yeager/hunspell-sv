@@ -1,6 +1,6 @@
 ## 2026-12-17
 
-- Add the verified Swedish terms gruppkod and tvåfaktorskod with noun inflections to both dictionaries after Domoticz review exposed false positives. Usage was checked against Swedish product/support documentation. No package release created.
+- Add the verified Swedish terms gruppkod, huskod and tvåfaktorskod with noun inflections to both dictionaries after Domoticz review exposed false positives. Usage was checked against Swedish product/support documentation, including the official Visonic X-10 manual. No package release created.
 
 ## 2026-12-16
 
