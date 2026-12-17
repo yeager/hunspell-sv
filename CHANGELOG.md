@@ -1,3 +1,7 @@
+## 2026-12-17
+
+- Add the verified Swedish terms gruppkod and tvåfaktorskod with noun inflections to both dictionaries after Domoticz review exposed false positives. Usage was checked against Swedish product/support documentation. No package release created.
+
 ## 2026-12-16
 
 - Add the verified MuseScore terms `ackolad`, `notradstyp`, `tabulaturnotradstyp`, `sticknot`, `voltor`, and `voltorna` to the dictionaries. The Swedish MuseScore handbook uses these notation terms; update both dictionary counts. No package release created.
