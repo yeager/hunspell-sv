@@ -590,3 +590,7 @@ snabbspara
 startbar
 tornposition
 loopenhet
+
+# Scribus PDF annotation term, verified against API-read-back review on 2026-12-19
+# https://github.com/yeager/translations/blob/main/Transifex/2026-12-17/scribus/line-review-7651-7700.json
+PDF-annoteringsramar
