@@ -324,6 +324,8 @@
 
 ## Unreleased
 
+- Add `spektrogram` to the main dictionary with its reviewed inflections; it is a standard Swedish technical noun documented in [Bonniers svenska ordbok](https://www.synonymer.se/sv-syn/spektrogram).
+
 - Preserve the established `fjärrresurs` word family and remove the false-positive corrections that changed it to `fjärresurs`.
 
 - Add nine reviewed Swedish audio terms missing from Hunspell after line-by-line LMMS review: `allpassfilter`, `ljudpatchar`, `loopläge`, `multibandskompression`, `multibandskompressor`, `tonhöjdsförskjutare`, `vågtabellssynt`, `vågformning` and `ingångsbrus`. Sources include NE, NCH Swedish manuals, Studiefrämjandet, Chalmers, the reviewed Swedish FOSS terminology bank/TM and Swedish technical audio material. Refresh dictionary counts and spelling regression data.
