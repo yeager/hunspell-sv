@@ -1,3 +1,10 @@
+hunspell-sv (3:2026.12.19-1) unstable; urgency=medium
+
+  * Add the verified Swedish compound tabellvy to both dictionaries.
+  * Add a regression test and update dictionary counts and release metadata.
+
+ -- Daniel Nylander <daniel@danielnylander.se>  Sat, 19 Dec 2026 14:14:00 +0100
+
 hunspell-sv (3:2026.12.17-1) unstable; urgency=medium
 
   * Fler svenska ord och böjningsformer för programöversättning. Regressionstester kontrollerar stavning och sammansättningar.

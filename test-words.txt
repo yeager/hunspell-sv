@@ -2511,3 +2511,6 @@ pushaviseringstjänster
 pushaviseringstjänsterna
 pushaviseringstjänsters
 Omdirigerings-URI
+
+# Verified Nextcloud Polls compound: Table view.
+tabellvy

@@ -1,3 +1,7 @@
+## 2026-12-19
+
+- Lägg till den korrekta sammansättningen `tabellvy` i båda ordlistorna och i stavningsregressionen efter Nextcloud Polls-granskning. Belägg och bedömning finns i [termgranskningen](docs/term-review-tabellvy-2026-12-19.md).
+
 ## 2026-12-17
 
 - Lägg till 95 uppslagsord och kontrollera 682 former i båda ordböckerna. Se [beläggen](docs/granskning-20261217.md).

@@ -6,10 +6,10 @@ hunspell-sv är en modern svensk ordlista för Hunspell. Den bygger på SFOL och
 kompletteras med SALDO, Folkets lexikon, SAOL, etablerad IT-terminologi och
 manuellt granskade svenska FOSS-översättningar.
 
-## [Utgåva 2026.12.17](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.17) · 17 december 2026
+## [Utgåva 2026.12.19](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.19) · 19 december 2026
 
-Huvudordlistan innehåller **281 857 uppslag**. Den kompletterande ordlistan
-har **169 656 uppslag** och egna böjningsregler. Ordlistorna överlappar.
+Huvudordlistan innehåller **281 860 uppslag**. Den kompletterande ordlistan
+har **169 657 uppslag** och egna böjningsregler. Ordlistorna överlappar.
 Ett uppslag kan ge flera ordformer.
 
 [Granskningen den 17 december](docs/granskning-20261217.md) omfattar
@@ -71,8 +71,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 857 |
-| **Expanded entries** | 169 656 |
+| **Dictionary entries** | 281 860 |
+| **Expanded entries** | 169 657 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
