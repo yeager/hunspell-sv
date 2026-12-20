@@ -24,9 +24,10 @@ class LanguagePolicyTests(unittest.TestCase):
                         ['https://example.org/?source=https://isof.se'],
                         ['https://www.isof.se/']):
             with self.subTest(sources=sources):
-                self.catalogue['rules'][0]['sources'] = sources
+                catalogue = json.loads((ROOT / 'docs/swedish-rules.json').read_text())
+                catalogue['rules'][0]['sources'] = sources
                 with self.assertRaisesRegex(ValueError, 'primary source'):
-                    policy.validate(self.catalogue, [])
+                    policy.validate(catalogue, [])
 
     def test_context_rule_cannot_become_a_word_correction_or_test(self):
         rule = next(r for r in self.catalogue['rules'] if r['id'] == 'R25')
