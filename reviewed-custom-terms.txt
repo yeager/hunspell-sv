@@ -710,3 +710,10 @@ toonaträd
 ökedjor
 murdemonstration
 sudansk
+
+# Verified 0 A.D. terminology, 2026-12-22
+sandlådesscenario
+nildeltat
+mustangplan
+delianska
+nekropolis

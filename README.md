@@ -75,8 +75,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 945 |
-| **Expanded entries** | 169 745 |
+| **Dictionary entries** | 281 950 |
+| **Expanded entries** | 169 750 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
@@ -84,7 +84,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
 | **Added proper nouns** | 335 curated software/brand/place names |
-| **Added custom terms** | 523 distinct |
+| **Added custom terms** | 528 distinct |
 | **Added compound morphemes** | 47 for better compound support |
 | **TM source** | [Reviewed translations](https://github.com/yeager/translations) |
 | **License** | LGPL-3.0 |
