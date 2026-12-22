@@ -678,3 +678,25 @@ bojerna
 dakierna
 kappadokierna
 pärlbankar
+
+# Verified 0 A.D. terminology, 2026-12-22
+dodekaneserna
+atbarafloden
+dardanellerna
+hellesponten
+elefantine
+guadalquivirfloden
+guadalquivirs
+pontinska
+zagrosbergens
+hyrkaniska
+meroës
+tiberns
+vulkankonen
+välförsvarade
+skogsklädda
+monsunsäsongen
+öfästningen
+italiska
+kushiter
+latinernas
