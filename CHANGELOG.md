@@ -798,3 +798,8 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 - Add `Messiermaraton`, `månskala`, and `talmotor` to both dictionaries. The first is used by Swedish amateur astronomy organizations; the latter two close Hunspell gaps for terms already approved in the reviewed Stellarium terminology glossary. No package release created.
 
 - Add `totalsträckskryptering` and its standard noun/adjective forms to both dictionaries after reviewing OpenCloud end-to-end encryption strings. The term is defined by MSB’s Termbank for Information Security. No package release created.
+
+## 2026-12-23
+
+- Add the established Swedish PCB term `lödö` and the singular, plural and compound forms used in LibrePCB after checking the technical usage in Elektronik i Norden. Add regression coverage to both dictionaries. Source: https://www.elinor.se/guide-for-hogkvalitativ-monsterkortskonstruktion.html.
+- Add `oansluten` and its neuter and plural forms after confirming technical Swedish usage in Atlas Copco documentation: https://www.atlascopco.com/content/dam/pim/itba/atlas-copco/technical-documents/45/ST4_BASERESOURCE_22933251723.pdf#page=157.

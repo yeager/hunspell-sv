@@ -745,3 +745,19 @@ konsoliderare
 taxiark
 kuvare
 hälsoregenereringstakt
+
+# LibrePCB Swedish PCB term “lödö” and verified inflections, 2026-12-23
+# Source: https://www.elinor.se/guide-for-hogkvalitativ-monsterkortskonstruktion.html
+lödö
+lödön
+lödöar
+lödöarna
+lödöfunktion
+lödöfunktionen
+lödöfunktioner
+lödöfunktionerna
+
+# Valid technical adjective “oansluten” and inflections, verified in Atlas Copco Swedish installation documentation, 2026-12-23
+oansluten
+oanslutet
+oanslutna
