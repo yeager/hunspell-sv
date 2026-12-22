@@ -638,3 +638,12 @@ britanner
 iberer
 byfasen
 landhandlare
+
+# Verified 0 A.D. terminology, 2026-12-22
+mästaryxbärare
+stockrammare
+ifikratiska
+hoplittradition
+palissadmurar
+köorder
+trämur

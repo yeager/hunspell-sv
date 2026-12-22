@@ -1,6 +1,6 @@
 ## 2026-12-22
 
-- Lägg till nio verifierade former från 0 A.D.-granskningen i båda ordlistorna. Lägg till stavningsregressioner och uppdatera uppslagsantal.
+- Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.
 
 ## 2026-12-19
 
