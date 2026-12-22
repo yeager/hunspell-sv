@@ -647,3 +647,20 @@ hoplittradition
 palissadmurar
 köorder
 trämur
+
+# Verified 0 A.D. terminology, 2026-12-22
+erövringsbar
+erövringsbara
+faraonkulten
+savannbiom
+spartiater
+syntagma
+serapiskulten
+aurabonus
+elithelare
+hackverktyg
+hjorddjur
+landhandel
+ramningsattack
+baobabträd
+helare

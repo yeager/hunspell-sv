@@ -1,6 +1,7 @@
 ## 2026-12-22
 
 - Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.
+- Komplettera huvudordlistan med tretton verifierade 0 A.D.-termer och den utökade ordlistan med ytterligare två redan etablerade former (`baobabträd`, `helare`). Lägg till regressioner.
 
 ## 2026-12-19
 
