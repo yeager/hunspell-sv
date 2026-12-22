@@ -2679,3 +2679,12 @@ lödöfunktionerna
 oansluten
 oanslutet
 oanslutna
+
+# LibrePCB Swedish PCB term “lödyta” and verified inflections, 2026-12-23
+# Source: https://kth.diva-portal.org/smash/get/diva2:744923/FULLTEXT01.pdf#page=18
+lödyta
+lödytan
+lödytor
+lödytorna
+lödytas
+lödytors

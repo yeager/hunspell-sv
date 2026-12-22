@@ -801,5 +801,7 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## 2026-12-23
 
+- Add `lödyta` and its definite, plural, and genitive forms to both Swedish dictionaries after LibrePCB review exposed the gap. A Swedish KTH electronics thesis uses “lödytor” for solder pads on circuit boards. Add spelling regression coverage. Source: https://kth.diva-portal.org/smash/get/diva2:744923/FULLTEXT01.pdf#page=18. No package release created today.
+
 - Add the established Swedish PCB term `lödö` and the singular, plural and compound forms used in LibrePCB after checking the technical usage in Elektronik i Norden. Add regression coverage to both dictionaries. Source: https://www.elinor.se/guide-for-hogkvalitativ-monsterkortskonstruktion.html.
 - Add `oansluten` and its neuter and plural forms after confirming technical Swedish usage in Atlas Copco documentation: https://www.atlascopco.com/content/dam/pim/itba/atlas-copco/technical-documents/45/ST4_BASERESOURCE_22933251723.pdf#page=157.
