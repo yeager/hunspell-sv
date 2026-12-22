@@ -16,6 +16,8 @@ svenska folk- och geografiska namnformer.
   nationaliteten](https://www.marxists.org/svenska/mao/valda_verk/vv2/VV2_art23_kinesiska_revolutionen.htm).
 - `baobabträd`: behåll rotordet och ge det samma neutrumsväxlingar som `träd`,
   så att bland annat `baobabträden` godkänns.
+- `hellenisering`: ett korrekt verbalsubstantiv till `hellenisera`, belagt i
+  [SAOB:s uppslagsord Hellenisera](https://www.saob.se/artikel/?unik=H_0593-0160.WD0l).
 
 `Moerissjön` fanns redan i huvudordlistan. `torreaner` förekommer som ett
 egennamnshärlett folkord i spelet men läggs inte till utan tydligare svenskt

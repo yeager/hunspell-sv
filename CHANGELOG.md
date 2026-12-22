@@ -1,6 +1,6 @@
 ## 2026-12-22
 
-- Lägg till källbelagda 0 A.D.-former (`fokéer`, `syrakusaner`, `Tarimbäckenet`, `Yangtzefloden`, `Zagrosbergen`, `Hanfolket`) och komplettera neutrumsväxlingarna för `baobabträd`. Belägg i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md); uppdatera stavningsregressioner och uppslagsantal.
+- Lägg till källbelagda 0 A.D.-former (`fokéer`, `syrakusaner`, `Tarimbäckenet`, `Yangtzefloden`, `Zagrosbergen`, `Hanfolket`) och komplettera neutrumsväxlingarna för `baobabträd` samt `hellenisering`. Belägg i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md); uppdatera stavningsregressioner och uppslagsantal.
 
 - Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.
 - Komplettera ordlistorna med verifierade 0 A.D.-termer och former från batcherna 3601–4400, däribland `ramningsattack`, `savannbiom`, `baobabträd`, `helare`, `orankad`/`orankade` och `avskiljbarhet`. Lägg till stavningsregressioner.
