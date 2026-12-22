@@ -1,7 +1,7 @@
 ## 2026-12-22
 
 - Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.
-- Komplettera ordlistorna med verifierade 0 A.D.-termer och former från batcherna 3601–3800, däribland `ramningsattack`, `savannbiom`, `baobabträd`, `helare` och `orankad`/`orankade`. Lägg till regressioner.
+- Komplettera ordlistorna med verifierade 0 A.D.-termer och former från batcherna 3601–3900, däribland `ramningsattack`, `savannbiom`, `baobabträd`, `helare`, `orankad`/`orankade` och `avskiljbarhet`. Lägg till stavningsregressioner.
 
 ## 2026-12-19
 

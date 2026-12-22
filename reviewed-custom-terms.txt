@@ -668,3 +668,13 @@ helare
 # Verified 0 A.D. terminology, 2026-12-22
 orankad
 orankade
+
+# Verified 0 A.D. terminology, 2026-12-22
+avskiljbarhet
+slumpfröna
+kantabriska
+dilmun-civilisationen
+bojerna
+dakierna
+kappadokierna
+pärlbankar
