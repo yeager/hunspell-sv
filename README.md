@@ -183,7 +183,7 @@ individually checked against reliable Swedish sources and reviewed in context.
 |------|-------------|
 | `sv_SE.dic` | Main dictionary (281 880 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169 676 entries entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169 676 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow
