@@ -664,3 +664,7 @@ landhandel
 ramningsattack
 baobabträd
 helare
+
+# Verified 0 A.D. terminology, 2026-12-22
+orankad
+orankade
