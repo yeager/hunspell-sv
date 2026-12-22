@@ -717,3 +717,18 @@ nildeltat
 mustangplan
 delianska
 nekropolis
+
+# Verified 0 A.D. terminology, 2026-12-22
+ibererna
+kartagernas
+kushiterna
+kushiternas
+mauryerna
+akemenider
+akemeniderna
+seleukider
+seleukiderna
+ptolemaierna
+siwa-oasen
+modutvecklare
+iberien
