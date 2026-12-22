@@ -2514,3 +2514,10 @@ Omdirigerings-URI
 
 # Verified Nextcloud Polls compound: Table view.
 tabellvy
+
+Arpitanska
+arpitanska
+Asturiska
+asturiska
+Occitanska
+occitanska

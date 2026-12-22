@@ -598,3 +598,14 @@ PDF-annoteringsramar
 # Swedish language name, verified in Finto YSO on 2026-12-19
 # https://finto.fi/yso/en/index/U?clang=sv
 Udmurtiska
+
+# Swedish name for the Arpitan/Franco-Provençal language, verified in Finto YSO
+# https://vanha.finto.fi/yso/en/page/p29186
+Arpitanska
+# Swedish language names, verified in NE.
+# https://www.ne.se/uppslagsverk/skola/avancerad/asturiska
+# https://www.ne.se/uppslagsverk/skola/avancerad/occitanska
+asturiska
+Asturiska
+occitanska
+Occitanska
