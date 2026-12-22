@@ -1,3 +1,7 @@
+## 2026-12-22
+
+- Lägg till nio verifierade former från 0 A.D.-granskningen i båda ordlistorna. Lägg till stavningsregressioner och uppdatera uppslagsantal.
+
 ## 2026-12-19
 
 - Lägg till den korrekta sammansättningen `tabellvy` i båda ordlistorna och i stavningsregressionen efter Nextcloud Polls-granskning. Belägg och bedömning finns i [termgranskningen](docs/term-review-tabellvy-2026-12-19.md).

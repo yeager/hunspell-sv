@@ -1,3 +1,10 @@
+hunspell-sv (3:2026.12.22-1) unstable; urgency=medium
+
+  * Add verified Swedish 0 A.D. names, inflections and game terms to both dictionaries.
+  * Update spelling regressions and dictionary counts.
+
+ -- Daniel Nylander <daniel@danielnylander.se>  Tue, 22 Dec 2026 12:00:00 +0100
+
 hunspell-sv (3:2026.12.19-1) unstable; urgency=medium
 
   * Add the verified Swedish compound tabellvy to both dictionaries.

@@ -625,3 +625,16 @@ storstadsfasen
 Storstadsfasen
 mästararmborstskyttar
 Mästararmborstskyttar
+
+# 0 A.D. biome wording; NE defines biom as a biotic region and uses plural “biom”.
+biom
+britannerna
+karthagernas
+karthagiskt
+mästarspjutmän
+
+# Verified 0 A.D. names and inflections from the reviewed FOSS terminology glossary.
+britanner
+iberer
+byfasen
+landhandlare

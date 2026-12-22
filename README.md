@@ -6,10 +6,14 @@ hunspell-sv är en modern svensk ordlista för Hunspell. Den bygger på SFOL och
 kompletteras med SALDO, Folkets lexikon, SAOL, etablerad IT-terminologi och
 manuellt granskade svenska FOSS-översättningar.
 
+## [Utgåva 2026.12.22](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.22) · 22 december 2026
+
+Efter 0 A.D.-granskningen lades `biom`, `britanner`, `britannerna`, `iberer`, `byfasen`, `landhandlare`, `karthagernas`, `karthagiskt` och `mästarspjutmän` till i båda ordlistorna. `biom` och dess plural beläggs av NE; övriga former kontrollerades mot den granskade 0 A.D.-terminologin.
+
 ## [Utgåva 2026.12.19](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.19) · 19 december 2026
 
-Huvudordlistan innehåller **281 860 uppslag**. Den kompletterande ordlistan
-har **169 657 uppslag** och egna böjningsregler. Ordlistorna överlappar.
+Huvudordlistan innehåller **281 889 uppslag**. Den kompletterande ordlistan
+har **169 685 uppslag** och egna böjningsregler. Ordlistorna överlappar.
 Ett uppslag kan ge flera ordformer.
 
 [Granskningen den 17 december](docs/granskning-20261217.md) omfattar
@@ -71,8 +75,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 860 |
-| **Expanded entries** | 169 657 |
+| **Dictionary entries** | 281 889 |
+| **Expanded entries** | 169 685 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
@@ -80,7 +84,7 @@ Modern Swedish dictionary for Hunspell spell checking.
 | **Added Datatermgruppen** | 50 IT/tech terms |
 | **Added SAOL 15** | 43 new words (2026) |
 | **Added proper nouns** | 335 curated software/brand/place names |
-| **Added custom terms** | 465 distinct entries in reviewed-custom-terms.txt |
+| **Added custom terms** | 474 distinct entries in reviewed-custom-terms.txt |
 | **Added compound morphemes** | 47 for better compound support |
 | **TM source** | [Reviewed translations](https://github.com/yeager/translations) |
 | **License** | LGPL-3.0 |
@@ -181,9 +185,9 @@ individually checked against reliable Swedish sources and reviewed in context.
 
 | File | Description |
 |------|-------------|
-| `sv_SE.dic` | Main dictionary (281 880 entries with affix flags) |
+| `sv_SE.dic` | Main dictionary (281 889 entries with affix flags) |
 | `sv_SE.aff` | Affix rules file |
-| `sv_SE_expanded.dic` | Historical supplementary dictionary (169 676 entries; still contains affix flags) |
+| `sv_SE_expanded.dic` | Historical supplementary dictionary (169 685 entries; still contains affix flags) |
 | `sv_SE_expanded.aff` | Affix and compound rules for the supplementary dictionary |
 
 ## Review workflow
