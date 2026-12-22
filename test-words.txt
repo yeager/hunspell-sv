@@ -2636,3 +2636,5 @@ ptolemaierna
 siwa-oasen
 modutvecklare
 iberien
+fokéer
+syrakusaner
