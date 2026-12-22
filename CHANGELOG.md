@@ -1,5 +1,7 @@
 ## 2026-12-22
 
+- Lägg till den svenska historiska titeln `taxiark`, agentbildningen `kuvare`, sammansättningen `hälsoregenereringstakt`, `skärmytslare`, `konsoliderare` och centuria-böjningarna efter 0 A.D.-granskning. Belägg finns i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md). Ingen ny release.
+
 - Lägg till källbelagda 0 A.D.-former (`fokéer`, `syrakusaner`, `Tarimbäckenet`, `Yangtzefloden`, `Zagrosbergen`, `Hanfolket`) och komplettera neutrumsväxlingarna för `baobabträd` samt `hellenisering`. Belägg i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md); uppdatera stavningsregressioner och uppslagsantal.
 
 - Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.

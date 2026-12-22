@@ -732,3 +732,16 @@ ptolemaierna
 siwa-oasen
 modutvecklare
 iberien
+
+# Verified 0 A.D. terminology, 2026-12-22
+centuria
+centurian
+centurior
+centuriorna
+centurias
+centuriornas
+skärmytslare
+konsoliderare
+taxiark
+kuvare
+hälsoregenereringstakt
