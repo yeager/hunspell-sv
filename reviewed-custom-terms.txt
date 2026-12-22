@@ -609,3 +609,19 @@ asturiska
 Asturiska
 occitanska
 Occitanska
+# Verified 0 A.D. game terminology and forms; source: Swedish FOSS termbank.
+# https://github.com/yeager/swedish-foss-terminology/blob/main/termbank-flat.csv
+katafalkbonusar
+Katafalkbonusar
+KATAFALKBONUSAR
+pilskepp
+Pilskepp
+PILSKEPP
+ramningsskepp
+Ramningsskepp
+stadsfasen
+Stadsfasen
+storstadsfasen
+Storstadsfasen
+mästararmborstskyttar
+Mästararmborstskyttar
