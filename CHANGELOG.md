@@ -1,3 +1,7 @@
+## 2026-12-23
+
+- Add reviewed LibrePCB terms and forms for `via` and `tessellera` to both dictionaries and spelling regressions. Correct the LibrePCB Swedish translation `Tesselera` to `Tessellera`. Evidence: [terminology review](docs/term-review-librepcb-2026-12-23.md). No package release created.
+
 ## 2026-12-22
 
 - Lägg till den svenska historiska titeln `taxiark`, agentbildningen `kuvare`, sammansättningen `hälsoregenereringstakt`, `skärmytslare`, `konsoliderare` och centuria-böjningarna efter 0 A.D.-granskning. Belägg finns i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md). Ingen ny release.

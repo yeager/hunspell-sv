@@ -18,6 +18,14 @@ class ReviewedCompounds(unittest.TestCase):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(accepted | rejected, ROOT / name), rejected)
 
+
+    def test_librepcb_via_and_tessellation_terms(self):
+        accepted = set((ROOT / 'tests' / 'reviewed-forms-20261223-librepcb.txt').read_text(encoding='utf-8').splitlines())
+        self.assertEqual(len(accepted), 15)
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(accepted, ROOT / name), set())
+
     def test_compound_boundaries(self):
         accepted = {'fjärresurs', 'fjärresursen', 'fjärresurser', 'fjärresurserna',
                     'dörregel', 'dörregeln', 'dörreglar', 'dörreglarnas'}
