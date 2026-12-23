@@ -807,3 +807,5 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 - Add the established Swedish PCB term `lödö` and the singular, plural and compound forms used in LibrePCB after checking the technical usage in Elektronik i Norden. Add regression coverage to both dictionaries. Source: https://www.elinor.se/guide-for-hogkvalitativ-monsterkortskonstruktion.html.
 - Add `oansluten` and its neuter and plural forms after confirming technical Swedish usage in Atlas Copco documentation: https://www.atlascopco.com/content/dam/pim/itba/atlas-copco/technical-documents/45/ST4_BASERESOURCE_22933251723.pdf#page=157.
+
+- Add `rastermått` and its definite and genitive forms after LibrePCB review exposed a valid Swedish electronics term missing from both dictionaries. The term is used for component spacing in Swedish product and electronics material. No package release created today.
