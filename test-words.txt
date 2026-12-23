@@ -2688,3 +2688,18 @@ lödytor
 lödytorna
 lödytas
 lödytors
+
+# LibrePCB PCB terms “lödmask” and “viahål” and verified inflections, 2026-12-23
+# Source: https://www.svenskelektronik.se/wp-content/uploads/2024/11/handbok_2.0_webbversion.pdf#page=43
+lödmask
+lödmasken
+lödmasker
+lödmaskerna
+lödmaskens
+lödmaskers
+lödmaskernas
+viahål
+viahålet
+viahålen
+viahåls
+viahålens

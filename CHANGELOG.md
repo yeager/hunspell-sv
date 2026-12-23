@@ -801,6 +801,8 @@ The catalogue is a curated regression source, not a complete Swedish grammar.
 
 ## 2026-12-23
 
+- Add `lödmask` and `viahål` with definite, plural, and genitive forms to both dictionaries after LibrePCB review exposed missing PCB vocabulary. The Swedish Electronics Handbook documents viahål and lödmask in PCB design. Add spelling regression coverage. Source: https://www.svenskelektronik.se/wp-content/uploads/2024/11/handbok_2.0_webbversion.pdf#page=43. No package release created today.
+
 - Add `lödyta` and its definite, plural, and genitive forms to both Swedish dictionaries after LibrePCB review exposed the gap. A Swedish KTH electronics thesis uses “lödytor” for solder pads on circuit boards. Add spelling regression coverage. Source: https://kth.diva-portal.org/smash/get/diva2:744923/FULLTEXT01.pdf#page=18. No package release created today.
 
 - Add the established Swedish PCB term `lödö` and the singular, plural and compound forms used in LibrePCB after checking the technical usage in Elektronik i Norden. Add regression coverage to both dictionaries. Source: https://www.elinor.se/guide-for-hogkvalitativ-monsterkortskonstruktion.html.
