@@ -1,7 +1,9 @@
-# Utgåva 2026.12.19
+# Release 2026.12.19
 
-Hunspell-SV godkänner nu `tabellvy`, en svensk sammansättning som saknades i båda ordlistorna. Ordet har en regressionstest och en separat termgranskning med Språkrådets och Svenska Akademiens ordböcker som stöd.
+ Hunspell-SV now accepts `tabellvy`, a Swedish compound previously missing
+from both dictionaries. The word has a regression test and a separate review
+using Språkrådet and the Swedish Academy dictionaries.
 
-- Huvudordlista: 281 860 uppslag.
-- Kompletterande ordlista: 169 657 uppslag.
-- Ingen annan vokabulär har ändrats.
+- Main dictionary: 281,860 entries.
+- Supplementary dictionary: 169,657 entries.
+- No other vocabulary changed.

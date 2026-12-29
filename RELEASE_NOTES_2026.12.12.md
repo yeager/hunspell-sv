@@ -1,5 +1,7 @@
-# Stellarium: komplettera kosmofysiker
+# Stellarium: cosmophysicist
 
-Lägg till `kosmofysiker` med korrekt böjning i huvudordlistan och tilläggsordlistan. Stellariums granskade yrkesbeskrivning och Swedish FOSS Terminology bekräftar termen.
+Add `kosmofysiker` with its inflections to the main and supplementary
+dictionaries. The reviewed Stellarium profession description and Swedish
+FOSS Terminology confirm the term.
 
-README-räkningen var inaktuell; den visar nu 281 566 respektive 169 391 poster, vilket också är de nya ordboksantal som releasepaketet innehåller.
+Update the README counts to 281,566 and 169,391, matching the release package.

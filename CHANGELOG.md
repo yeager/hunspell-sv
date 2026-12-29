@@ -4,26 +4,26 @@
 
 ## 2026-12-22
 
-- Lägg till den svenska historiska titeln `taxiark`, agentbildningen `kuvare`, sammansättningen `hälsoregenereringstakt`, `skärmytslare`, `konsoliderare` och centuria-böjningarna efter 0 A.D.-granskning. Belägg finns i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md). Ingen ny release.
+- Add the verified 0 A.D. terms `taxiark`, `kuvare`, `hälsoregenereringstakt`, `skärmytslare`, `konsoliderare` and inflections of centuria. See the [review](docs/term-review-0ad-ethnonyms-2026-12-22.md). No release at the time.
 
-- Lägg till källbelagda 0 A.D.-former (`fokéer`, `syrakusaner`, `Tarimbäckenet`, `Yangtzefloden`, `Zagrosbergen`, `Hanfolket`) och komplettera neutrumsväxlingarna för `baobabträd` samt `hellenisering`. Belägg i [termgranskningen](docs/term-review-0ad-ethnonyms-2026-12-22.md); uppdatera stavningsregressioner och uppslagsantal.
+- Add attested 0 A.D. forms `fokéer`, `syrakusaner`, `Tarimbäckenet`, `Yangtzefloden`, `Zagrosbergen`, `Hanfolket`, and neuter forms of `baobabträd` and `hellenisering`. Update regressions and counts. See the [review](docs/term-review-0ad-ethnonyms-2026-12-22.md).
 
-- Lägg till sju verifierade 0 A.D.-ord: mästaryxbärare, stockrammare, ifikratiska, hoplittradition, palissadmurar, köorder och trämur. Lägg till stavningsregressioner och uppdatera uppslagsantal.
-- Komplettera ordlistorna med verifierade 0 A.D.-termer och former från batcherna 3601–4400, däribland `ramningsattack`, `savannbiom`, `baobabträd`, `helare`, `orankad`/`orankade` och `avskiljbarhet`. Lägg till stavningsregressioner.
+- Add seven verified 0 A.D. words, including `mästaryxbärare`, `stockrammare` and `palissadmurar`. Update spelling regressions and counts.
+- Add verified 0 A.D. terms from batches 3601–4400, including `ramningsattack`, `savannbiom`, `baobabträd`, `helare`, `orankad` and `avskiljbarhet`. Update spelling regressions.
 
 ## 2026-12-19
 
-- Lägg till den korrekta sammansättningen `tabellvy` i båda ordlistorna och i stavningsregressionen efter Nextcloud Polls-granskning. Belägg och bedömning finns i [termgranskningen](docs/term-review-tabellvy-2026-12-19.md).
+- Add the compound `tabellvy` to both dictionaries and spelling regressions after Nextcloud Polls review. See the [review](docs/term-review-tabellvy-2026-12-19.md).
 
 ## 2026-12-17
 
-- Lägg till 95 uppslagsord och kontrollera 682 former i båda ordböckerna. Se [beläggen](docs/granskning-20261217.md).
+- Add 95 entries and check 682 forms in both dictionaries. See the [review](docs/granskning-20261217.md).
 
 - Add the verified Swedish terms gruppkod, huskod and tvåfaktorskod with noun inflections to both dictionaries after Domoticz review exposed false positives. Usage was checked against Swedish product/support documentation, including the official Visonic X-10 manual. No package release created.
 
 ## 2026-12-16
 
-- Uppdatera 157 svenska fackord och sammansättningar med böjningsformer i båda ordlistorna. Se [granskningsunderlaget](docs/granskning-20261216.md).
+- Update 157 Swedish technical terms and compounds with inflections in both dictionaries. See the [review](docs/granskning-20261216.md).
 
 - Add the verified MuseScore terms `ackolad`, `notradstyp`, `tabulaturnotradstyp`, `sticknot`, `voltor`, and `voltorna` to the dictionaries. The Swedish MuseScore handbook uses these notation terms; update both dictionary counts. No package release created.
 

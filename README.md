@@ -1,77 +1,8 @@
-# hunspell-sv 🇸🇪
+# hunspell-sv
 
-## Svenska
+## Overview
 
-hunspell-sv är en modern svensk ordlista för Hunspell. Den bygger på SFOL och
-kompletteras med SALDO, Folkets lexikon, SAOL, etablerad IT-terminologi och
-manuellt granskade svenska FOSS-översättningar.
-
-## [Release 2026.12.29](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.29) · December 29, 2026
-
-Add reviewed LibrePCB terms and Swedish electronics and 0 A.D. terminology to the dictionaries.
-
-## [Utgåva 2026.12.22](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.22) · 22 december 2026
-
-Efter 0 A.D.-granskningen lades `biom`, `britanner`, `britannerna`, `iberer`, `byfasen`, `landhandlare`, `karthagernas`, `karthagiskt` och `mästarspjutmän` till i båda ordlistorna. `biom` och dess plural beläggs av NE; övriga former kontrollerades mot den granskade 0 A.D.-terminologin.
-
-## [Utgåva 2026.12.19](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.19) · 19 december 2026
-
-Huvudordlistan innehåller **281 889 uppslag**. Den kompletterande ordlistan
-har **169 685 uppslag** och egna böjningsregler. Ordlistorna överlappar.
-Ett uppslag kan ge flera ordformer.
-
-[Granskningen den 17 december](docs/granskning-20261217.md) omfattar
-95 uppslag och [682 testade ordformer](tests/reviewed-forms-20261217.txt).
-Exempel från 0 A.D. och GNU Parted är *produktionsköer*, *loopenheten*
-och *startbara*.
-
-När tre lika konsonanter möts i en sammansättning skriver man normalt två,
-som i *dörregel* och *snabblänk*. Se [Språkrådets svar](https://frageladan.isof.se/faqs/31080)
-och [projektets språkpolicy](docs/sprakpolicy.md).
-
-### Installation och stavningsprov
-
-Med [Debianförrådet](https://github.com/yeager/debian-repo) aktiverat kör du
-`sudo apt install hunspell-sv`. På Fedora 44 använder du
-[RPM-förrådet](https://github.com/yeager/rpm-repo) och `sudo dnf install hunspell-sv`.
-
-Systempaketen installerar huvudordlistan i `/usr/share/hunspell/`.
-Den kompletterande ordlistan finns i `/usr/share/doc/hunspell-sv/examples/`.
-Använd den `.aff`-fil som hör till respektive `.dic`-fil.
-
-Kör följande i projektkatalogen med Hunspell installerat.
-Bara den avsiktliga felstavningen `snabbblänk` ska skrivas ut.
-
-```bash
-printf '%s\n' produktionsköer loopenheten startbara snabblänk snabbblänk | hunspell -p /dev/null -d ./sv_SE -l
-```
-
-### Python och PyPI
-
-Installera ordlistans filer med pip:
-
-```bash
-python -m pip install hunspell-sv
-```
-
-Filerna placeras under Python-miljöns `share/hunspell`-katalog. Distribuera
-dem från systemets paket eller kopiera `sv_SE.dic` och `sv_SE.aff` till
-Hunspells systemkatalog när systeminstallation önskas. Paketet innehåller också
-`sv_SE_expanded` som ett separat, kompletterande lexikon.
-
-### Använd vid översättningsgranskning
-
-En stavningsträff är en granskningssignal, inte ett automatiskt fel. Kontrollera
-källtext, sammanhang, egennamn och terminologi med l10n-lint, svlang,
-swedish-foss-terminology och swedish-tm innan text eller ordlista ändras. Lägg
-inte till ord enbart för att de förekommer i en enskild katalog.
-
-Hunspell avgör inte betydelse eller typografi. Följ även skrivpolicyn: ingen
-komma omedelbart före `och`, svenska citattecken, `…`, mellanslag före `%`,
-siffergruppering och tankstreck i talintervall. Prefix före `|` i Crowdin är
-metadata och får inte visas i svensk måltext.
-
-## English reference
+[Release 2026.12.29](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.29) adds reviewed LibrePCB, electronics and 0 A.D. terminology.
 
 Modern Swedish dictionary for Hunspell spell checking.
 
@@ -79,8 +10,8 @@ Modern Swedish dictionary for Hunspell spell checking.
 
 | Metric | Value |
 |--------|-------|
-| **Dictionary entries** | 281 960 |
-| **Expanded entries** | 169 763 |
+| **Dictionary entries** | 281 988 |
+| **Expanded entries** | 169 787 |
 | **Base** | SFOL 2.42 (Den Stora Fria Ordlistan) |
 | **SALDO + Folkets Lexikon** | 18 052 words from Språkbanken |
 | **SALDOM paradigm-mapped** | 17 684 words with affix flags |
