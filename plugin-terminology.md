@@ -1,16 +1,14 @@
-# Termval: insticksmodul
+# Terminology choice: insticksmodul
 
-Granskad: 2026-12-08
+Reviewed December 8, 2026.
 
-I svensk användartext ska **insticksmodul** användas i stället för *plugin*,
-*plugins*, *plug-in* och *plug-ins*. Dessa ord och svenska sammansättningar som
-innehåller *plugin* ska inte godkännas av Hunspell-ordlistan. Tekniska
-produktnamn och API-identifierare, till exempel `EditorPlugin`, bevaras i kod,
-inställningsnycklar och andra identifierare.
+Use `insticksmodul` in Swedish user text for `plugin`, `plugins`, `plug-in`
+and `plug-ins`. The dictionary should reject these English forms and Swedish
+compounds containing them. Preserve technical product names and API identifiers
+such as `EditorPlugin` in code, settings keys and other identifiers.
 
-Termvalet följer användarens terminologianvisning. Isofs ordlista över engelska
-ord på svenska anger för *plug-in* alternativen *insticks-*, *plugg-*, *tillägg*
-och *tilläggs-*. För Godot används **insticksmodul** konsekvent.
+The choice follows the project terminology instruction. Isof lists
+`insticks-`, `plugg-`, `tillägg` and `tilläggs-` as alternatives for
+`plug-in`. Use `insticksmodul` consistently for Godot.
 
-Källa:
-- Isof, [Ordlista engelska ord på svenska](https://www.isof.se/svenska-spraket/sprakrad-och-skrivregler/engelska-ord-pa-svenska/ordlista-engelska-ord-pa-svenska), kontrollerad 2026-12-08.
+Source: Isof, [Ordlista engelska ord på svenska](https://www.isof.se/svenska-spraket/sprakrad-och-skrivregler/engelska-ord-pa-svenska/ordlista-engelska-ord-pa-svenska), checked December 8, 2026.
