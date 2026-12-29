@@ -49,3 +49,13 @@ class ReviewedCompounds(unittest.TestCase):
         for name in ('sv_SE', 'sv_SE_expanded'):
             with self.subTest(dictionary=name):
                 self.assertEqual(build.check_hunspell(accepted | rejected, ROOT / name), rejected)
+
+
+@unittest.skipUnless(shutil.which('hunspell'), 'Hunspell is required')
+class KdeReviewedCompounds(unittest.TestCase):
+    def test_kde_compounds(self):
+        forms = set((ROOT / 'tests/reviewed-forms-20261229-kde.txt').read_text(encoding='utf-8').splitlines())
+        self.assertEqual(len(forms), 27)
+        for name in ('sv_SE', 'sv_SE_expanded'):
+            with self.subTest(dictionary=name):
+                self.assertEqual(build.check_hunspell(forms, ROOT / name), set())

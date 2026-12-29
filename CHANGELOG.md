@@ -1,3 +1,7 @@
+## 2026-12-29
+
+- Add seven reviewed Swedish compounds from the KDE audit, with inflection tests in both dictionaries. See [the review](docs/term-review-kde-2026-12-29.md). No package release created.
+
 ## 2026-12-23
 
 - Add reviewed LibrePCB terms and forms for `via` and `tessellera` to both dictionaries and spelling regressions. Correct the LibrePCB Swedish translation `Tesselera` to `Tessellera`. Evidence: [terminology review](docs/term-review-librepcb-2026-12-23.md). No package release created.
