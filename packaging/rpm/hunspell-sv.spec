@@ -1,5 +1,5 @@
 Name:           hunspell-sv
-Version:        2026.12.22
+Version:        2026.12.29
 Release:        1%{?dist}
 Summary:        Swedish dictionary for Hunspell
 License:        LGPL-3.0-only

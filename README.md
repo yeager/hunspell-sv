@@ -6,6 +6,10 @@ hunspell-sv är en modern svensk ordlista för Hunspell. Den bygger på SFOL och
 kompletteras med SALDO, Folkets lexikon, SAOL, etablerad IT-terminologi och
 manuellt granskade svenska FOSS-översättningar.
 
+## [Release 2026.12.29](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.29) · December 29, 2026
+
+Add reviewed LibrePCB terms and Swedish electronics and 0 A.D. terminology to the dictionaries.
+
 ## [Utgåva 2026.12.22](https://github.com/yeager/hunspell-sv/releases/tag/v2026.12.22) · 22 december 2026
 
 Efter 0 A.D.-granskningen lades `biom`, `britanner`, `britannerna`, `iberer`, `byfasen`, `landhandlare`, `karthagernas`, `karthagiskt` och `mästarspjutmän` till i båda ordlistorna. `biom` och dess plural beläggs av NE; övriga former kontrollerades mot den granskade 0 A.D.-terminologin.
